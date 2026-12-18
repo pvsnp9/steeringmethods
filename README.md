@@ -44,3 +44,20 @@ no build, no HTML edits. Keep `url` exactly as the search tool returned it.
 Phase 2 of the page: taxonomy matrix (method × intervention site), timeline, an intervention-site
 diagram of the transformer, a consensus-vs-disagreement view, and a gaps panel rendered from
 `data/gaps.json`.
+
+## Verification status
+
+The ten reading-list papers were checked on 2026-12-18 against their canonical pages (arXiv API by
+title, ACL Anthology, publisher DOI). Titles, author counts, venues and every recorded claim held.
+Three corrections came out of it:
+
+- **CAST** is ICLR 2025 **Spotlight**, not a plain ICLR paper.
+- **Tan et al.** qualify the spurious-bias claim with "depending on the concept"; the qualifier had
+  been dropped.
+- **SteerScope**'s prompting comparison and its no-method finding are separate clauses in the
+  abstract; the record had merged them.
+
+The bigger finding is that **none of the ten abstracts names any model**. Model names previously in
+those records were inferences and have been removed. A corpus audit flags 64 of the 136 unverified
+records as carrying only generic model placeholders. Filter the page by Verification → "Not checked"
+to see them, and treat their `models` field as unconfirmed.

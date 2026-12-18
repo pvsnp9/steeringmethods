@@ -138,3 +138,7 @@ header.site p.sub { margin: 0; color: var(--ink-2); max-width: 70ch; }
 
 .star { color: var(--tradeoff); font-size: 13px; }
 .empty { padding: 50px 20px; text-align: center; color: var(--ink-3); }
+
+.caveat.verified { border-left-color: var(--defense); color: var(--ink-2); }
+.caveat.verified b { color: var(--defense); }
+.meta .ok { color: var(--defense); font-weight: 500; }

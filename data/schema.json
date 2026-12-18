@@ -2,51 +2,194 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Steering-for-safety survey paper record",
   "type": "object",
-  "required": ["id", "title", "year", "url", "method_family", "intervention_site",
-               "needs_training", "stance", "modality", "evidence_strength", "themes"],
+  "required": [
+    "id",
+    "title",
+    "year",
+    "url",
+    "method_family",
+    "intervention_site",
+    "needs_training",
+    "stance",
+    "modality",
+    "evidence_strength",
+    "themes"
+  ],
   "properties": {
-    "id":    { "type": "string", "description": "slug: firstauthor-year-shortname" },
-    "title": { "type": "string" },
-    "authors": { "type": "array", "items": { "type": "string" } },
-    "year":  { "type": "integer" },
-    "venue": { "type": "string", "description": "e.g. 'NeurIPS 2024', 'arXiv preprint'" },
-    "url":   { "type": "string", "description": "EXACTLY as returned by the search tool" },
-    "citations": { "type": "integer" },
-
+    "id": {
+      "type": "string",
+      "description": "slug: firstauthor-year-shortname"
+    },
+    "title": {
+      "type": "string"
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "year": {
+      "type": "integer"
+    },
+    "venue": {
+      "type": "string",
+      "description": "e.g. 'NeurIPS 2024', 'arXiv preprint'"
+    },
+    "url": {
+      "type": "string",
+      "description": "EXACTLY as returned by the search tool"
+    },
+    "citations": {
+      "type": "integer"
+    },
     "method_family": {
-      "enum": ["activation-steering", "refusal-direction", "repe", "iti",
-               "sae-steering", "conditional-steering", "representation-rerouting",
-               "decoding-time", "probing-analysis", "finetuning-baseline", "other"]
+      "enum": [
+        "activation-steering",
+        "refusal-direction",
+        "repe",
+        "iti",
+        "sae-steering",
+        "conditional-steering",
+        "representation-rerouting",
+        "decoding-time",
+        "probing-analysis",
+        "finetuning-baseline",
+        "other"
+      ]
     },
     "intervention_site": {
-      "enum": ["residual-stream", "attention-head", "mlp", "sae-latent",
-               "logits", "prompt", "weights", "n/a"]
+      "enum": [
+        "residual-stream",
+        "attention-head",
+        "mlp",
+        "sae-latent",
+        "logits",
+        "prompt",
+        "weights",
+        "n/a"
+      ]
     },
-    "layers": { "type": "string", "description": "free text, e.g. 'mid, 12-16 of 32'" },
-    "needs_training": { "enum": ["none", "lightweight", "full"] },
-
+    "layers": {
+      "type": "string",
+      "description": "free text, e.g. 'mid, 12-16 of 32'"
+    },
+    "needs_training": {
+      "enum": [
+        "none",
+        "lightweight",
+        "full"
+      ]
+    },
     "stance": {
       "type": "array",
-      "items": { "enum": ["defense", "attack", "mechanism", "evaluation", "trade-off"] }
+      "items": {
+        "enum": [
+          "defense",
+          "attack",
+          "mechanism",
+          "evaluation",
+          "trade-off"
+        ]
+      }
     },
-    "modality": { "enum": ["text", "vision-language", "both"] },
-
-    "models":     { "type": "array", "items": { "type": "string" } },
-    "benchmarks": { "type": "array", "items": { "type": "string" } },
-
-    "headline_result": { "type": "string" },
+    "modality": {
+      "enum": [
+        "text",
+        "vision-language",
+        "both"
+      ]
+    },
+    "models": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "benchmarks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "headline_result": {
+      "type": "string"
+    },
     "evidence_strength": {
-      "enum": ["empirical", "claimed", "speculative"],
+      "enum": [
+        "empirical",
+        "claimed",
+        "speculative"
+      ],
       "description": "empirical = measured in this paper; claimed = asserted beyond what was measured; speculative = discussion only"
     },
-    "caveats": { "type": "string", "description": "scope limits: model count, size, metric choice, threat model" },
-
+    "caveats": {
+      "type": "string",
+      "description": "scope limits: model count, size, metric choice, threat model"
+    },
     "themes": {
       "type": "array",
-      "items": { "enum": ["mechanism", "defense", "attacks", "tradeoffs",
-                          "reliability", "vs-finetuning", "multimodal", "evaluation"] }
+      "items": {
+        "enum": [
+          "mechanism",
+          "defense",
+          "attacks",
+          "tradeoffs",
+          "reliability",
+          "vs-finetuning",
+          "multimodal",
+          "evaluation"
+        ]
+      }
     },
-    "central": { "type": "boolean", "description": "in the 10-paper reading list" },
-    "full_text_verified": { "type": "boolean", "description": "confirmed via get_full_text" }
+    "central": {
+      "type": "boolean",
+      "description": "in the 10-paper reading list"
+    },
+    "full_text_verified": {
+      "type": "boolean",
+      "description": "Confirmed against the paper's FULL TEXT. False everywhere in this dataset: the Consensus plan did not permit get_full_text. See `verification` for abstract-level checks."
+    },
+    "doi": {
+      "type": "string",
+      "description": "DOI as the source gives it"
+    },
+    "arxiv_id": {
+      "type": "string",
+      "description": "arXiv identifier with version, when the paper is on arXiv"
+    },
+    "models_note": {
+      "type": "string",
+      "description": "What the abstract actually says about models. Set when `models` could not be populated from the abstract alone."
+    },
+    "verification": {
+      "type": "object",
+      "description": "Independent check against the paper's canonical page. Absent means unchecked.",
+      "properties": {
+        "status": {
+          "enum": [
+            "abstract-verified",
+            "metadata-only",
+            "unverified"
+          ],
+          "description": "abstract-verified: title, authors, venue and the recorded claims were checked against the canonical abstract."
+        },
+        "source": {
+          "type": "string",
+          "description": "URL actually read"
+        },
+        "date": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "source",
+        "date"
+      ]
+    }
   }
 }

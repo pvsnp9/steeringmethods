@@ -37,7 +37,8 @@
     "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "adila-2026-weight-activation-equivalence",
@@ -71,7 +72,8 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "aidakhmetov-2026-attack-surface",
@@ -173,7 +175,8 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "aravindan-2026-opium",
@@ -208,7 +211,8 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "arditi-2024-refusal-direction",
@@ -229,9 +233,7 @@
     "attack"
    ],
    "modality": "text",
-   "models": [
-    "13 open chat models up to 72B (incl. Llama-2, Qwen)"
-   ],
+   "models": [],
    "benchmarks": [
     "harmful-instruction refusal",
     "capability checks"
@@ -244,7 +246,16 @@
     "attacks"
    ],
    "central": true,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.52202/079017-4322",
+   "arxiv_id": "2406.11717v3",
+   "models_note": "\"13 popular open-source chat models up to 72B parameters in size\" - the abstract gives the count and the size bound but names no model.",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "http://export.arxiv.org/api/query (ti:\"Refusal in Language Models Is Mediated by a Single Direction\")",
+    "date": "2026-12-18",
+    "notes": "All four recorded claims appear verbatim in the arXiv v3 abstract. NeurIPS 2024 proceedings pp. 136037-136083; 7 authors. The proceedings copy had no machine-readable abstract, so wording was checked against arXiv v3 and may differ from the camera-ready."
+   }
   },
   {
    "id": "assogba-2026-cc-delta",
@@ -385,7 +396,8 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "banerjee-2025-safeinfer",
@@ -419,7 +431,8 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "bartoszcze-2026-repcontrol-survey",
@@ -452,7 +465,8 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "bas-2025-what-can-we-steer",
@@ -485,7 +499,8 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "bereska-2024-mi-review",
@@ -519,7 +534,8 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "bhattarai-2026-signatures",
@@ -552,7 +568,8 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "billa-2026-lap",
@@ -654,7 +671,8 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "braun-2026-geometric-predictors",
@@ -687,7 +705,8 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "bullwinkel-2025-multi-turn-repe",
@@ -723,7 +742,8 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "cakar-2026-activation-guided-gcg",
@@ -758,7 +778,8 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "cao-2026-steering-em",
@@ -793,7 +814,8 @@
     "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "cao-2024-bipo",
@@ -831,7 +853,8 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "cao-2025-scans",
@@ -867,7 +890,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "chao-2024-jailbreakbench",
@@ -900,7 +924,8 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "chen-2025-safety-neurons",
@@ -936,7 +961,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "chen-2026-adaptive-probe-steering",
@@ -969,7 +995,8 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "chen-2026-steering-beyond-support",
@@ -1183,7 +1210,8 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "david-2026-ablating-safety",
@@ -1254,7 +1282,8 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "dunefsky-2025-one-shot",
@@ -1289,7 +1318,8 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "ermellino-2026-safe-unsafe",
@@ -1469,7 +1499,8 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "ghandeharioun-2024-personas",
@@ -1538,7 +1569,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "glass-2026-finetuning-undo",
@@ -1594,9 +1626,7 @@
     "trade-off"
    ],
    "modality": "text",
-   "models": [
-    "open LLMs"
-   ],
+   "models": [],
    "benchmarks": [
     "over-refusal",
     "faithfulness hallucination",
@@ -1611,7 +1641,15 @@
     "tradeoffs"
    ],
    "central": true,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.18653/v1/2026.eacl-long.268",
+   "models_note": "Abstract names no model and no benchmark.",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://aclanthology.org/2026.eacl-long.268/",
+    "date": "2026-12-18",
+    "notes": "All three recorded claims supported; the over-refusal finding is verbatim apart from a dropped 'for example'. EACL 2026 (Volume 1: Long Papers), Rabat, pp. 5723-5738. Two authors: Navita Goyal and Hal Daume III."
+   }
   },
   {
    "id": "gu-2025-asa",
@@ -1646,7 +1684,8 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "gu-2026-latent-robustness",
@@ -1682,7 +1721,8 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "guo-2026-safety-geometry-collapse",
@@ -1718,7 +1758,8 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "guo-2026-refusal-unlearning",
@@ -1855,7 +1896,8 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "hu-2026-multi-turn-steering",
@@ -1891,7 +1933,8 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "husieva-2026-multi-turn-geometry",
@@ -1963,7 +2006,8 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "jiang-2026-els",
@@ -1998,7 +2042,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "jin-2026-flas",
@@ -2054,9 +2099,7 @@
     "mechanism"
    ],
    "modality": "text",
-   "models": [
-    "open instruction-tuned LLMs"
-   ],
+   "models": [],
    "benchmarks": [
     "refusal / non-compliance category sets"
    ],
@@ -2067,7 +2110,15 @@
     "mechanism"
    ],
    "central": true,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.18653/2026.emnlp-main.2606",
+   "models_note": "Abstract names no models.",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://aclanthology.org/2026.emnlp-main.2606/",
+    "date": "2026-12-18",
+    "notes": "All four recorded claims supported verbatim. EMNLP 2026, Budapest, pp. 59196-59232; 5 authors."
+   }
   },
   {
    "id": "kazemi-2026-single-neuron",
@@ -2122,9 +2173,7 @@
     "attack"
    ],
    "modality": "text",
-   "models": [
-    "several model families"
-   ],
+   "models": [],
    "benchmarks": [
     "harmful compliance probability"
    ],
@@ -2136,7 +2185,16 @@
     "tradeoffs"
    ],
    "central": true,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.48550/arxiv.2509.22067",
+   "arxiv_id": "2509.22067v2",
+   "models_note": "\"extensive experiments on different model families\" - no family is named in the abstract.",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2509.22067",
+    "date": "2026-12-18",
+    "notes": "All three recorded claims supported; the 0% to 1-13% figure and the 20-vector universal attack are verbatim. No journal-ref or venue note on arXiv, so it remains an unrefereed preprint. 6 authors; v2 15 Feb 2026."
+   }
   },
   {
    "id": "kundu-2026-reins",
@@ -2253,7 +2311,7 @@
     "Lee, B. W."
    ],
    "year": 2025,
-   "venue": "ICLR 2025",
+   "venue": "ICLR 2025 (Spotlight)",
    "url": "https://consensus.app/papers/details/w:0525a729-1058-49c4-a43c-5df264e01c45/?utm_source=claude_desktop",
    "citations": 300,
    "method_family": "conditional-steering",
@@ -2264,9 +2322,7 @@
     "defense"
    ],
    "modality": "text",
-   "models": [
-    "open instruction-tuned LLMs"
-   ],
+   "models": [],
    "benchmarks": [
     "content-category refusal rules"
    ],
@@ -2278,7 +2334,16 @@
     "tradeoffs"
    ],
    "central": true,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.48550/arxiv.2409.05907",
+   "arxiv_id": "2409.05907v3",
+   "models_note": "Abstract names no models; it refers only to LLMs.",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2409.05907",
+    "date": "2026-12-18",
+    "notes": "All three recorded claims supported. Venue corrected: the arXiv comments field reads 'ICLR 2025, Spotlight'. 7 authors; v1 6 Sep 2024, v3 17 Feb 2025."
+   }
   },
   {
    "id": "li-2026-ssah",
@@ -2312,7 +2377,8 @@
     "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "li-2026-vlm-safety-neurons",
@@ -2332,9 +2398,7 @@
     "mechanism"
    ],
    "modality": "vision-language",
-   "models": [
-    "10 VLMs"
-   ],
+   "models": [],
    "benchmarks": [
     "ViSafe-Detect",
     "ViSafe-Eval (own, modality-isolated)"
@@ -2347,7 +2411,15 @@
     "mechanism"
    ],
    "central": true,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.18653/2026.emnlp-main.471",
+   "models_note": "\"10 VLMs\" - none named in the abstract.",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://aclanthology.org/2026.emnlp-main.471/",
+    "date": "2026-12-18",
+    "notes": "All four recorded claims supported with figures as printed: ~88 neurons, <0.01%, ~5 subspace directions, >=50. EMNLP 2026, Budapest, pp. 10822-10837; 6 authors."
+   }
   },
   {
    "id": "li-2023-iti",
@@ -2422,7 +2494,8 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "li-2026-safety-pitfalls",
@@ -2458,7 +2531,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "liu-2025-cmrm",
@@ -2564,7 +2638,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "marks-2024-geometry-truth",
@@ -2597,7 +2672,8 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "maskey-2026-safeconstellations",
@@ -2632,7 +2708,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "maskey-2026-over-refusal-subspaces",
@@ -2667,7 +2744,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "mishra-2026-non-surjective",
@@ -2854,7 +2932,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "nguyen-2026-cot-faithfulness-generalization",
@@ -2923,7 +3002,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "obrien-2024-sae-refusal",
@@ -2994,7 +3074,8 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "phute-2025-visor",
@@ -3068,7 +3149,8 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "ponkshe-2026-not-linearly-distinct",
@@ -3173,7 +3255,8 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "qi-2024-finetuning-compromises",
@@ -3242,7 +3325,8 @@
     "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "rahman-2025-xteaming",
@@ -3278,7 +3362,8 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "ratnakar-2026-linear-instability",
@@ -3452,7 +3537,8 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "russinovich-2025-crescendo",
@@ -3525,7 +3611,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "sheshadri-2025-lat",
@@ -3561,7 +3648,8 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "shi-2026-frontier-moe",
@@ -3631,7 +3719,8 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "siu-2026-steeringsafety",
@@ -3700,7 +3789,8 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "soo-2025-fgaa",
@@ -3866,13 +3956,11 @@
     "evaluation"
    ],
    "modality": "text",
-   "models": [
-    "open LLMs"
-   ],
+   "models": [],
    "benchmarks": [
     "steering-bench (own)"
    ],
-   "headline_result": "In-distribution, steerability varies greatly across inputs and spurious biases can dominate how effective steering is per input; out-of-distribution, vectors often generalize but for several concepts are brittle to reasonable prompt changes.",
+   "headline_result": "In-distribution, steerability is highly variable across different inputs, and DEPENDING ON THE CONCEPT spurious biases can substantially contribute to how effective steering is for each input; out-of-distribution, vectors often generalise but for several concepts are brittle to reasonable changes in the prompt.",
    "evidence_strength": "empirical",
    "caveats": "The reference reliability critique. Not safety-specific, but the variance it documents is what safety steering inherits. Preprint.",
    "themes": [
@@ -3880,7 +3968,16 @@
     "evaluation"
    ],
    "central": true,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.48550/arxiv.2407.12404",
+   "arxiv_id": "2407.12404v8",
+   "models_note": "Abstract names no model and no behaviour dataset; code is released as steering-bench.",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2407.12404",
+    "date": "2026-12-18",
+    "notes": "All three recorded claims supported, but the spurious-bias claim carries the qualifier 'Depending on the concept', which the earlier record omitted and which has now been restored. No venue note on arXiv. 7 authors; v8 4 May 2025."
+   }
   },
   {
    "id": "templeton-2026-monosemanticity",
@@ -3948,7 +4045,8 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "turner-2023-actadd",
@@ -4021,7 +4119,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "wang-2025-astra",
@@ -4055,7 +4154,8 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "wang-2026-steering-dimensionality",
@@ -4088,7 +4188,8 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "wang-2024-inferaligner",
@@ -4231,7 +4332,8 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "weng-2026-attention-mlp",
@@ -4301,7 +4403,8 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "wu-2026-dsh",
@@ -4441,7 +4544,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "xu-2024-safedecoding",
@@ -4496,13 +4600,11 @@
     "trade-off"
    ],
    "modality": "text",
-   "models": [
-    "two model scales"
-   ],
+   "models": [],
    "benchmarks": [
     "SteerScope: 15 metrics, 23 methods, 4 families incl. prompting, LoRA, SFT"
    ],
-   "headline_result": "Benchmarking 23 methods under matched models and protocols: NO evaluated activation steering method achieves higher efficacy than the Prompt Steering baseline without greater composite side effects, at either scale. Efficacy and side effects are consistently coupled, and under OOD prompts efficacy is often preserved while side effects grow, especially instruction relevance and fluency.",
+   "headline_result": "Benchmarking 23 methods across 4 families under matched models and protocols, the abstract states two things in sequence: current activation steering methods \"do not yet surpass the Prompt Steering baseline in their overall balance between steering efficacy and side effects\", and \"across both model scales, no evaluated activation steering method achieves higher efficacy without incurring greater composite side effects\". Under OOD prompts efficacy is often preserved while side effects grow, particularly through declines in instruction relevance and fluency.",
    "evidence_strength": "empirical",
    "caveats": "The most direct head-to-head against prompting and fine-tuning baselines. Preprint with 3 citations, so the result is not yet replicated.",
    "themes": [
@@ -4511,7 +4613,16 @@
     "tradeoffs"
    ],
    "central": true,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.48550/arxiv.2610.07722",
+   "arxiv_id": "2610.07722v1",
+   "models_note": "\"matched models\" and \"both model scales\" - neither named in the abstract.",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2610.07722",
+    "date": "2026-12-18",
+    "notes": "All four recorded claims supported. Important nuance: the prompting comparison and the no-method finding are SEPARATE clauses in the abstract; the record previously merged them and now reproduces both. No venue note; 7 authors; submitted 6 Oct 2026."
+   }
   },
   {
    "id": "yang-2026-cr-vlm",
@@ -4547,7 +4658,8 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "yeo-2025-refusal-sae",
@@ -4688,7 +4800,8 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "yousefpour-2025-repbend",
@@ -4722,7 +4835,8 @@
     "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "zhang-2026-ada",
@@ -4874,7 +4988,8 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "zhao-2025-harmfulness-refusal",
@@ -4896,7 +5011,7 @@
    ],
    "modality": "text",
    "models": [
-    "open instruction-tuned LLMs"
+    "Llama Guard 3 8B (baseline for comparison)"
    ],
    "benchmarks": [
     "jailbreak methods",
@@ -4904,13 +5019,22 @@
    ],
    "headline_result": "A harmfulness direction exists that is distinct from the refusal direction: steering harmfulness makes the model reinterpret harmless instructions as harmful, while steering refusal elicits refusal without changing the internal harmfulness judgement. Some jailbreaks suppress refusal while leaving the harmfulness belief intact, and adversarial fine-tuning barely moves it. The resulting 'Latent Guard' matches or beats Llama Guard 3 8B across jailbreak methods.",
    "evidence_strength": "empirical",
-   "caveats": "Open models only; Latent Guard is compared to one dedicated safeguard model.",
+   "caveats": "The abstract does not say which LLMs were analysed. Latent Guard is compared against a single dedicated safeguard model, Llama Guard 3 8B.",
    "themes": [
     "mechanism",
     "defense"
    ],
    "central": true,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.52202/085713-4688",
+   "arxiv_id": "2507.11878v5",
+   "models_note": "The analysed LLMs are not named in the abstract; Llama Guard 3 8B appears only as the comparison safeguard.",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "http://export.arxiv.org/api/query (ti:\"LLMs Encode Harmfulness and Refusal Separately\")",
+    "date": "2026-12-18",
+    "notes": "All five recorded claims appear verbatim in the arXiv v5 abstract. NeurIPS 2025 pp. 155649-155684; authors match the proceedings listing exactly."
+   }
   },
   {
    "id": "zhao-2025-adasteer",
@@ -4983,7 +5107,8 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "zhou-2024-hidden-states",
@@ -5127,7 +5252,8 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "zou-2024-circuit-breakers",
@@ -5147,10 +5273,7 @@
     "defense"
    ],
    "modality": "both",
-   "models": [
-    "text-only and multimodal LMs",
-    "AI agents"
-   ],
+   "models": [],
    "benchmarks": [
     "unseen attacks",
     "image hijacks",
@@ -5163,7 +5286,16 @@
     "defense"
    ],
    "central": true,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.52202/079017-2651",
+   "arxiv_id": "2406.04313v4",
+   "models_note": "Abstract names no models and reports no attack-success-rate numbers; it refers to text-only and multimodal LMs and to AI agents.",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "http://export.arxiv.org/api/query (ti:\"Improving Alignment and Robustness with Circuit Breakers\")",
+    "date": "2026-12-18",
+    "notes": "All four recorded claims supported by the arXiv v4 abstract. arXiv carries the title 'Circuit Breakers', not the earlier 'Short Circuiting'. NeurIPS 2024 pp. 83345-83373; 10 authors. No quantitative figures in the abstract, so any ASR number attributed to this paper must come from its body."
+   }
   }
  ]
 }

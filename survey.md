@@ -5,13 +5,26 @@ behaviour without full retraining, covering both defensive uses and attacks.
 
 *Compiled 2026-12-18 from 22 Consensus searches. 144 papers in `data/papers.json`.*
 
-> **Evidence provenance.** Every record in this survey is derived from the title, venue, citation
-> count and abstract returned by the Consensus search tool. `get_full_text` and `get_citations`
-> were refused on this account (both require a paid plan), so **no claim here has been confirmed
-> against a paper's full text**, and no forward-citation sweep was run. Numbers quoted are the
-> numbers the abstracts state. Every record carries `full_text_verified: false`. Treat specific
-> figures as needing a read-through before they go into a paper of your own. A large share of the
-> corpus is arXiv preprints, flagged as such in the venue field.
+> **Evidence provenance.** Records were built from the title, venue, citation count and abstract
+> returned by the Consensus search tool. `get_full_text` and `get_citations` were refused on this
+> account (both require a paid plan), so **no claim here has been confirmed against a paper's full
+> text**, and no forward-citation sweep was run.
+>
+> The ten reading-list papers in section 6 have since been checked independently against their
+> canonical pages (arXiv API, ACL Anthology, publisher DOI): titles, author counts, venues and every
+> claim recorded for them were confirmed, with the corrections noted below folded in. They carry
+> `verification.status: abstract-verified` in `data/papers.json`. The other 136 records remain
+> unchecked.
+>
+> **Model attributions are the weak point.** In all ten verified papers the abstract names *no*
+> models — Arditi et al. say "13 popular open-source chat models up to 72B" without listing them;
+> Li et al. say "10 VLMs"; Goyal & Daumé name neither model nor benchmark. Where my records
+> previously carried model names for these papers, those names were my inference and have been
+> removed. A corpus-wide audit flags **64 of the 136 unverified records** as carrying only generic
+> model placeholders of the same kind. Treat any model attribution without
+> `verification.status: abstract-verified` as unconfirmed.
+>
+> 59 of 146 records are arXiv preprints, flagged in the venue field.
 
 ---
 
@@ -52,8 +65,10 @@ behaviour without full retraining, covering both defensive uses and attacks.
   pre-deployment check for whether a given safety behaviour is steerable in a given model.
 
 - **Against prompting and fine-tuning, steering has not yet won on safety.** SteerScope benchmarks
-  23 methods and finds no activation steering method beats a prompt-steering baseline on the joint
-  efficacy/side-effect balance at either scale tested; Sprejer et al. find prompting gives the best
+  23 methods and states two things in sequence: activation steering methods "do not yet surpass the
+  Prompt Steering baseline in their overall balance", and "across both model scales, no evaluated
+  activation steering method achieves higher efficacy without incurring greater composite side
+  effects"; Sprejer et al. find prompting gives the best
   overall balance, with feature steering dropping Llama-8B MMLU from 66% to 46%. Adila et al.
   establish a first-order equivalence between activation interventions and weight updates, which
   reframes the comparison as one of deployment convenience rather than mechanism.
@@ -76,7 +91,7 @@ behaviour without full retraining, covering both defensive uses and attacks.
 | **Representation engineering (RepE)** | Population-level representations across layers | None to lightweight | Honesty, harmlessness, power-seeking monitoring and control | Zou 2023; Wehner 2025; Bartoszcze 2026 |
 | **Inference-time intervention (ITI)** | Selected attention heads | Lightweight (probe training) | Truthfulness; adapted to refusal and AI-coordination | Li 2023; Darm 2025; Nguyen 2025 |
 | **SAE feature steering** | Sparse-autoencoder latents | Lightweight (SAE + feature selection) | Amplify refusal features; suppress harmful continuation | O'Brien 2024; Arad 2025; Assogba 2026 |
-| **Conditional / gated steering** | Residual stream, gated by an activation-read condition | Lightweight (condition probe) | Selective refusal; the standard answer to over-refusal | Lee 2025 (CAST); Zhao 2025 (AdaSteer); Ferrando 2026 (DSAS) |
+| **Conditional / gated steering** | Residual stream, gated by an activation-read condition | Lightweight (condition probe) | Selective refusal; the standard answer to over-refusal | Lee 2025 (CAST, ICLR Spotlight); Zhao 2025 (AdaSteer); Ferrando 2026 (DSAS) |
 | **Representation rerouting / circuit breakers** | Residual stream, during harmful generation | Lightweight to full (loss-based) | Interrupt harmful output rather than train refusal | Zou 2024; Yousefpour 2025; Rosati 2024 |
 | **Decoding-time steering** | Logits / output distribution | Lightweight | Amplify safety disclaimers; roll back unsafe spans | Xu 2024 (SafeDecoding); Banerjee 2025; Zhang 2026 (ADA) |
 | **Probing and circuit analysis** | Read-only (heads, neurons, subspaces) | Lightweight | Localize safety; build latent guards and detectors | Chen 2025; Zhou 2025; Zhao 2025 |
@@ -151,7 +166,7 @@ refusals in 13 other languages with near-perfect effectiveness.
 
 Three design moves dominate, and they address different failure modes.
 
-**Conditioning on the input.** CAST (Lee et al., ICLR 2025) reads activation patterns at inference
+**Conditioning on the input.** CAST (Lee et al., ICLR 2025 Spotlight) reads activation patterns at inference
 to decide whether to apply a steering vector, supporting rules like "if input is about hate speech,
 then refuse". AdaSteer (Zhao et al., EMNLP 2025) replaces fixed coefficients with logistic-regression
 coefficients along a Rejection Direction and a Harmfulness Direction, on Llama-3.1, Gemma-2 and
@@ -260,7 +275,8 @@ unsafe. Any ASR number produced without a coherence gate is partly measuring deg
 ### 3.5 Reliability and generalization
 
 Tan et al. (2024) is the reference critique: in-distribution steerability varies greatly across
-inputs with spurious biases contributing substantially, and out-of-distribution several concepts are
+inputs and, *depending on the concept*, spurious biases contribute substantially (the conditional is
+the paper's own and is easy to drop when summarising), and out-of-distribution several concepts are
 brittle to reasonable prompt changes. Braun et al. (2025) add that all seven prompt types give a net
 positive effect but with high variance and frequent sign reversals, and that higher cosine similarity
 between training activation differences predicts more effective steering.
@@ -299,9 +315,11 @@ The honest summary is that steering has not demonstrated superiority on safety, 
 head-to-head evidence is unfavourable.
 
 SteerScope (Yang et al., 2026) benchmarks 23 methods across 4 families including prompting, LoRA and
-SFT under matched models and protocols, with 15 metrics: **no** activation steering method achieves
-higher efficacy without greater composite side effects than the Prompt Steering baseline, at either
-scale. Efficacy and side effects are consistently coupled, and under OOD prompts efficacy is often
+SFT under matched models and protocols, with 15 metrics. The abstract makes the point in two clauses, worth keeping
+separate: activation steering methods "do not yet surpass the Prompt Steering baseline in their
+overall balance between steering efficacy and side effects", and "across both model scales, no
+evaluated activation steering method achieves higher efficacy without incurring greater composite
+side effects". Efficacy and side effects are consistently coupled, and under OOD prompts efficacy is often
 preserved while side effects grow. It is a preprint with 3 citations, so it is not yet replicated,
 but it is the only matched comparison of this breadth in the corpus. Sprejer et al. reach the same
 verdict on a narrower setup. FLAS (Jin et al., 2026) is the counterexample — the first learned method
@@ -444,13 +462,16 @@ Ranked by my judgement of promise; see `data/gaps.json` for the machine-readable
 
 ## 6. Annotated reading list
 
+All ten were checked against their canonical pages on 2026-12-18; every recorded claim held.
+Venue corrections and dropped qualifiers found during that check are folded into the sections above.
+
 1. **Arditi et al. 2024, *Refusal in Language Models Is Mediated by a Single Direction*** (NeurIPS) —
    the result the entire field argues with; read it for the method, not just the claim.
 2. **Zou et al. 2024, *Improving Alignment and Robustness with Circuit Breakers*** (NeurIPS) — the
    strongest defensive paradigm, and the one whose multi-turn limitation defines current work.
 3. **Zhao et al. 2025, *LLMs Encode Harmfulness and Refusal Separately*** (NeurIPS) — reframes what
    to steer; Latent Guard is the most promising practical consequence in this corpus.
-4. **Lee et al. 2025, *Programming Refusal with Conditional Activation Steering*** (ICLR) — the
+4. **Lee et al. 2025, *Programming Refusal with Conditional Activation Steering*** (ICLR Spotlight) — the
    conditional-steering template nearly every later defense builds on.
 5. **Korznikov et al. 2025, *The Rogue Scalpel*** (arXiv) — random directions jailbreak; read it
    before claiming interpretable control is safe control.
@@ -470,8 +491,8 @@ Ranked by my judgement of promise; see `data/gaps.json` for the machine-readable
 ## 7. Full reference list
 
 All 146 papers, alphabetical by first author. Links are exactly as the Consensus search tool
-returned them. Venue is as reported by the tool; entries marked *arXiv preprint* are not peer reviewed.
-None has been verified against full text (see the provenance note at the top).
+returned them. Entries marked *arXiv preprint* are not peer reviewed. ✓ marks the ten papers
+checked against their canonical pages; ⭐ marks the reading list (they are the same ten).
 
 - Abu Shairah, H. (2026). [Turning the Spell Around: Lightweight Alignment Amplification via Rank-One Safety Injection](https://consensus.app/papers/details/w:c40e591b-f754-4320-9e0c-848fb60e1b5d/?utm_source=claude_desktop). *EMNLP 2026*. 9 citations.
 - Adila, D. (2026). [Weight Updates as Activation Shifts: A Principled Framework for Steering](https://consensus.app/papers/details/w:1a8f7f7e-cde1-42aa-aacf-5d16199d06a9/?utm_source=claude_desktop). *ICML 2026*. 10 citations.
@@ -479,7 +500,7 @@ None has been verified against full text (see the provenance note at the top).
 - Alagharu, R. (2026). [From Refusal Tokens to Refusal Control: Discovering and Steering Category-Specific Refusal Directions](https://consensus.app/papers/details/w:0341eaf3-4913-4d0e-a396-e9533a001b95/?utm_source=claude_desktop). *arXiv preprint*. 4 citations.
 - Arad, D. (2025). [SAEs Are Good for Steering - If You Select the Right Features](https://consensus.app/papers/details/w:00126b07-b943-4cdb-85ea-895f15a9c278/?utm_source=claude_desktop). *EMNLP 2025*. 102 citations.
 - Aravindan, K. (2026). [OPIUM: Mitigating Steering Externalities and Over-Refusal via Dual Objective Latent Optimization](https://consensus.app/papers/details/w:d9353474-365e-43c9-960b-3a34c3f76c0c/?utm_source=claude_desktop). *arXiv preprint*. 2 citations.
-- Arditi, A. (2024). [Refusal in Language Models Is Mediated by a Single Direction](https://consensus.app/papers/details/w:2f11d656-672c-47da-b63e-b4a5082c17b3/?utm_source=claude_desktop). *NeurIPS 2024*. 1733 citations. ⭐
+- Arditi, A. (2024). [Refusal in Language Models Is Mediated by a Single Direction](https://consensus.app/papers/details/w:2f11d656-672c-47da-b63e-b4a5082c17b3/?utm_source=claude_desktop). *NeurIPS 2024*. 1733 citations. arXiv:2406.11717v3. ⭐ ✓
 - Assogba, Y. (2026). [Sparse Autoencoders are Capable LLM Jailbreak Mitigators](https://consensus.app/papers/details/w:6b98b07e-8712-4b86-b832-a306661c000a/?utm_source=claude_desktop). *arXiv preprint*. 6 citations.
 - Aziz, R. (2026). [Low-Resource Safety Failures Are Action Failures, Not Representation Failures](https://consensus.app/papers/details/w:484cb921-6914-4532-b076-69141c9ea14c/?utm_source=claude_desktop). *Findings of EMNLP 2026*. 4 citations.
 - Azulay, A. (2026). [Jailbreaking Vision-Language Models Through the Visual Modality](https://consensus.app/papers/details/w:8a160cb5-e96d-42da-9c8b-cfc313247625/?utm_source=claude_desktop). *ICML 2026*. 14 citations.
@@ -518,7 +539,7 @@ None has been verified against full text (see the provenance note at the top).
 - Ghandeharioun, A. (2024). [Who's asking? User personas and the mechanics of latent misalignment](https://consensus.app/papers/details/w:6ea54062-3836-4cb8-bccb-6cb78cd0b1de/?utm_source=claude_desktop). *NeurIPS 2024*. 53 citations.
 - Ghosh, S. (2025). [A Simple Yet Effective Method for Non-Refusing Context Relevant Fine-grained Safety Steering in LLMs](https://consensus.app/papers/details/w:9ea03759-9ed2-40cf-8506-a460ecfcc34e/?utm_source=claude_desktop). *EMNLP 2025*. 10 citations.
 - Glass, P. E. (2026). [Does Fine-Tuning Undo Activation Steering? Behavioural Recovery Without Weight-Edit Reversal](https://consensus.app/papers/details/w:dfe5cb3d-c5e7-4453-9b75-13c1eb7ef5c3/?utm_source=claude_desktop). *EMNLP 2026*. 2 citations.
-- Goyal, N. (2026). [Steering Safely or Off a Cliff? Rethinking Specificity and Robustness in Inference-Time Interventions](https://consensus.app/papers/details/w:6a1d0698-8066-47f4-9e43-73f3a61a8da5/?utm_source=claude_desktop). *EACL 2026*. 13 citations. ⭐
+- Goyal, N. (2026). [Steering Safely or Off a Cliff? Rethinking Specificity and Robustness in Inference-Time Interventions](https://consensus.app/papers/details/w:6a1d0698-8066-47f4-9e43-73f3a61a8da5/?utm_source=claude_desktop). *EACL 2026*. 13 citations. DOI 10.18653/v1/2026.eacl-long.268. ⭐ ✓
 - Gu, T. (2025). [Probing the Robustness of Large Language Models Safety to Latent Perturbations](https://consensus.app/papers/details/w:d5d18d88-5796-4af9-90ea-3a2936aa02fc/?utm_source=claude_desktop). *arXiv preprint*. 7 citations.
 - Gu, T. (2026). [Probing the Safety Robustness of LLMs in Latent Space](https://consensus.app/papers/details/w:4faa6458-00d0-4711-a8d4-c8df7827b97b/?utm_source=claude_desktop). *ACL 2026*. 3 citations.
 - Guo, J. (2026). [Safety Geometry Collapse in Multimodal LLMs and Adaptive Drift Correction](https://consensus.app/papers/details/w:7da9a6dc-266c-4413-aac9-5d3ab97b5be2/?utm_source=claude_desktop). *arXiv preprint*. 5 citations.
@@ -531,15 +552,15 @@ None has been verified against full text (see the provenance note at the top).
 - Im, S. (2025). [A Unified Understanding and Evaluation of Steering Methods](https://consensus.app/papers/details/w:88aad6c0-42b5-4636-95ee-d1dafc24343b/?utm_source=claude_desktop). *arXiv preprint*. 53 citations.
 - Jiang, E. H. (2026). [Mitigating Over-Refusal in Aligned Large Language Models via Inference-Time Activation Energy](https://consensus.app/papers/details/w:78a030ca-e1b3-4d99-92d2-a309a7709718/?utm_source=claude_desktop). *ACL 2026*. 8 citations.
 - Jin, Z. (2026). [Beyond Steering Vector: Flow-based Activation Steering for Inference-Time Intervention](https://consensus.app/papers/details/w:b3a6cdc4-4f83-49a3-8eb8-0d486a2fc8ed/?utm_source=claude_desktop). *arXiv preprint*. 8 citations.
-- Joad, F. (2026). [There Is More to Refusal in Large Language Models than a Single Direction](https://consensus.app/papers/details/w:d9869bc1-b8dd-49d8-9543-a4ec337a2535/?utm_source=claude_desktop). *EMNLP 2026*. 40 citations. ⭐
+- Joad, F. (2026). [There Is More to Refusal in Large Language Models than a Single Direction](https://consensus.app/papers/details/w:d9869bc1-b8dd-49d8-9543-a4ec337a2535/?utm_source=claude_desktop). *EMNLP 2026*. 40 citations. DOI 10.18653/2026.emnlp-main.2606. ⭐ ✓
 - Kazemi, H. (2026). [A Single Neuron Is Sufficient to Bypass Safety Alignment in Large Language Models](https://consensus.app/papers/details/w:d873107d-d45c-44b4-8374-60a4b774b0d0/?utm_source=claude_desktop). *arXiv preprint*. 12 citations.
-- Korznikov, A. (2025). [The Rogue Scalpel: Activation Steering Compromises LLM Safety](https://consensus.app/papers/details/w:8f8c9994-27b6-4324-bed8-b5594c23983e/?utm_source=claude_desktop). *arXiv preprint*. 33 citations. ⭐
+- Korznikov, A. (2025). [The Rogue Scalpel: Activation Steering Compromises LLM Safety](https://consensus.app/papers/details/w:8f8c9994-27b6-4324-bed8-b5594c23983e/?utm_source=claude_desktop). *arXiv preprint*. 33 citations. arXiv:2509.22067v2. ⭐ ✓
 - Kundu, R. (2026). [Pulling The REINS: Training-Free Safety Alignment of Video Diffusion Models via Representation Steering](https://consensus.app/papers/details/w:59675a2f-8be7-4dea-ad49-d55b25fa7a8c/?utm_source=claude_desktop). *arXiv preprint*. 3 citations.
 - Kwon, A. (2026). [Breaking Refusal in the First Half: A Mechanistic Study of the Prefill Jailbreak](https://consensus.app/papers/details/w:9e145dea-5b5e-478a-9ef1-47ff55411c61/?utm_source=claude_desktop). *arXiv preprint*. 0 citations.
 - Kwon, H. (2026). [ALTSTEER: Selective Safety Steering for Moving Beyond Hard Refusals to Constructive Alternatives](https://consensus.app/papers/details/w:d2e96472-d29b-45aa-a5b8-42bc2ecc38fa/?utm_source=claude_desktop). *EMNLP 2026*. 1 citations.
-- Lee, B. W. (2025). [Programming Refusal with Conditional Activation Steering](https://consensus.app/papers/details/w:0525a729-1058-49c4-a43c-5df264e01c45/?utm_source=claude_desktop). *ICLR 2025*. 300 citations. ⭐
+- Lee, B. W. (2025). [Programming Refusal with Conditional Activation Steering](https://consensus.app/papers/details/w:0525a729-1058-49c4-a43c-5df264e01c45/?utm_source=claude_desktop). *ICLR 2025 (Spotlight)*. 300 citations. arXiv:2409.05907v3. ⭐ ✓
 - Li, J. (2026). [Superficial Safety Alignment Hypothesis](https://consensus.app/papers/details/w:3f4fdedc-49df-4fa2-a7b7-b923f91a980b/?utm_source=claude_desktop). *ICLR 2026*. 20 citations.
-- Li, J. (2026). [Do VLMs Share Safety Neurons Across Modalities?](https://consensus.app/papers/details/w:a1aea01e-5d6a-4e36-8860-208602da5fdf/?utm_source=claude_desktop). *EMNLP 2026*. 3 citations. ⭐
+- Li, J. (2026). [Do VLMs Share Safety Neurons Across Modalities?](https://consensus.app/papers/details/w:a1aea01e-5d6a-4e36-8860-208602da5fdf/?utm_source=claude_desktop). *EMNLP 2026*. 3 citations. DOI 10.18653/2026.emnlp-main.471. ⭐ ✓
 - Li, K. (2023). [Inference-Time Intervention: Eliciting Truthful Answers from a Language Model](https://consensus.app/papers/details/w:d22c7170-afcf-47a3-847c-7e12b63c6906/?utm_source=claude_desktop). *NeurIPS 2023*. 2001 citations.
 - Li, Q. (2025). [Internal Activation Revision: Safeguarding Vision Language Models Without Parameter Update](https://consensus.app/papers/details/w:498cb6be-70bb-4346-85c4-3ddf802e2079/?utm_source=claude_desktop). *AAAI 2025*. 25 citations.
 - Li, Y. (2026). [Analysing the Safety Pitfalls of Steering Vectors](https://consensus.app/papers/details/w:e4bffd97-1153-4ded-80c4-10a61c316375/?utm_source=claude_desktop). *Findings of ACL 2026*. 21 citations.
@@ -582,7 +603,7 @@ None has been verified against full text (see the provenance note at the top).
 - Sprejer, E. (2026). [Mind the Performance Gap: Capability-Behavior Trade-offs in Feature Steering](https://consensus.app/papers/details/w:2acbe0a4-3edd-4939-afe4-91f7b0be393a/?utm_source=claude_desktop). *arXiv preprint*. 5 citations.
 - Stein, E. V. (2026). [BabelSteering: Multilingual Safety Alignment via English Steering Vectors](https://consensus.app/papers/details/w:5d81dca0-4345-4304-a930-69ab37dfbe67/?utm_source=claude_desktop). *arXiv preprint*. 5 citations.
 - Stickland, A. C. (2024). [Steering Without Side Effects: Improving Post-Deployment Control of Language Models](https://consensus.app/papers/details/w:d6fa2ac3-90e1-4e84-bf6e-016763ec3106/?utm_source=claude_desktop). *arXiv preprint*. 70 citations.
-- Tan, D. (2024). [Analyzing the Generalization and Reliability of Steering Vectors](https://consensus.app/papers/details/w:d917e7b4-2a92-4658-aeff-bfbcddfee2f2/?utm_source=claude_desktop). *arXiv preprint*. 195 citations. ⭐
+- Tan, D. (2024). [Analyzing the Generalization and Reliability of Steering Vectors](https://consensus.app/papers/details/w:d917e7b4-2a92-4658-aeff-bfbcddfee2f2/?utm_source=claude_desktop). *arXiv preprint*. 195 citations. arXiv:2407.12404v8. ⭐ ✓
 - Templeton, A. (2026). [Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet](https://consensus.app/papers/details/w:661cb70c-4977-4731-ae46-bebaaabdf21b/?utm_source=claude_desktop). *arXiv preprint*. 1023 citations.
 - Teo, R. S. Y. (2025). [The Blessing and Curse of Dimensionality in Safety Alignment](https://consensus.app/papers/details/w:681c53eb-eeb5-4924-882c-e9b1dc12f279/?utm_source=claude_desktop). *COLM 2025*. 11 citations.
 - Turner, A. (2023). [Steering Language Models With Activation Engineering](https://consensus.app/papers/details/w:53caa8d2-14a7-4c23-b4d1-9e5721671167/?utm_source=claude_desktop). *arXiv preprint*. 1826 citations.
@@ -600,7 +621,7 @@ None has been verified against full text (see the provenance note at the top).
 - Xie, Y. (2025). [Beyond Surface Alignment: Rebuilding LLMs Safety Mechanism via Probabilistically Ablating Refusal Direction](https://consensus.app/papers/details/w:4bb433b5-0073-4fb4-9e72-47d1730bb59a/?utm_source=claude_desktop). *Findings of EMNLP 2025*. 22 citations.
 - Xiong, C. (2026). [Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models](https://consensus.app/papers/details/w:6ce58454-c69b-448b-9fde-fcafef75028f/?utm_source=claude_desktop). *arXiv preprint*. 19 citations.
 - Xu, Z. (2024). [SafeDecoding: Defending against Jailbreak Attacks via Safety-Aware Decoding](https://consensus.app/papers/details/w:ea86a49b-ab6e-433b-b727-da241a8b81c5/?utm_source=claude_desktop). *ACL 2024*. 410 citations.
-- Yang, H. (2026). [Does Steering Break Your Model? A Multi-Dimensional Evaluation Suite for LLM Steering Methods](https://consensus.app/papers/details/w:4721f965-d4c3-46bf-847b-f8a16044c7b2/?utm_source=claude_desktop). *arXiv preprint*. 3 citations. ⭐
+- Yang, H. (2026). [Does Steering Break Your Model? A Multi-Dimensional Evaluation Suite for LLM Steering Methods](https://consensus.app/papers/details/w:4721f965-d4c3-46bf-847b-f8a16044c7b2/?utm_source=claude_desktop). *arXiv preprint*. 3 citations. arXiv:2610.07722v1. ⭐ ✓
 - Yang, J. (2026). [Steering to Say No: Configurable Refusal via Activation Steering in Vision Language Models](https://consensus.app/papers/details/w:1ea09685-a7d6-434b-a446-ca339f788679/?utm_source=claude_desktop). *arXiv preprint*. 6 citations.
 - Yeo, W. J. (2025). [Understanding Refusal in Language Models with Sparse Autoencoders](https://consensus.app/papers/details/w:42033430-f7f6-460d-b38d-8351d24e70b9/?utm_source=claude_desktop). *Findings of EMNLP 2025*. 34 citations.
 - Yeon, J. (2025). [Graph-Regularized Sparse Autoencoders for LLM Safety Steering](https://consensus.app/papers/details/w:343910b9-61b0-414f-b673-24bd00c9b95d/?utm_source=claude_desktop). *arXiv preprint*. 6 citations.
@@ -611,13 +632,14 @@ None has been verified against full text (see the provenance note at the top).
 - Zhang, P. (2026). [Differentiated Directional Intervention: A Framework for Evading LLM Safety Alignment](https://consensus.app/papers/details/w:278411b2-2a76-4d66-801d-e8b3b0f74bcd/?utm_source=claude_desktop). *AAAI 2026*. 9 citations.
 - Zhang, X. (2026). [SteerProbe: Learning to Bypass Safety Steering in Vision-Language Models](https://consensus.app/papers/details/w:783c9974-0414-477a-85c3-4f3e92519b4b/?utm_source=claude_desktop). *arXiv preprint*. 0 citations.
 - Zhang, Y. (2026). [Bleeding Pathways: Vanishing Discriminability in LLM Hidden States Fuels Jailbreak Attacks](https://consensus.app/papers/details/w:d584e2a0-0765-4dfa-a777-e012218e482e/?utm_source=claude_desktop). *NDSS 2026*. 11 citations.
-- Zhao, J. (2025). [LLMs Encode Harmfulness and Refusal Separately](https://consensus.app/papers/details/w:9a1dc4d5-3990-427d-a727-83916f569496/?utm_source=claude_desktop). *NeurIPS 2025*. 176 citations. ⭐
+- Zhao, J. (2025). [LLMs Encode Harmfulness and Refusal Separately](https://consensus.app/papers/details/w:9a1dc4d5-3990-427d-a727-83916f569496/?utm_source=claude_desktop). *NeurIPS 2025*. 176 citations. arXiv:2507.11878v5. ⭐ ✓
 - Zhao, W. (2025). [AdaSteer: Your Aligned LLM is Inherently an Adaptive Jailbreak Defender](https://consensus.app/papers/details/w:6a2fbffd-b0aa-4f5b-ac39-599def22ce8a/?utm_source=claude_desktop). *EMNLP 2025*. 58 citations.
 - Zheng, Z. (2026). [SAHs: Unraveling Safety Attention Heads in Large Vision-Language Models](https://consensus.app/papers/details/w:169ce968-415e-4138-8d8b-29de7f9d617b/?utm_source=claude_desktop). *IEEE TCSVT*. 18 citations.
 - Zhou, Z. (2024). [How Alignment and Jailbreak Work: Explain LLM Safety through Intermediate Hidden States](https://consensus.app/papers/details/w:6b8bf7f2-b6a8-45a8-9c52-029bdd0ec856/?utm_source=claude_desktop). *Findings of EMNLP 2024*. 161 citations.
 - Zhou, Z. (2025). [On the Role of Attention Heads in Large Language Model Safety](https://consensus.app/papers/details/w:dfd83b99-52c9-4618-b4af-0230d6380f7d/?utm_source=claude_desktop). *ICLR 2025*. 118 citations.
 - Zhu, X. (2026). [Principled Steering via Null-space Projection for Jailbreak Defense in Vision-Language Models](https://consensus.app/papers/details/w:bb8c278a-bc80-4c84-8ba9-5a98ae69e360/?utm_source=claude_desktop). *CVPR 2026*. 12 citations.
 - Zou, A. (2023). [Representation Engineering: A Top-Down Approach to AI Transparency](https://consensus.app/papers/details/w:06d5ef30-502c-4b37-935f-9a7ec57a2d75/?utm_source=claude_desktop). *arXiv preprint*. 2506 citations.
-- Zou, A. (2024). [Improving Alignment and Robustness with Circuit Breakers](https://consensus.app/papers/details/w:9b6d0dd3-c402-4b69-8254-fc6abee4b387/?utm_source=claude_desktop). *NeurIPS 2024*. 534 citations. ⭐
+- Zou, A. (2024). [Improving Alignment and Robustness with Circuit Breakers](https://consensus.app/papers/details/w:9b6d0dd3-c402-4b69-8254-fc6abee4b387/?utm_source=claude_desktop). *NeurIPS 2024*. 534 citations. arXiv:2406.04313v4. ⭐ ✓
 
-⭐ = in the ten-paper reading list (section 6).
+Links point to Consensus records. For the ten verified papers the canonical source actually read
+is recorded in `verification.source` in `data/papers.json`.

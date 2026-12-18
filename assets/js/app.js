@@ -7,7 +7,8 @@ const FACETS = [
   { key: 'intervention_site', label: 'Intervenes at' },
   { key: 'needs_training',    label: 'Training needed' },
   { key: 'modality',          label: 'Modality' },
-  { key: 'evidence_strength', label: 'Evidence' }
+  { key: 'evidence_strength', label: 'Evidence' },
+  { key: 'verified',          label: 'Verification' }
 ];
 
 const PRETTY = {
@@ -34,7 +35,9 @@ const PRETTY = {
   'full': 'Full fine-tuning',
   'vs-finetuning': 'Vs. fine-tuning',
   'tradeoffs': 'Trade-offs',
-  'n/a': 'n/a'
+  'n/a': 'n/a',
+  'abstract-verified': 'Checked vs. source',
+  'unchecked': 'Not checked'
 };
 const pretty = v => PRETTY[v] || (v ? v[0].toUpperCase() + v.slice(1) : '');
 
@@ -115,10 +118,12 @@ function card(p) {
       <span class="dot">·</span>${esc(p.year)}
       <span class="dot">·</span>${esc(p.venue || 'preprint')}
       ${p.citations != null ? `<span class="dot">·</span>${p.citations} citations` : ''}
-      ${p.full_text_verified ? '<span class="dot">·</span>full text checked' : ''}
+      ${p.verified === 'abstract-verified' ? '<span class="dot">·</span><span class="ok">checked vs. source</span>' : ''}
     </div>
     ${p.headline_result ? `<p class="result">${esc(p.headline_result)}</p>` : ''}
     ${p.caveats ? `<p class="caveat"><b>Scope:</b> ${esc(p.caveats)}</p>` : ''}
+    ${p.models_note ? `<p class="caveat"><b>Models:</b> ${esc(p.models_note)}</p>` : ''}
+    ${p.verification ? `<p class="caveat verified"><b>Verified ${esc(p.verification.date)}:</b> ${esc(p.verification.notes || '')}</p>` : ''}
     <div class="tags">
       ${stance}
       <span class="tag neutral">${pretty(p.method_family)}</span>
@@ -161,7 +166,9 @@ document.getElementById('reset').addEventListener('click', () => {
 fetch('data/papers.json')
   .then(r => r.json())
   .then(d => {
-    PAPERS = d.papers || [];
+    PAPERS = (d.papers || []).map(p => Object.assign(p, {
+      verified: p.verification ? p.verification.status : 'unchecked'
+    }));
     if (PAPERS.some(p => p.id.startsWith('fixture-')))
       document.getElementById('fixtureBanner').classList.add('on');
     render();
