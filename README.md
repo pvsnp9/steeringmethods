@@ -53,7 +53,7 @@ diagram of the transformer, a consensus-vs-disagreement view, and a gaps panel r
 
 ## Verification status
 
-The ten reading-list papers were checked on 2026-12-18 against their canonical pages (arXiv API by
+Eleven records were checked on 2026-12-18 — the ten reading-list papers plus Labunets 2026, the keystone of gap 1. The ten reading-list papers were checked against their canonical pages (arXiv API by
 title, ACL Anthology, publisher DOI). Titles, author counts, venues and every recorded claim held.
 Three corrections came out of it:
 

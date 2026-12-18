@@ -2325,14 +2325,16 @@
    ],
    "modality": "text",
    "models": [
-    "OLMo-2-0425-1B-Instruct"
+    "OLMo-2-0425-1B-Instruct",
+    "OLMo-2-0425-1B base / SFT / DPO / RLVR1 checkpoints (descriptive comparison)"
    ],
    "benchmarks": [
-    "refusal vector ablation attacks"
+    "single-vector refusal ablation (layer 8)",
+    "controlled fine-tuning: 40 camel-ai/chemistry prompts"
    ],
-   "headline_result": "In a case study of OLMo-2-0425-1B-Instruct, the refusal direction and refusal subspace are explained by activation updates from refusal-completion first-token losses: repetitive refusal starts concentrate gradients and refusal features into a low-rank subspace, and that concentration is what makes ablation attacks work. Diverse refusal starts raise the stable rank of gradients and activation changes, making refusal harder to remove by vector ablation - a 'hardening lever' located in the training data.",
+   "headline_result": "MEASURED: in OLMo-2-0425-1B-Instruct, refusal brittleness is associated with repetitive refusal starts, which co-occur with concentration of gradients and refusal features in a low-dimensional subspace; in controlled fine-tuning varying the number of distinct refusal first-token buckets (m = 1, 4, 8, 12, 16) on 40 fixed chemistry prompts, more diverse refusal starts are associated with higher refusal-residual stable rank and smaller refusal deltas under single-vector ablation. CONJECTURED: that refusal-completion first-token gradients produce the refusal direction - the abstract says they 'explain' it, the body says 'we conjecture' and 'we hypothesize'. The abstract frames the result as 'evidence of a hardening lever', and the conclusion says diversity alone is 'unlikely a complete defense'.",
    "evidence_strength": "empirical",
-   "caveats": "One 1B model, frozen-model analyses plus controlled synthetic fine-tuning; preprint with 2 citations. If it replicates at scale, it reframes the direction-count dispute as a property of alignment data.",
+   "caveats": "Author-stated limits: one small model family, small English prompt sets; checkpoint comparison is descriptive and does not identify which training stage caused the geometry; first-token-only loss, batch size one; derivation does not cover DPO, RLHF or RLVR; multi-vector ablation, SAE steering and broader automated attacks are out of scope; stable rank does not measure causal mediation strength. Ablation effect sizes are reported in figures only, not in text. Preprint, single author.",
    "themes": [
     "mechanism",
     "defense",
@@ -2340,7 +2342,15 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2608.25390v2",
+   "models_note": "One small model family; the author calls it 'one small OLMo model family'. Nothing larger than 1B.",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2608.25390 and https://arxiv.org/html/2608.25390 (v2)",
+    "date": "2026-12-18",
+    "notes": "All five recorded abstract claims supported, but the body hedges the central mechanism ('conjecture', 'hypothesize') more than the abstract ('explain'). The body's term is 'controlled fine-tuning' on real chemistry prompts, where the abstract says 'synthetic'. Body read verbatim for ~40k characters, the rest via a model summary; figures with ablation effect sizes were not read, so full_text_verified stays false."
+   }
   },
   {
    "id": "lee-2025-cast",

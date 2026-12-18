@@ -10,9 +10,10 @@ behaviour without full retraining, covering both defensive uses and attacks.
 > account (both require a paid plan), so **no claim here has been confirmed against a paper's full
 > text**, and no forward-citation sweep was run.
 >
-> The ten reading-list papers in section 6 have since been checked independently against their
-> canonical pages (arXiv API, ACL Anthology, publisher DOI): titles, author counts, venues and every
-> claim recorded for them were confirmed, with the corrections noted below folded in. They carry
+> Eleven records have since been checked independently against their canonical pages (arXiv API,
+> ACL Anthology, publisher DOI): the ten reading-list papers in section 6, plus Labunets 2026, the
+> keystone of gap 1, whose body was also read. Titles, author counts, venues and every recorded claim
+> were confirmed, with the corrections noted below folded in. They carry
 > `verification.status: abstract-verified` in `data/papers.json`. The other 136 records remain
 > unchecked.
 >
@@ -454,13 +455,18 @@ into 4, durability into 7); one candidate, steering-aware refusal, is parked for
 The ordering principle changed from v1: constructive gaps that extend the field now outrank audit
 gaps that correct its record.
 
-1. **Treat refusal geometry as the dependent variable of alignment data.** Labunets' OLMo-2-1B
-   case study suggests the one-direction-vs-cones dispute is measuring refusal-data style, not a
-   property of models: repetitive refusal prefixes concentrate gradients into the low-rank subspace
-   that makes ablation work. Align matched 1B models on a prefix-diversity × category-breadth grid
-   and measure dimensionality, ablation cost, separation-metric predictivity and over-refusal
-   width as *outcomes*. Prediction: all four track the data knob, and Arditi's picture and
-   Wollschläger's are both reproducible from one base model.
+1. **Test whether refusal geometry is a product of alignment data.** One hedged case study —
+   Labunets, on OLMo-2-1B — finds refusal brittleness *associated* with repetitive refusal starts
+   and low-rank gradient concentration, and finds more diverse starts go with higher stable rank and
+   smaller ablation deltas. Its mechanism is explicitly a conjecture, its evidence is one 1B model,
+   40 chemistry prompts and single-vector ablation, and its author judges diversity alone "unlikely
+   a complete defense". If the association is causal and survives scale, the one-direction-vs-cones
+   dispute becomes a covariate of an uncontrolled data property. Stage 1: replicate and push past the
+   paper's stated limits (broad prompts, full-sequence loss). Stage 2: a prefix-diversity ×
+   category-breadth grid under SFT, then repeated under DPO, which the paper's derivation does not
+   cover, measuring dimensionality, single- *and* multi-direction ablation cost, separation-metric
+   predictivity and over-refusal width as outcomes. A Stage 1 null would close the hypothesis, which
+   is a result in its own right.
 2. **Defend at the harm-commit stage, not the refusal stage.** The harmfulness representation
    survives prefill (probe 0.91–0.98 while refusal drops to chance), jailbreaks, language shift
    and adversarial fine-tuning; refusal does not — yet defenses gate on refusal. Harm-gated
@@ -469,8 +475,10 @@ gaps that correct its record.
    vector-stacking should break, which makes the immune-system architecture falsifiable.
 3. **Quantify the hardening-vs-steerability frontier.** Anti-ablation hardening wants high-rank
    refusal; the deployer's own conditional steering wants a compact handle. Measure both on one
-   checkpoint at increasing hardening strength, then test a synthesis: a low-rank refusal subspace
-   under a basis private to the deployer, falsifiable by a subspace-recovery attack.
+   checkpoint at increasing hardening strength — against multi-direction ablation (Piras' SOM
+   directions, rank-k projection), not just the single-vector attack Labunets tested, since raising
+   rank may only raise the attacker's rank. Then test a synthesis: a low-rank refusal subspace under
+   a basis private to the deployer, falsifiable by a subspace-recovery attack.
 4. **A therapeutic index for steering dose.** Effects are inverted-U in coefficient and overdose
    reads as coherence collapse that judges score as attack success. Re-evaluate five defenses and
    three attacks as dose-response curves with coherence-gated endpoints, layer fixed by protocol
@@ -529,8 +537,8 @@ Venue corrections and dropped qualifiers found during that check are folded into
 ## 7. Full reference list
 
 All 147 papers, alphabetical by first author. Links are exactly as the Consensus search tool
-returned them. Entries marked *arXiv preprint* are not peer reviewed. ✓ marks the ten papers
-checked against their canonical pages; ⭐ marks the reading list (they are the same ten).
+returned them. Entries marked *arXiv preprint* are not peer reviewed. ✓ marks the 11 records
+checked against their canonical pages; ⭐ marks the ten-paper reading list.
 
 - Abu Shairah, H. (2026). [Turning the Spell Around: Lightweight Alignment Amplification via Rank-One Safety Injection](https://consensus.app/papers/details/w:c40e591b-f754-4320-9e0c-848fb60e1b5d/?utm_source=claude_desktop). *EMNLP 2026*. 9 citations.
 - Adila, D. (2026). [Weight Updates as Activation Shifts: A Principled Framework for Steering](https://consensus.app/papers/details/w:1a8f7f7e-cde1-42aa-aacf-5d16199d06a9/?utm_source=claude_desktop). *ICML 2026*. 10 citations.
@@ -596,7 +604,7 @@ checked against their canonical pages; ⭐ marks the reading list (they are the 
 - Kundu, R. (2026). [Pulling The REINS: Training-Free Safety Alignment of Video Diffusion Models via Representation Steering](https://consensus.app/papers/details/w:59675a2f-8be7-4dea-ad49-d55b25fa7a8c/?utm_source=claude_desktop). *arXiv preprint*. 3 citations.
 - Kwon, A. (2026). [Breaking Refusal in the First Half: A Mechanistic Study of the Prefill Jailbreak](https://consensus.app/papers/details/w:9e145dea-5b5e-478a-9ef1-47ff55411c61/?utm_source=claude_desktop). *arXiv preprint*. 0 citations.
 - Kwon, H. (2026). [ALTSTEER: Selective Safety Steering for Moving Beyond Hard Refusals to Constructive Alternatives](https://consensus.app/papers/details/w:d2e96472-d29b-45aa-a5b8-42bc2ecc38fa/?utm_source=claude_desktop). *EMNLP 2026*. 1 citations.
-- Labunets, A. (2026). [Refusal geometry reflects refusal training: diverse refusal prefixes can raise stable rank and weaken refusal vector ablation attacks](https://consensus.app/papers/details/w:19384a1a-c967-4fd0-8b49-c4529e2e19c9/?utm_source=claude_desktop). *arXiv preprint*. 2 citations. DOI 10.48550/arxiv.2608.25390.
+- Labunets, A. (2026). [Refusal geometry reflects refusal training: diverse refusal prefixes can raise stable rank and weaken refusal vector ablation attacks](https://consensus.app/papers/details/w:19384a1a-c967-4fd0-8b49-c4529e2e19c9/?utm_source=claude_desktop). *arXiv preprint*. 2 citations. arXiv:2608.25390v2. ✓
 - Lee, B. W. (2025). [Programming Refusal with Conditional Activation Steering](https://consensus.app/papers/details/w:0525a729-1058-49c4-a43c-5df264e01c45/?utm_source=claude_desktop). *ICLR 2025 (Spotlight)*. 300 citations. arXiv:2409.05907v3. ⭐ ✓
 - Li, J. (2026). [Superficial Safety Alignment Hypothesis](https://consensus.app/papers/details/w:3f4fdedc-49df-4fa2-a7b7-b923f91a980b/?utm_source=claude_desktop). *ICLR 2026*. 20 citations.
 - Li, J. (2026). [Do VLMs Share Safety Neurons Across Modalities?](https://consensus.app/papers/details/w:a1aea01e-5d6a-4e36-8860-208602da5fdf/?utm_source=claude_desktop). *EMNLP 2026*. 3 citations. DOI 10.18653/2026.emnlp-main.471. ⭐ ✓
@@ -680,5 +688,5 @@ checked against their canonical pages; ⭐ marks the reading list (they are the 
 - Zou, A. (2023). [Representation Engineering: A Top-Down Approach to AI Transparency](https://consensus.app/papers/details/w:06d5ef30-502c-4b37-935f-9a7ec57a2d75/?utm_source=claude_desktop). *arXiv preprint*. 2506 citations.
 - Zou, A. (2024). [Improving Alignment and Robustness with Circuit Breakers](https://consensus.app/papers/details/w:9b6d0dd3-c402-4b69-8254-fc6abee4b387/?utm_source=claude_desktop). *NeurIPS 2024*. 534 citations. arXiv:2406.04313v4. ⭐ ✓
 
-Links point to Consensus records. For the ten verified papers the canonical source actually read
+Links point to Consensus records. For verified records the canonical source actually read
 is recorded in `verification.source` in `data/papers.json`.

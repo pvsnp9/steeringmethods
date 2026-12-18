@@ -214,3 +214,26 @@ access and a thicker evidence base than one paper).
 **Next step for #1**: pilot = reproduce Labunets' OLMo-2-1B analysis, then a 2×3 grid (prefix
 diversity × category breadth) of alignment runs; the measurement protocols already exist in Wang
 2026 (dimensionality) and Braun 2025 (separation).
+
+---
+
+## Addendum — verification of the gap-1 keystone (2026-12-18)
+
+Labunets 2026 (arXiv:2608.25390v2) was checked against its abstract and body after this session.
+The abstract claims hold, but three findings change how gap 1 should be stated:
+
+1. **The mechanism is a conjecture.** The abstract says first-token refusal gradients "explain" the
+   refusal direction; the body says "we conjecture" and "we hypothesize". Only the association between
+   refusal-start diversity, stable rank and ablation deltas is measured.
+2. **The evidence base is narrow by the author's own account:** one 1B OLMo family, 40 chemistry
+   prompts, first-token-only loss, batch size one, single-vector ablation; DPO/RLHF/RLVR not covered
+   by the derivation; ablation effect sizes appear only in figures.
+3. **The author does not claim a defense:** diversity alone is "unlikely a complete defense".
+
+Consequences: gap 1 is reframed from "the dispute measures data style" to "one hedged study
+conjectures it; here is the test", and split into a replicate-and-extend Stage 1 and the grid as
+Stage 2, with DPO added because the paper's derivation stops at SFT. Gap 3 now requires measuring
+hardening against multi-direction ablation, which Labunets left out of scope and which Piras and
+Shi show is exactly the attack rank-hardening invites. The rank-1 placement stands — the gap is
+thin by design, and its Stage 1 is a cheap, direct response to the paper's own stated limits — but
+that is now a judgement call rather than an obvious ordering.
