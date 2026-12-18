@@ -4,50 +4,160 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Steering Methods for AI Safety — Literature Survey</title>
-<meta name="description" content="A literature survey of inference-time and representation-level steering methods for refusal behavior and harm prevention in LLMs and vision-language models.">
+<meta name="description" content="An interactive literature survey of inference-time and representation-level steering methods for refusal behavior and harm prevention in LLMs and vision-language models.">
+<meta name="theme-color" content="#060907">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
+<body class="crt">
 
-<header class="site">
+<header class="term-top">
   <div class="wrap">
-    <h1>Steering Methods for AI Safety</h1>
-    <p class="sub">
-      Inference-time and representation-level interventions that change refusal behavior and
-      prevent harm in language and vision-language models — covering both defensive uses and
-      attacks such as refusal-direction ablation.
-    </p>
-    <div class="fixture-banner" id="fixtureBanner">
-      <strong>Fixture data.</strong> The records loaded are hand-written placeholders used to
-      validate the schema and renderer. They are not real papers and must not be cited.
+    <div class="titlebar">
+      <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="ttl">survey@steering: ~/refusal-and-harm — 147 papers</span>
+      <span class="kbd-hint"><kbd>1</kbd>–<kbd>7</kbd> views · <kbd>/</kbd> command · <kbd>?</kbd> help</span>
     </div>
+    <nav class="tabs" role="tablist" aria-label="Views" id="tabs"></nav>
   </div>
 </header>
 
 <div class="wrap">
-<div class="layout">
+  <section class="hero">
+    <div class="prompt"><span class="u">survey</span>@<span class="p">steering</span>:<span class="d">~</span>$ <span id="typed"></span><span class="cursor" aria-hidden="true"></span></div>
+    <h1 class="glow">Steering Methods for AI Safety</h1>
+    <p class="sub">Inference-time and representation-level interventions on refusal and harm prevention
+      in LLMs and vision-language models, defensive and adversarial. Built from Consensus search
+      abstracts; 11 of 147 records checked against their canonical source.</p>
+    <div class="fixture-banner" id="fixtureBanner"><b>Fixture data.</b> These records are hand-written
+      placeholders, not real papers. Do not cite.</div>
+  </section>
 
-  <aside class="facets">
-    <input type="search" id="search" placeholder="Search title, model, benchmark…" autocomplete="off">
-    <div id="facetHost"></div>
-    <button id="reset">Clear all filters</button>
-  </aside>
+  <!-- 1. overview -->
+  <section class="view" id="v-overview" role="tabpanel">
+    <div class="cmd"><span class="s">$</span> <span class="c">survey</span> <span class="f">--stats</span></div>
+    <div class="stats" id="stats"></div>
 
-  <main>
-    <div class="resbar">
-      <span class="count" id="count">—</span>
-      <span id="countNote"></span>
-      <select id="sort">
-        <option value="citations">Most cited</option>
-        <option value="year">Newest first</option>
-        <option value="year-asc">Oldest first</option>
-        <option value="title">Title A–Z</option>
-      </select>
+    <div class="cmd"><span class="s">$</span> <span class="c">cat</span> summary.md <span class="h"># click a line to expand</span></div>
+    <div class="panel"><ul class="log" id="summary"></ul></div>
+
+    <div class="cmd"><span class="s">$</span> <span class="c">wc</span> <span class="f">-l</span> papers/* <span class="h"># click a bar to list those papers</span></div>
+    <div class="grid2">
+      <div class="panel"><div class="panel-h"><span class="t">by year</span><span class="sp"></span><span>papers</span></div><div class="panel-b"><div class="hbars" id="byYear"></div></div></div>
+      <div class="panel"><div class="panel-h"><span class="t">by method family</span><span class="sp"></span><span>papers</span></div><div class="panel-b"><div class="hbars" id="byFamily"></div></div></div>
     </div>
-    <div id="results"></div>
-  </main>
+    <p class="note">2026 holds 85 of 147 records. Consensus ranks by relevance, not date, so this shape reflects the field's growth and the search engine's coverage together.</p>
+  </section>
 
+  <!-- 2. taxonomy -->
+  <section class="view" id="v-taxonomy" role="tabpanel">
+    <div class="cmd"><span class="s">$</span> <span class="c">taxonomy</span> <span class="f">--matrix</span> <span class="h"># method family × facet; hatched cells are empty</span></div>
+    <p class="lede">Every cell counts papers. Empty cells are where nobody in the corpus has worked, which is where several research gaps come from. Click a cell to list its papers; hover a row name for the method's definition.</p>
+    <div class="controls">
+      <span class="ctl-l">columns</span><span class="seg" id="colSeg"></span>
+      <span class="ctl-l">value</span><span class="seg" id="normSeg"></span>
+      <span class="scale"><span id="scaleLo">0</span><span class="ramp"></span><span id="scaleHi"></span></span>
+    </div>
+    <div class="panel"><div class="panel-b heat-wrap"><table class="heat" id="heat"></table></div></div>
+    <div class="taxo-info" id="taxoInfo"></div>
+    <div class="cmd" id="cellCmd"></div>
+    <div class="panel" id="cellPanel" hidden><ul class="plist" id="cellList"></ul></div>
+  </section>
+
+  <!-- 3. timeline -->
+  <section class="view" id="v-timeline" role="tabpanel">
+    <div class="cmd"><span class="s">$</span> <span class="c">git log</span> <span class="f">--graph --oneline</span> milestones <span class="h"># reading list + papers with ≥500 citations</span></div>
+    <p class="lede">The lineage, one lane per role. Records carry a year but no month, so order within a year is by citations, not by date.</p>
+    <div class="lanes-key" id="laneKey"></div>
+    <div class="panel"><div class="panel-b gitlog" id="gitlog"></div></div>
+
+    <div class="cmd"><span class="s">$</span> <span class="c">ls</span> <span class="f">--by</span> family,year <span class="h"># one square per paper</span></div>
+    <div class="controls"><span class="ctl-l">highlight role</span><span class="legend-btns" id="unitLegend"></span></div>
+    <div class="units" id="units"></div>
+    <p class="note">Ringed squares are reading-list papers. Hover for the title, click to open the record.</p>
+  </section>
+
+  <!-- 4. anatomy -->
+  <section class="view" id="v-anatomy" role="tabpanel">
+    <div class="cmd"><span class="s">$</span> <span class="c">anatomy</span> <span class="f">--where</span> <span class="h"># where in the model each paper intervenes</span></div>
+    <p class="lede">A schematic transformer with each intervention site marked by its paper count. Click a site to see which methods use it. The shaded band is the one claim about depth that independent groups agree on.</p>
+    <div class="controls">
+      <span class="ctl-l">role</span><span class="seg" id="anatStance"></span>
+      <span class="ctl-l">modality</span><span class="seg" id="anatModality"></span>
+    </div>
+    <div class="anat">
+      <div class="panel"><div class="panel-b"><svg id="anatSvg" viewBox="0 0 520 640" role="img" aria-label="Transformer diagram with intervention sites"></svg></div></div>
+      <div class="panel site-info"><div class="panel-b" id="siteInfo"></div></div>
+    </div>
+  </section>
+
+  <!-- 5. debates -->
+  <section class="view" id="v-debates" role="tabpanel">
+    <div class="cmd"><span class="s">$</span> <span class="c">grep</span> <span class="f">-c</span> agree corpus <span class="h"># points of consensus</span></div>
+    <div class="panel"><ul class="cons" id="consensus"></ul></div>
+    <div class="cmd"><span class="s">$</span> <span class="c">diff</span> <span class="f">--side-by-side</span> A B <span class="h"># open disagreements and their likely cause</span></div>
+    <div id="debates"></div>
+  </section>
+
+  <!-- 6. gaps -->
+  <section class="view" id="v-gaps" role="tabpanel">
+    <div class="cmd"><span class="s">$</span> <span class="c">gaps</span> <span class="f">--rank</span> <span class="h"># proposed order; reorder with the arrows</span></div>
+    <p class="lede">The ranking is yours to set. Your order is saved in this browser; <b>export</b> writes a <code>gaps.json</code> with the <code>rank</code> field filled, ready to commit. The coloured strip shows which survey themes each gap's supporting papers come from.</p>
+    <div class="controls">
+      <button class="btn" id="gapExport">export gaps.json</button>
+      <button class="btn" id="gapReset">reset to proposed</button>
+      <button class="btn" id="gapExpand">expand all</button>
+      <span class="note" id="gapState"></span>
+    </div>
+    <div class="lanes-key" id="themeKey"></div>
+    <div id="gapList"></div>
+  </section>
+
+  <!-- 7. papers -->
+  <section class="view" id="v-papers" role="tabpanel">
+    <div class="cmd"><span class="s">$</span> <span class="c">find</span> papers/ <span class="f">-filter</span> <span class="h"># faceted explorer</span></div>
+    <div class="layout">
+      <aside class="facets">
+        <input type="search" class="search" id="search" placeholder="grep title, model, benchmark…" autocomplete="off">
+        <div id="facetHost"></div>
+        <button class="btn" id="reset">clear filters</button>
+      </aside>
+      <main>
+        <div class="resbar">
+          <span class="count" id="count">—</span><span id="countNote"></span>
+          <select id="sort" aria-label="Sort">
+            <option value="citations">most cited</option>
+            <option value="year">newest first</option>
+            <option value="year-asc">oldest first</option>
+            <option value="title">title a–z</option>
+          </select>
+        </div>
+        <div id="results"></div>
+      </main>
+    </div>
+  </section>
+
+  <footer class="site">
+    Sources: <a href="survey.md">survey.md</a> · <a href="data/papers.json">papers.json</a> ·
+    <a href="data/gaps.json">gaps.json</a> · <a href="docs/gap-ideation.md">gap-ideation.md</a>.
+    Paper links go to the Consensus record the search returned. Claims are abstract-derived unless marked verified.
+  </footer>
 </div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Paper record">
+  <div class="drawer-h"><span id="drawerPath">less</span><span class="sp"></span><button class="btn" id="drawerClose">q close</button></div>
+  <div class="drawer-b" id="drawerBody"></div>
+  <div class="drawer-foot">— record — <kbd>q</kbd>/<kbd>Esc</kbd> to close</div>
+</aside>
+
+<div id="tip" role="tooltip"></div>
+
+<div class="cli">
+  <div class="out" id="cliOut" aria-live="polite"></div>
+  <form id="cliForm" autocomplete="off">
+    <label for="cliIn" class="prompt"><span class="u">survey</span>:<span class="d">~</span>$</label>
+    <input id="cliIn" placeholder="type help — e.g. grep circuit breakers · open arditi · cd gaps" spellcheck="false">
+  </form>
 </div>
 
 <script src="assets/js/app.js"></script>

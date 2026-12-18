@@ -6,11 +6,13 @@ harm prevention in LLMs and vision-language models.
 | File | What it is |
 |---|---|
 | `survey.md` | The written survey: executive summary, taxonomy, thematic sections, consensus vs. disagreements, gaps, reading list, full references |
-| `data/papers.json` | 146 paper records, one per paper — the source of truth for the page |
+| `data/papers.json` | 147 paper records, one per paper — the source of truth for the page |
 | `data/gaps.json` | Research gaps, kept separate so they can be re-ranked or rewritten without regenerating anything else |
+| `data/views.json` | Summary, taxonomy, consensus and debates for the page — generated from `survey.md` by `tools/build_views.py`; do not edit by hand |
 | `data/schema.json` | JSON Schema for a paper record |
 | `data/papers.sample.json` | Hand-written fixtures used to validate the schema and renderer; not real papers |
-| `index.html` + `assets/` | Faceted paper explorer, zero build step |
+| `index.html` + `assets/` | The interactive page (terminal theme), zero build step |
+| `tools/build_views.py` | Regenerates `data/views.json`; fails if a debate names a paper that is not in the corpus |
 
 ## Provenance
 
@@ -45,11 +47,28 @@ Refusal and harm prevention only. Truthfulness and hallucination steering (ACT, 
 Truth Forest, hallucination-detection probing) is deliberately out of scope — see the scope boundary
 note in `survey.md`. ITI and Geometry of Truth are kept as methodological ancestors.
 
-## Still to do
+## The page
 
-Phase 2 of the page: taxonomy matrix (method × intervention site), timeline, an intervention-site
-diagram of the transformer, a consensus-vs-disagreement view, and a gaps panel rendered from
-`data/gaps.json`.
+Seven views, switched with the tabs or keys `1`–`7`:
+
+| View | What it shows |
+|---|---|
+| overview | Corpus stats, the executive summary, papers by year and by method family |
+| taxonomy | Method family × role / site / training / modality / theme / year heatmap; empty cells are hatched; click a cell to list its papers |
+| timeline | A `git log --graph` of milestone papers (reading list + ≥500 citations), and a one-square-per-paper chart by family and year with role highlighting |
+| anatomy | A schematic transformer with each intervention site's paper count, filterable by role and modality |
+| debates | Points of consensus, and each open disagreement as a side-by-side diff with its likely cause |
+| gaps | The ranked gaps. Reorder with the arrows (saved in the browser); **export gaps.json** writes the file with `rank` filled in |
+| papers | The faceted explorer |
+
+Click any paper anywhere to open its full record. The command line at the bottom (`/` to focus)
+takes `help`, `grep <text>`, `open <id or title>`, `filter role=attack`, `cd <view>`, `crt`.
+
+After editing sections 1, 2 or 4 of `survey.md`, regenerate the page data:
+
+```bash
+python3 -I tools/build_views.py
+```
 
 ## Verification status
 
