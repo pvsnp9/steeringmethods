@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steering Methods for AI Safety — Literature Survey</title>
+<meta name="description" content="A literature survey of inference-time and representation-level steering methods for refusal behavior and harm prevention in LLMs and vision-language models.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <h1>Steering Methods for AI Safety</h1>
+    <p class="sub">
+      Inference-time and representation-level interventions that change refusal behavior and
+      prevent harm in language and vision-language models — covering both defensive uses and
+      attacks such as refusal-direction ablation.
+    </p>
+    <div class="fixture-banner" id="fixtureBanner">
+      <strong>Fixture data.</strong> The records loaded are hand-written placeholders used to
+      validate the schema and renderer. They are not real papers and must not be cited.
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<div class="layout">
+
+  <aside class="facets">
+    <input type="search" id="search" placeholder="Search title, model, benchmark…" autocomplete="off">
+    <div id="facetHost"></div>
+    <button id="reset">Clear all filters</button>
+  </aside>
+
+  <main>
+    <div class="resbar">
+      <span class="count" id="count">—</span>
+      <span id="countNote"></span>
+      <select id="sort">
+        <option value="citations">Most cited</option>
+        <option value="year">Newest first</option>
+        <option value="year-asc">Oldest first</option>
+        <option value="title">Title A–Z</option>
+      </select>
+    </div>
+    <div id="results"></div>
+  </main>
+
+</div>
+</div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

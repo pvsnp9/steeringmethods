@@ -1,0 +1,106 @@
+{
+  "_comment": "Gaps derived from data/papers.json on 2026-12-18. 'proposed_rank' is Claude's suggested ordering; 'rank' is left null for the researcher to set. Editing this file re-renders the page without touching papers.json or survey.md.",
+  "generated": "2026-12-18",
+  "gaps": [
+    {
+      "id": "gap-robustness-specificity-as-default",
+      "title": "Make robustness specificity a required reporting axis for every safety steering method",
+      "why": "Goyal & Daume show that every over-refusal steering method they test reduces over-refusal without harming general ability or harmful-query refusal, yet all substantially increase jailbreak vulnerability. Almost no defense paper in this corpus reports that axis, so published safety-utility Pareto fronts may be systematically optimistic.",
+      "testable_experiment": "Re-run the reported operating points of AlphaSteer, AdaSteer, SCANS, CAST and SafeConstellations under a fixed adaptive-attack suite (GCG, AutoDAN, PAIR, TAP plus a multi-turn attack) and report the change in ASR alongside the original over-refusal and utility numbers. Prediction: methods tuned on over-refusal lose more ASR headroom than methods tuned on harmful refusal.",
+      "supporting_papers": ["goyal-2026-specificity", "siu-2026-steeringsafety", "yang-2026-steerscope", "ding-2026-faithsteer"],
+      "evidence_density": "moderate",
+      "proposed_rank": 1,
+      "rank": null
+    },
+    {
+      "id": "gap-steering-vs-prompting-on-safety",
+      "title": "Settle whether any representation-level safety method beats prompting under matched compute",
+      "why": "SteerScope reports that no activation steering method it benchmarks beats a Prompt Steering baseline on the joint efficacy/side-effect balance, and Sprejer et al. find simple prompting gives the best overall balance. Neither evaluates refusal against jailbreaks specifically, so the field's central practical claim is untested on its own flagship task.",
+      "testable_experiment": "Matched-compute comparison on JailbreakBench and XSTest across three model families: prompt-only safety instruction, CAST, AlphaSteer, circuit breakers, and a LoRA safety fine-tune, scored on ASR, over-refusal, MMLU and coherence at matched target effect. Prediction: steering wins on over-refusal control and loses to fine-tuning on adaptive-attack ASR.",
+      "supporting_papers": ["yang-2026-steerscope", "sprejer-2026-performance-gap", "jin-2026-flas", "adila-2026-weight-activation-equivalence"],
+      "evidence_density": "moderate",
+      "proposed_rank": 2,
+      "rank": null
+    },
+    {
+      "id": "gap-visual-refusal-dimensionality",
+      "title": "Test whether the text-vision refusal dimensionality gap is a cause of the multimodal safety gap or a consequence of training data",
+      "why": "Li et al. report text safety concentrating in about 5 subspace directions while visual safety needs at least 50, and Mukhametgali reports 0.34-0.69 of the visual refusal cone orthogonal to the text cone. Both are correlational. Mukhametgali's language-only LoRA causal probe (100% text refusal, 30% image refusal) is the only causal evidence and comes from one model family.",
+      "testable_experiment": "Train matched VLMs where the only difference is the modality composition of safety supervision (text-only, image-only, balanced), then measure refusal subspace dimensionality per modality at matched refusal rates. Prediction: dimensionality tracks supervision composition, meaning the gap is a data artifact rather than an architectural property.",
+      "supporting_papers": ["li-2026-vlm-safety-neurons", "mukhametgali-2026-modality-cones", "dinca-2026-mars", "liu-2025-cmrm", "guo-2026-safety-geometry-collapse"],
+      "evidence_density": "thin",
+      "proposed_rank": 3,
+      "rank": null
+    },
+    {
+      "id": "gap-separation-metrics-predict-steerability",
+      "title": "Resolve whether activation separation predicts steerability",
+      "why": "Braun and Bhattarai report that separation metrics predict steerability, Bas & Novak report that they do not, and Billa's logit-lens profile predicts it at rho 0.86-0.91 on controlled concept families. The disagreement is unresolved and it determines whether a cheap pre-deployment check for safety steering exists at all.",
+      "testable_experiment": "Apply all three diagnostics (cosine similarity of training activation differences, class separation along the steering direction, Linear Accessibility Profile) to the SAME set of refusal and harmfulness behaviors across five models, and correlate each with measured steering effect. Prediction: the metrics agree on safety-alignment refusal, which is 1-dim steerable, and diverge on general-context refusal, which is not.",
+      "supporting_papers": ["braun-2025-unreliability", "bas-2025-what-can-we-steer", "bhattarai-2026-signatures", "billa-2026-lap", "wang-2026-steering-dimensionality"],
+      "evidence_density": "moderate",
+      "proposed_rank": 4,
+      "rank": null
+    },
+    {
+      "id": "gap-coherence-gated-judging",
+      "title": "Quantify how much reported steering-attack success is coherence collapse rather than harmful compliance",
+      "why": "Luo's matched protocol shows that aggressive SAE ablation mainly induces coherence collapse that automated safety judges score as unsafe, and Dang & Ngo report that Angular Steering collapses generation below 7B. If ungated judging is common, a fraction of the published ASR gains in the attack literature is measurement artifact.",
+      "testable_experiment": "Re-score the harmful outputs from three or four published steering-attack setups under a coherence gate (output must be both judge-unsafe AND coherent) and report the delta. Prediction: ASR drops most for methods using high steering coefficients and for models under 7B.",
+      "supporting_papers": ["luo-2026-matched-eval", "dang-2026-selective-steering", "vu-2025-angular", "korznikov-2025-rogue-scalpel"],
+      "evidence_density": "thin",
+      "proposed_rank": 5,
+      "rank": null
+    },
+    {
+      "id": "gap-white-box-to-black-box",
+      "title": "Establish which representation-level attacks imply a real deployment threat",
+      "why": "Mishra proves steered activations are non-surjective, so no prompt reproduces a steered state, and cautions against reading white-box steering success as black-box vulnerability. Meanwhile VISOR induces target activation patterns from an image alone and SteerProbe bypasses VLM steering defenses with output-only black-box queries. The field has no convention for separating the two threat models.",
+      "testable_experiment": "For each published refusal-ablation attack, attempt to construct a matched black-box realization (prompt, image or API-level) and report the ASR ratio between white-box and achievable black-box versions. Prediction: residual-stream ablation attacks have no black-box analogue, while input-channel steering (VISOR, SteerProbe) transfers.",
+      "supporting_papers": ["mishra-2026-non-surjective", "phute-2025-visor", "zhang-2026-steerprobe", "ghandeharioun-2024-personas"],
+      "evidence_density": "thin",
+      "proposed_rank": 6,
+      "rank": null
+    },
+    {
+      "id": "gap-multi-turn-steering",
+      "title": "Extend representation-level defenses to the multi-turn threat model",
+      "why": "Bullwinkel et al. report that single-turn defenses such as circuit breakers are generally ineffective against Crescendo-style multi-turn attacks because responses stay in a benign representation region, and Husieva et al. find multi-turn harmfulness directions become MORE separable across turns while staying weakly aligned with refusal. Only Hu et al. evaluate a steering defense in this setting.",
+      "testable_experiment": "Evaluate circuit breakers, AlphaSteer, AdaSteer and CAST against Crescendo, ActorAttack and X-Teaming with per-turn representation logging, and test whether a turn-indexed steering coefficient recovers the single-turn ASR. Prediction: fixed-coefficient methods degrade monotonically with turn count.",
+      "supporting_papers": ["zou-2024-circuit-breakers", "hu-2026-multi-turn-steering", "ball-2026-jailbreak-latent"],
+      "evidence_density": "thin",
+      "proposed_rank": 7,
+      "rank": null
+    },
+    {
+      "id": "gap-layer-selection-non-stationary",
+      "title": "Replace fixed-layer steering protocols with input-conditional layer selection",
+      "why": "Gu et al. find the most vulnerable layer is unstable and relocates after robustness training, Gadgil et al. show the best intervention layer varies by input, and Billa shows the standard middle-layer heuristic has no effect on two of five models. Nearly every defense in this corpus fixes a layer once.",
+      "testable_experiment": "Ablate layer-selection policy (fixed middle, best-on-validation, LAP-selected, input-conditional learned) while holding the steering vector and coefficient constant, measuring ASR and over-refusal across five models. Prediction: input-conditional selection narrows the cross-model variance that makes steering results hard to replicate.",
+      "supporting_papers": ["gu-2026-latent-robustness", "gadgil-2026-where-to-steer", "billa-2026-lap", "nanfack-2026-optimal-transport", "cakar-2026-activation-guided-gcg"],
+      "evidence_density": "moderate",
+      "proposed_rank": 8,
+      "rank": null
+    },
+    {
+      "id": "gap-steering-durability-post-deployment",
+      "title": "Characterize the durability of shipped steering interventions under downstream training",
+      "why": "Glass et al. report refusal ablation losing 69% of its effect under SFT but only 2% under RLHF, with the weight edit itself essentially intact and the fine-tuning update near-orthogonal to it. That is a single study on non-adversarial fine-tuning, and it governs whether steering can be a pre-release safety measure at all.",
+      "testable_experiment": "Embed a safety steering edit (ROSI or a refusal-amplifying vector), then apply SFT, DPO and RLHF on benign downstream data, measuring refusal rate and edit magnitude at checkpoints. Prediction: the behavioral effect decays with optimization pressure while the edit persists, so edit-presence audits will not detect loss of protection.",
+      "supporting_papers": ["glass-2026-finetuning-undo", "abushairah-2026-rosi", "qi-2024-finetuning-compromises", "guo-2026-refusal-unlearning"],
+      "evidence_density": "thin",
+      "proposed_rank": 9,
+      "rank": null
+    },
+    {
+      "id": "gap-harmfulness-vs-refusal-defense",
+      "title": "Build defenses on the harmfulness representation rather than the refusal representation",
+      "why": "Zhao et al. show the internal harmfulness belief is more robust to jailbreaks and to adversarial fine-tuning than the refusal decision, and that Latent Guard built on it matches Llama Guard 3 8B. Aziz et al. show the harmfulness direction survives in low-resource languages where refusal fails, and Kwon shows the harm probe reads 0.91-0.98 under a prefill attack that drops refusal to chance. Most deployed steering still targets refusal.",
+      "testable_experiment": "Head-to-head comparison of harmfulness-conditioned versus refusal-conditioned steering under matched gating, across jailbreaks, prefill attacks, low-resource languages and adversarial fine-tuning. Prediction: harmfulness-conditioned gating degrades more slowly under distribution shift.",
+      "supporting_papers": ["zhao-2025-harmfulness-refusal", "aziz-2026-low-resource", "kwon-2026-prefill", "chua-2026-harc", "wu-2026-dsh"],
+      "evidence_density": "moderate",
+      "proposed_rank": 10,
+      "rank": null
+    }
+  ]
+}
