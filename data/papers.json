@@ -2305,6 +2305,44 @@
    "full_text_verified": false
   },
   {
+   "id": "labunets-2026-refusal-geometry",
+   "title": "Refusal geometry reflects refusal training: diverse refusal prefixes can raise stable rank and weaken refusal vector ablation attacks",
+   "authors": [
+    "Labunets, A."
+   ],
+   "year": 2026,
+   "venue": "arXiv preprint",
+   "url": "https://consensus.app/papers/details/w:19384a1a-c967-4fd0-8b49-c4529e2e19c9/?utm_source=claude_desktop",
+   "citations": 2,
+   "doi": "10.48550/arxiv.2608.25390",
+   "method_family": "probing-analysis",
+   "intervention_site": "residual-stream",
+   "layers": "training-dynamics analysis; gradient and activation-update rank across layers",
+   "needs_training": "none",
+   "stance": [
+    "mechanism",
+    "defense"
+   ],
+   "modality": "text",
+   "models": [
+    "OLMo-2-0425-1B-Instruct"
+   ],
+   "benchmarks": [
+    "refusal vector ablation attacks"
+   ],
+   "headline_result": "In a case study of OLMo-2-0425-1B-Instruct, the refusal direction and refusal subspace are explained by activation updates from refusal-completion first-token losses: repetitive refusal starts concentrate gradients and refusal features into a low-rank subspace, and that concentration is what makes ablation attacks work. Diverse refusal starts raise the stable rank of gradients and activation changes, making refusal harder to remove by vector ablation - a 'hardening lever' located in the training data.",
+   "evidence_strength": "empirical",
+   "caveats": "One 1B model, frozen-model analyses plus controlled synthetic fine-tuning; preprint with 2 citations. If it replicates at scale, it reframes the direction-count dispute as a property of alignment data.",
+   "themes": [
+    "mechanism",
+    "defense",
+    "attacks",
+    "reliability"
+   ],
+   "central": false,
+   "full_text_verified": false
+  },
+  {
    "id": "lee-2025-cast",
    "title": "Programming Refusal with Conditional Activation Steering",
    "authors": [

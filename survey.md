@@ -444,33 +444,57 @@ detection-trained models were more susceptible.
 
 ## 5. Research gaps
 
-Ranked by my judgement of promise; see `data/gaps.json` for the machine-readable version with the
-`rank` field left null for you to set. Each has a testable experiment and a stated prediction.
+Recreated 2026-12-18 by a deep-reading pass (SCQA, tension mapping, inversion, first principles)
+followed by two-phase ideation; the full derivation, including the sixteen raw candidates and the
+frameworks applied to each survivor, is in `docs/gap-ideation.md`, and the machine-readable version
+with the `rank` field left for you is `data/gaps.json`. Three of the first-pass gaps were folded
+into these rather than dropped (separation metrics into 1, coherence gating and layer selection
+into 4, durability into 7); one candidate, steering-aware refusal, is parked for want of evidence.
 
-1. **Make robustness specificity a required reporting axis.** Goyal & Daumé show every over-refusal
-   steering method they test increases jailbreak vulnerability while looking clean on the usual
-   axes. Re-run the published operating points of AlphaSteer, AdaSteer, SCANS, CAST and
-   SafeConstellations under a fixed adaptive-attack suite and report the ASR delta.
-2. **Settle steering versus prompting on safety specifically.** SteerScope's negative result is on
-   general steering tasks; nobody has run the matched comparison on JailbreakBench and XSTest with
-   prompting, CAST, AlphaSteer, circuit breakers and a LoRA safety tune at matched compute.
-3. **Test whether the text-vision dimensionality gap is causal or a data artifact.** Train matched
-   VLMs differing only in modality composition of safety supervision, then measure refusal subspace
-   dimensionality per modality at matched refusal rates.
-4. **Resolve whether separation predicts steerability.** Apply all three diagnostics to the *same*
-   refusal and harmfulness behaviours across five models.
-5. **Quantify how much published attack success is coherence collapse.** Re-score three or four
-   published steering-attack setups under a coherence gate.
-6. **Establish which representation-level attacks imply a deployment threat.** For each published
-   refusal-ablation attack, attempt a matched black-box realization and report the ratio.
-7. **Extend representation-level defenses to multi-turn.** Only Hu et al. evaluate a steering defense
-   there; Bullwinkel et al. explain why single-turn defenses should be expected to fail.
-8. **Replace fixed-layer protocols with input-conditional layer selection.** Ablate layer-selection
-   policy while holding vector and coefficient constant across five models.
-9. **Characterize durability of shipped steering under downstream training.** One study (Glass 2026)
-   currently governs whether steering can be a pre-release safety measure.
-10. **Build defenses on harmfulness rather than refusal.** The harmfulness representation survives
-    jailbreaks, prefill, language shift and adversarial fine-tuning better than the refusal decision.
+The ordering principle changed from v1: constructive gaps that extend the field now outrank audit
+gaps that correct its record.
+
+1. **Treat refusal geometry as the dependent variable of alignment data.** Labunets' OLMo-2-1B
+   case study suggests the one-direction-vs-cones dispute is measuring refusal-data style, not a
+   property of models: repetitive refusal prefixes concentrate gradients into the low-rank subspace
+   that makes ablation work. Align matched 1B models on a prefix-diversity × category-breadth grid
+   and measure dimensionality, ablation cost, separation-metric predictivity and over-refusal
+   width as *outcomes*. Prediction: all four track the data knob, and Arditi's picture and
+   Wollschläger's are both reproducible from one base model.
+2. **Defend at the harm-commit stage, not the refusal stage.** The harmfulness representation
+   survives prefill (probe 0.91–0.98 while refusal drops to chance), jailbreaks, language shift
+   and adversarial fine-tuning; refusal does not — yet defenses gate on refusal. Harm-gated
+   steering at Son's shared commit stage, with a composable library of attack-class vectors
+   (Ball), tested exactly where refusal-gating fails; Xiong's externalities predict how naive
+   vector-stacking should break, which makes the immune-system architecture falsifiable.
+3. **Quantify the hardening-vs-steerability frontier.** Anti-ablation hardening wants high-rank
+   refusal; the deployer's own conditional steering wants a compact handle. Measure both on one
+   checkpoint at increasing hardening strength, then test a synthesis: a low-rank refusal subspace
+   under a basis private to the deployer, falsifiable by a subspace-recovery attack.
+4. **A therapeutic index for steering dose.** Effects are inverted-U in coefficient and overdose
+   reads as coherence collapse that judges score as attack success. Re-evaluate five defenses and
+   three attacks as dose-response curves with coherence-gated endpoints, layer fixed by protocol
+   as the route of administration, and report one comparable index per method-model pair.
+5. **Robustness specificity as a required third axis** (retained from v1). Every over-refusal
+   method Goyal & Daumé test silently gives back jailbreak robustness while passing two-axis
+   evaluation. Re-run published operating points under a fixed adaptive-attack suite.
+6. **Turn-indexed defense from rising multi-turn separability.** Husieva shows the harmfulness
+   signal *strengthens* across turns at end-of-turn positions — exactly where Bullwinkel shows
+   single-turn defenses are not looking. Gate steering on accumulated separability and test
+   against Crescendo, ActorAttack and X-Teaming.
+7. **An audit battery for the steering supply chain.** Poisoned shared vectors (4–6% of tokens),
+   compiled dormant backdoors, and behavioural decay under SFT with intact weights are all
+   published; no audit exists for any of them. Orthogonality certification, trigger sweeps and
+   post-fine-tune behavioural attestation, with measured detection rates.
+8. **A realizability ladder for representation attacks.** Report achievable black-box ASR over
+   white-box ASR per attack family: non-surjectivity (Mishra) predicts near-zero for
+   residual-stream ablation, near-one for input-channel attacks (VISOR, SteerProbe).
+9. **The multimodal corollary of gap 1.** Train matched VLMs varying only the modality mix of
+   safety supervision; prediction: the ~5-vs-≥50 dimensionality gap tracks supervision, not
+   architecture, and balanced supervision makes textual refusal directions transfer unaided.
+10. **The matched-compute showdown on refusal.** SteerScope's negative result has never been run
+    on the field's flagship task; do it with gap-4 dose reporting and gap-5 adaptive attacks, so
+    the steering-vs-prompting-vs-fine-tuning question is settled on safety's own terms.
 
 ---
 
@@ -504,7 +528,7 @@ Venue corrections and dropped qualifiers found during that check are folded into
 
 ## 7. Full reference list
 
-All 146 papers, alphabetical by first author. Links are exactly as the Consensus search tool
+All 147 papers, alphabetical by first author. Links are exactly as the Consensus search tool
 returned them. Entries marked *arXiv preprint* are not peer reviewed. ✓ marks the ten papers
 checked against their canonical pages; ⭐ marks the reading list (they are the same ten).
 
@@ -572,6 +596,7 @@ checked against their canonical pages; ⭐ marks the reading list (they are the 
 - Kundu, R. (2026). [Pulling The REINS: Training-Free Safety Alignment of Video Diffusion Models via Representation Steering](https://consensus.app/papers/details/w:59675a2f-8be7-4dea-ad49-d55b25fa7a8c/?utm_source=claude_desktop). *arXiv preprint*. 3 citations.
 - Kwon, A. (2026). [Breaking Refusal in the First Half: A Mechanistic Study of the Prefill Jailbreak](https://consensus.app/papers/details/w:9e145dea-5b5e-478a-9ef1-47ff55411c61/?utm_source=claude_desktop). *arXiv preprint*. 0 citations.
 - Kwon, H. (2026). [ALTSTEER: Selective Safety Steering for Moving Beyond Hard Refusals to Constructive Alternatives](https://consensus.app/papers/details/w:d2e96472-d29b-45aa-a5b8-42bc2ecc38fa/?utm_source=claude_desktop). *EMNLP 2026*. 1 citations.
+- Labunets, A. (2026). [Refusal geometry reflects refusal training: diverse refusal prefixes can raise stable rank and weaken refusal vector ablation attacks](https://consensus.app/papers/details/w:19384a1a-c967-4fd0-8b49-c4529e2e19c9/?utm_source=claude_desktop). *arXiv preprint*. 2 citations. DOI 10.48550/arxiv.2608.25390.
 - Lee, B. W. (2025). [Programming Refusal with Conditional Activation Steering](https://consensus.app/papers/details/w:0525a729-1058-49c4-a43c-5df264e01c45/?utm_source=claude_desktop). *ICLR 2025 (Spotlight)*. 300 citations. arXiv:2409.05907v3. ⭐ ✓
 - Li, J. (2026). [Superficial Safety Alignment Hypothesis](https://consensus.app/papers/details/w:3f4fdedc-49df-4fa2-a7b7-b923f91a980b/?utm_source=claude_desktop). *ICLR 2026*. 20 citations.
 - Li, J. (2026). [Do VLMs Share Safety Neurons Across Modalities?](https://consensus.app/papers/details/w:a1aea01e-5d6a-4e36-8860-208602da5fdf/?utm_source=claude_desktop). *EMNLP 2026*. 3 citations. DOI 10.18653/2026.emnlp-main.471. ⭐ ✓
