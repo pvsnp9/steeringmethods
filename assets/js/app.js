@@ -113,7 +113,7 @@ function openPaper(id) {
   const gaps = (GAPS.gaps || []).filter(g => g.supporting_papers.includes(id));
   const related = PAPERS.filter(q => q.id !== id && q.method_family === p.method_family && q.intervention_site === p.intervention_site)
     .sort((a, b) => (b.citations || 0) - (a.citations || 0)).slice(0, 5);
-  const links = [`<a href="${esc(p.url)}" target="_blank" rel="noopener">consensus record ↗</a>`];
+  const links = [`<a href="${esc(p.url)}" target="_blank" rel="noopener">abstract ↗</a>`];
   if (p.arxiv_id) links.push(`<a href="https://arxiv.org/abs/${esc(p.arxiv_id.replace(/v\d+$/, ''))}" target="_blank" rel="noopener">arXiv ${esc(p.arxiv_id)} ↗</a>`);
   if (p.doi) links.push(`<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">doi ↗</a>`);
 
@@ -139,7 +139,7 @@ function openPaper(id) {
     ${p.models_note ? `<p class="${p.checked ? '' : 'warn'}" style="margin-top:6px">${p.checked ? '' : '⚠ '}${esc(p.models_note)}</p>` : ''}
     <h4>benchmarks</h4><p>${esc((p.benchmarks || []).join('; ') || '—')}</p>
     ${p.verification ? `<h4>verification</h4><p class="${p.checked ? 'verified' : 'warn'}">${p.checked ? '✓' : '◐ metadata only ·'} ${esc(p.verification.date)} against <a href="${esc(p.verification.source)}" target="_blank" rel="noopener">${esc(p.verification.source)}</a><br>${esc(p.verification.notes || '')}</p>`
-      : `<h4>verification</h4><p class="warn">⚠ Not checked. Built from the Consensus abstract only.</p>`}
+      : `<h4>verification</h4><p class="warn">⚠ Not checked against the paper. Built from the abstract only.</p>`}
     ${debates.length ? `<h4>appears in debates</h4>${debates.map(d => `<p>· <a href="#/debates" data-goto="debates">${esc(d.question)}</a></p>`).join('')}` : ''}
     ${gaps.length ? `<h4>supports gaps</h4>${gaps.map(g => `<p>· <a href="#/gaps" data-goto="gaps">${esc(g.title)}</a></p>`).join('')}` : ''}
     ${related.length ? `<h4>same family &amp; site</h4><div>${related.map(chip).join('')}</div>` : ''}`;

@@ -4032,7 +4032,7 @@
     "status": "metadata-only",
     "source": "https://transformer-circuits.pub/",
     "date": "2026-12-18",
-    "notes": "Year and venue corrected from the Transformer Circuits index, which lists the paper under May 2024 as 'Templeton et al., 2024'. Consensus had returned 2026 and 'arXiv preprint'; both were wrong. The paper page itself exceeds the fetch size limit, so its claims, the SAE layer and the 'both' modality tag were not checked."
+    "notes": "Year and venue corrected from the Transformer Circuits index, which lists the paper under May 2024 as 'Templeton et al., 2024'. The search result had given 2026 and 'arXiv preprint'; both were wrong. The paper page itself exceeds the fetch size limit, so its claims, the SAE layer and the 'both' modality tag were not checked."
    }
   },
   {
