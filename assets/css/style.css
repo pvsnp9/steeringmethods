@@ -357,7 +357,6 @@ aside.drawer.on { transform: none; }
 .cli input { flex: 1; background: transparent; border: 0; outline: 0; color: var(--ink); caret-color: var(--phos); padding: 3px 0; }
 .cli input::placeholder { color: var(--ink-3); }
 
-footer.site { color: var(--ink-3); font-size: 12px; padding: 24px 0; border-top: 1px solid var(--line); margin-top: 30px; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

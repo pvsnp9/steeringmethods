@@ -3,6 +3,8 @@
 A data-driven survey of inference-time and representation-level steering for refusal behaviour and
 harm prevention in LLMs and vision-language models.
 
+**Live site:** https://pvsnp9.github.io/steeringmethods/
+
 | File | What it is |
 |---|---|
 | `survey.md` | The written survey: executive summary, taxonomy, thematic sections, consensus vs. disagreements, gaps, reading list, full references |
