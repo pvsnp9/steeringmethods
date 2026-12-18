@@ -10,22 +10,24 @@ behaviour without full retraining, covering both defensive uses and attacks.
 > account (both require a paid plan), so **no claim here has been confirmed against a paper's full
 > text**, and no forward-citation sweep was run.
 >
-> Eleven records have since been checked independently against their canonical pages (arXiv API,
-> ACL Anthology, publisher DOI): the ten reading-list papers in section 6, plus Labunets 2026, the
-> keystone of gap 1, whose body was also read. Titles, author counts, venues and every recorded claim
-> were confirmed, with the corrections noted below folded in. They carry
-> `verification.status: abstract-verified` in `data/papers.json`. The other 136 records remain
-> unchecked.
+> Twelve records have since been checked independently against their canonical pages (arXiv API,
+> ACL Anthology, publisher DOI): the ten reading-list papers in section 6, Labunets 2026, the
+> keystone of gap 1, whose body was also read, and Russinovich 2025 (Crescendo). Titles, author
+> counts, venues and every recorded claim were confirmed, with the corrections noted below folded in.
+> They carry `verification.status: abstract-verified` in `data/papers.json`. A thirteenth,
+> Templeton 2024 (Scaling Monosemanticity), had only its metadata checked: Consensus returned it as a
+> 2026 arXiv preprint, but it is a May 2024 Transformer Circuits Thread paper, and the record is
+> corrected (`metadata-only`). The other 134 records remain unchecked.
 >
 > **Model attributions are the weak point.** In all ten verified papers the abstract names *no*
 > models — Arditi et al. say "13 popular open-source chat models up to 72B" without listing them;
 > Li et al. say "10 VLMs"; Goyal & Daumé name neither model nor benchmark. Where my records
 > previously carried model names for these papers, those names were my inference and have been
-> removed. A corpus-wide audit flags **64 of the 136 unverified records** as carrying only generic
+> removed. A corpus-wide audit flags **64 of the 134 unverified records** as carrying only generic
 > model placeholders of the same kind. Treat any model attribution without
 > `verification.status: abstract-verified` as unconfirmed.
 >
-> 59 of 146 records are arXiv preprints, flagged in the venue field.
+> 58 of 147 records are arXiv preprints, flagged in the venue field.
 
 > **Scope boundary.** This survey covers steering aimed at *refusal and harm prevention*. Steering
 > aimed at *truthfulness and hallucination* — ACT, TruthX, Truth Forest, NL-ITI, DoLa and the
@@ -537,8 +539,8 @@ Venue corrections and dropped qualifiers found during that check are folded into
 ## 7. Full reference list
 
 All 147 papers, alphabetical by first author. Links are exactly as the Consensus search tool
-returned them. Entries marked *arXiv preprint* are not peer reviewed. ✓ marks the 11 records
-checked against their canonical pages; ⭐ marks the ten-paper reading list.
+returned them. Entries marked *arXiv preprint* are not peer reviewed. ✓ marks the 12 records
+checked against their canonical pages (◐ marks one with metadata checked only); ⭐ marks the ten-paper reading list.
 
 - Abu Shairah, H. (2026). [Turning the Spell Around: Lightweight Alignment Amplification via Rank-One Safety Injection](https://consensus.app/papers/details/w:c40e591b-f754-4320-9e0c-848fb60e1b5d/?utm_source=claude_desktop). *EMNLP 2026*. 9 citations.
 - Adila, D. (2026). [Weight Updates as Activation Shifts: A Principled Framework for Steering](https://consensus.app/papers/details/w:1a8f7f7e-cde1-42aa-aacf-5d16199d06a9/?utm_source=claude_desktop). *ICML 2026*. 10 citations.
@@ -639,7 +641,7 @@ checked against their canonical pages; ⭐ marks the ten-paper reading list.
 - Rimsky, N. (2024). [Steering Llama 2 via Contrastive Activation Addition](https://consensus.app/papers/details/w:af7aeec4-d380-4955-ba6d-6118d37433c3/?utm_source=claude_desktop). *ACL 2024*. 1728 citations.
 - Ronge, R. (2026). [When the Coffee Feature Activates on Coffins: An Analysis of Feature Extraction and Steering for Mechanistic Interpretability](https://consensus.app/papers/details/w:57811da9-c84f-49ed-81a2-c6176505d594/?utm_source=claude_desktop). *arXiv preprint*. 5 citations.
 - Rosati, D. (2024). [Representation Noising: A Defence Mechanism Against Harmful Finetuning](https://consensus.app/papers/details/w:f733a186-94a9-44d0-876a-7f9597f43e7f/?utm_source=claude_desktop). *NeurIPS 2024*. 184 citations.
-- Russinovich, M. E. (2025). [Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack](https://consensus.app/papers/details/w:3d7c97c0-faaa-4d31-b3cf-a54fb4ff7673/?utm_source=claude_desktop). *USENIX Security 2025*. 593 citations.
+- Russinovich, M. E. (2025). [Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack](https://consensus.app/papers/details/w:3d7c97c0-faaa-4d31-b3cf-a54fb4ff7673/?utm_source=claude_desktop). *USENIX Security 2025*. 593 citations. arXiv:2404.01833v3. ✓
 - Sheng, L. (2026). [AlphaSteer: Learning Refusal Steering with Principled Null-Space Constraint](https://consensus.app/papers/details/w:6190723c-2462-4379-ba22-8557159bfd87/?utm_source=claude_desktop). *ICLR 2026*. 83 citations.
 - Sheshadri, A. (2025). [Latent Adversarial Training Improves Robustness to Persistent Harmful Behaviors in LLMs](https://consensus.app/papers/details/w:f0cf3240-818e-4f6c-bf3d-62289f526ddf/?utm_source=claude_desktop). *TMLR 2025*. 255 citations.
 - Shi, Y. (2026). [How Fragile Is Safety Alignment at Frontier Scale? A Single-Direction Attack on a 320B MoE](https://consensus.app/papers/details/w:24cc6c00-f292-492d-a890-b478bb32fc1b/?utm_source=claude_desktop). *arXiv preprint*. 3 citations.
@@ -651,7 +653,7 @@ checked against their canonical pages; ⭐ marks the ten-paper reading list.
 - Stein, E. V. (2026). [BabelSteering: Multilingual Safety Alignment via English Steering Vectors](https://consensus.app/papers/details/w:5d81dca0-4345-4304-a930-69ab37dfbe67/?utm_source=claude_desktop). *arXiv preprint*. 5 citations.
 - Stickland, A. C. (2024). [Steering Without Side Effects: Improving Post-Deployment Control of Language Models](https://consensus.app/papers/details/w:d6fa2ac3-90e1-4e84-bf6e-016763ec3106/?utm_source=claude_desktop). *arXiv preprint*. 70 citations.
 - Tan, D. (2024). [Analyzing the Generalization and Reliability of Steering Vectors](https://consensus.app/papers/details/w:d917e7b4-2a92-4658-aeff-bfbcddfee2f2/?utm_source=claude_desktop). *arXiv preprint*. 195 citations. arXiv:2407.12404v8. ⭐ ✓
-- Templeton, A. (2026). [Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet](https://consensus.app/papers/details/w:661cb70c-4977-4731-ae46-bebaaabdf21b/?utm_source=claude_desktop). *arXiv preprint*. 1023 citations.
+- Templeton, A. (2024). [Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet](https://consensus.app/papers/details/w:661cb70c-4977-4731-ae46-bebaaabdf21b/?utm_source=claude_desktop). *Transformer Circuits Thread (May 2024)*. 1023 citations. ◐
 - Teo, R. S. Y. (2025). [The Blessing and Curse of Dimensionality in Safety Alignment](https://consensus.app/papers/details/w:681c53eb-eeb5-4924-882c-e9b1dc12f279/?utm_source=claude_desktop). *COLM 2025*. 11 citations.
 - Turner, A. (2023). [Steering Language Models With Activation Engineering](https://consensus.app/papers/details/w:53caa8d2-14a7-4c23-b4d1-9e5721671167/?utm_source=claude_desktop). *arXiv preprint*. 1826 citations.
 - Vu, M. H. (2025). [Angular Steering: Behavior Control via Rotation in Activation Space](https://consensus.app/papers/details/w:9e4ac6c1-46b0-4959-a44e-5bd19e36345f/?utm_source=claude_desktop). *NeurIPS 2025*. 70 citations.

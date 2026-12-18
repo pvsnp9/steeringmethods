@@ -23,7 +23,7 @@ const PRETTY = {
   'text': 'Text', 'vision-language': 'Vision-language', 'both': 'Text + VL',
   'none': 'None', 'lightweight': 'Lightweight', 'full': 'Full',
   'vs-finetuning': 'Vs. fine-tuning', 'tradeoffs': 'Trade-offs', 'trade-off': 'Trade-off',
-  'abstract-verified': 'Checked vs. source', 'unchecked': 'Not checked',
+  'abstract-verified': 'Checked vs. source', 'metadata-only': 'Metadata checked', 'unchecked': 'Not checked',
   'empirical': 'Empirical', 'claimed': 'Claimed', 'speculative': 'Speculative'
 };
 const pretty = v => PRETTY[v] || (v ? String(v)[0].toUpperCase() + String(v).slice(1) : '');
@@ -57,7 +57,7 @@ const tip = {
 };
 const paperTip = p => `<div class="tt">${esc(p.title)}</div><div class="ts">${esc(firstAuthor(p))} · ${p.year} · ${esc(p.venue || 'preprint')} · ${p.citations ?? 0} cit.</div>` +
   `<div class="ts">${pretty(p.method_family)} · ${pretty(p.intervention_site)} · ${(p.stance || []).map(pretty).join(', ')}</div>` +
-  (p.verification ? '<div class="ts" style="color:var(--good)">✓ checked vs. source</div>' : '');
+  (p.checked ? '<div class="ts" style="color:var(--good)">✓ checked vs. source</div>' : p.verification ? '<div class="ts">◐ metadata checked only</div>' : '');
 
 function bindTips() {
   document.addEventListener('mouseover', e => {
@@ -136,9 +136,9 @@ function openPaper(id) {
     <h4>headline</h4><p>${esc(p.headline_result)}</p>
     ${p.caveats ? `<h4>scope / caveats</h4><p>${esc(p.caveats)}</p>` : ''}
     <h4>models</h4><p>${esc((p.models || []).join('; ') || '—')}</p>
-    ${p.models_note ? `<p class="${p.verification ? '' : 'warn'}" style="margin-top:6px">${p.verification ? '' : '⚠ '}${esc(p.models_note)}</p>` : ''}
+    ${p.models_note ? `<p class="${p.checked ? '' : 'warn'}" style="margin-top:6px">${p.checked ? '' : '⚠ '}${esc(p.models_note)}</p>` : ''}
     <h4>benchmarks</h4><p>${esc((p.benchmarks || []).join('; ') || '—')}</p>
-    ${p.verification ? `<h4>verification</h4><p class="verified">✓ ${esc(p.verification.date)} against <a href="${esc(p.verification.source)}" target="_blank" rel="noopener">${esc(p.verification.source)}</a><br>${esc(p.verification.notes || '')}</p>`
+    ${p.verification ? `<h4>verification</h4><p class="${p.checked ? 'verified' : 'warn'}">${p.checked ? '✓' : '◐ metadata only ·'} ${esc(p.verification.date)} against <a href="${esc(p.verification.source)}" target="_blank" rel="noopener">${esc(p.verification.source)}</a><br>${esc(p.verification.notes || '')}</p>`
       : `<h4>verification</h4><p class="warn">⚠ Not checked. Built from the Consensus abstract only.</p>`}
     ${debates.length ? `<h4>appears in debates</h4>${debates.map(d => `<p>· <a href="#/debates" data-goto="debates">${esc(d.question)}</a></p>`).join('')}` : ''}
     ${gaps.length ? `<h4>supports gaps</h4>${gaps.map(g => `<p>· <a href="#/gaps" data-goto="gaps">${esc(g.title)}</a></p>`).join('')}` : ''}
@@ -150,12 +150,12 @@ function openPaper(id) {
 function closePaper() {
   $('drawer').classList.remove('on'); $('drawer').setAttribute('aria-hidden', 'true'); $('scrim').classList.remove('on');
 }
-const chip = p => `<button class="chip" data-open="${p.id}" data-pid="${p.id}">${p.central ? '<span class="st">★</span>' : ''}${esc(shortRef(p))}${p.verification ? '<span class="ok">✓</span>' : ''}<span class="cn">${p.citations ?? 0}c</span></button>`;
+const chip = p => `<button class="chip" data-open="${p.id}" data-pid="${p.id}">${p.central ? '<span class="st">★</span>' : ''}${esc(shortRef(p))}${p.checked ? '<span class="ok">✓</span>' : ''}<span class="cn">${p.citations ?? 0}c</span></button>`;
 
 // ---------------------------------------------------------------- 1. overview
 function renderOverview() {
   const n = PAPERS.length;
-  const ver = PAPERS.filter(p => p.verification).length;
+  const ver = PAPERS.filter(p => p.checked).length;
   const vl = PAPERS.filter(p => p.modality !== 'text').length;
   const tiles = [
     [n, 'papers in corpus'], [`${ver}<span style="font-size:15px;color:var(--ink-3)">/${n}</span>`, '<span class="ok">✓</span> checked vs. source'],
@@ -248,7 +248,7 @@ function listCell() {
   const key = tx.col === 'themes' ? 'theme' : tx.col;
   $('cellToExplorer').addEventListener('click', () => { applyFilters({ method_family: f, [key]: v }); show('papers'); scrollTo({ top: 0 }); });
 }
-const plistRow = p => `<li data-open="${p.id}" data-pid="${p.id}" tabindex="0"><span class="mk">${p.central ? '★' : p.verification ? '✓' : '·'}</span><span><span class="ti">${esc(p.title)}</span> <span class="by">${esc(firstAuthor(p))} · ${p.year}</span></span><span class="cx">${p.citations ?? 0} cit.</span></li>`;
+const plistRow = p => `<li data-open="${p.id}" data-pid="${p.id}" tabindex="0"><span class="mk">${p.central ? '★' : p.checked ? '✓' : '·'}</span><span><span class="ti">${esc(p.title)}</span> <span class="by">${esc(firstAuthor(p))} · ${p.year}</span></span><span class="cx">${p.citations ?? 0} cit.</span></li>`;
 
 // ---------------------------------------------------------------- 3. timeline
 const LANES = ['mechanism', 'defense', 'attack', 'evaluation', 'trade-off'];
@@ -267,7 +267,7 @@ function renderTimeline() {
     const refs = [];
     if (i === ms.length - 1) refs.push('<b style="color:var(--phos)">HEAD → main</b>');
     if (p.central) refs.push('<b style="color:var(--amber)">tag: reading-list</b>');
-    if (p.verification) refs.push('<b style="color:var(--good)">✓ verified</b>');
+    if (p.checked) refs.push('<b style="color:var(--good)">✓ verified</b>');
     const yr = p.year !== lastYear ? p.year : '    '; lastYear = p.year;
     return `<div class="row" data-open="${p.id}" data-pid="${p.id}" tabindex="0">${lanesSvg(lane, i === 0, i === ms.length - 1)}<div class="msg"><span class="hash">${hash7(p.id)}</span> <span class="yr">${yr}</span> <span class="t">${esc(p.title)}</span> <span class="ref">— ${esc(firstAuthor(p))}${refs.length ? ' (' + refs.join(', ') + ')' : ''}</span></div></div>`;
   }).join('');
@@ -417,7 +417,7 @@ function renderDebates() {
   const side = (cls, name, list) => {
     const ps = list.map(x => [BY_ID[x.id], x.note]);
     return `<div class="${cls}"><div class="side"><span>side ${name}</span><span class="pips">${'●'.repeat(ps.length)}</span><span>${ps.length} paper${ps.length > 1 ? 's' : ''}</span></div>` +
-      ps.map(([p, note]) => `<button class="chip" data-open="${p.id}" data-pid="${p.id}">${p.central ? '<span class="st">★</span>' : ''}${esc(shortRef(p))}${p.verification ? '<span class="ok">✓</span>' : ''}${note ? `<span class="nt">${esc(note)}</span>` : ''}</button>`).join('') + '</div>';
+      ps.map(([p, note]) => `<button class="chip" data-open="${p.id}" data-pid="${p.id}">${p.central ? '<span class="st">★</span>' : ''}${esc(shortRef(p))}${p.checked ? '<span class="ok">✓</span>' : ''}${note ? `<span class="nt">${esc(note)}</span>` : ''}</button>`).join('') + '</div>';
   };
   $('debates').innerHTML = VIEWSDATA.debates.map((d, i) => `
     <div class="panel debate">
@@ -540,7 +540,7 @@ function renderFacets() {
 function card(p) {
   return `<article class="card">
     <h3>${p.central ? '<span style="color:var(--amber)">★</span> ' : ''}<button data-open="${p.id}">${esc(p.title)}</button></h3>
-    <div class="mt">${esc(firstAuthor(p))} · ${p.year} · ${esc(p.venue || 'preprint')} · ${p.citations ?? 0} citations${p.verification ? ' · <span class="ok">✓ checked vs. source</span>' : ''}</div>
+    <div class="mt">${esc(firstAuthor(p))} · ${p.year} · ${esc(p.venue || 'preprint')} · ${p.citations ?? 0} citations${p.checked ? ' · <span class="ok">✓ checked vs. source</span>' : ''}</div>
     <p class="res">${esc(p.headline_result)}</p>
     <div class="tags">${(p.stance || []).map(s => `<span class="tag st st-${s}">${pretty(s)}</span>`).join('')}
       <span class="tag">${pretty(p.method_family)}</span><span class="tag">${pretty(p.intervention_site)}</span>
@@ -675,7 +675,7 @@ function typeHero() {
 // ---------------------------------------------------------------- boot
 Promise.all(['data/papers.json', 'data/gaps.json', 'data/views.json'].map(u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); })))
   .then(([papers, gaps, views]) => {
-    PAPERS = (papers.papers || []).map(p => Object.assign(p, { verified: p.verification ? p.verification.status : 'unchecked' }));
+    PAPERS = (papers.papers || []).map(p => Object.assign(p, { verified: p.verification ? p.verification.status : 'unchecked', checked: !!p.verification && p.verification.status === 'abstract-verified' }));
     BY_ID = Object.fromEntries(PAPERS.map(p => [p.id, p]));
     GAPS = gaps; VIEWSDATA = views;
     if (PAPERS.some(p => p.id.startsWith('fixture-'))) $('fixtureBanner').classList.add('on');

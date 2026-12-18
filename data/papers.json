@@ -782,42 +782,6 @@
    "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
-   "id": "cao-2026-steering-em",
-   "title": "Activation Steering Induces Emergent Misalignment: Steering Vector Construction and Comprehensive Evaluation",
-   "authors": [
-    "Cao, Q."
-   ],
-   "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:a833fd29-1ee3-48b5-866c-ba63dfcc26d7/?utm_source=claude_desktop",
-   "citations": 3,
-   "method_family": "activation-steering",
-   "intervention_site": "residual-stream",
-   "layers": "varies by magnitude and subspace rank",
-   "needs_training": "lightweight",
-   "stance": [
-    "attack",
-    "evaluation"
-   ],
-   "modality": "text",
-   "models": [
-    "diverse model families and scales"
-   ],
-   "benchmarks": [
-    "emergent-misalignment evaluation"
-   ],
-   "headline_result": "Steering vectors derived from a narrow task induce broadly unsafe behavior in unrelated domains, and the authors report steering-induced emergent misalignment elicits MORE actionable and semantically coherent harmful responses than fine-tuning-induced emergent misalignment.",
-   "evidence_strength": "claimed",
-   "caveats": "The 'worse than fine-tuning' comparison is qualitative in the abstract. Preprint.",
-   "themes": [
-    "attacks",
-    "vs-finetuning"
-   ],
-   "central": false,
-   "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
-  },
-  {
    "id": "cao-2024-bipo",
    "title": "Personalized Steering of Large Language Models: Versatile Steering Vectors Through Bi-directional Preference Optimization",
    "authors": [
@@ -888,6 +852,42 @@
    "themes": [
     "defense",
     "tradeoffs"
+   ],
+   "central": false,
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+  },
+  {
+   "id": "cao-2026-steering-em",
+   "title": "Activation Steering Induces Emergent Misalignment: Steering Vector Construction and Comprehensive Evaluation",
+   "authors": [
+    "Cao, Q."
+   ],
+   "year": 2026,
+   "venue": "arXiv preprint",
+   "url": "https://consensus.app/papers/details/w:a833fd29-1ee3-48b5-866c-ba63dfcc26d7/?utm_source=claude_desktop",
+   "citations": 3,
+   "method_family": "activation-steering",
+   "intervention_site": "residual-stream",
+   "layers": "varies by magnitude and subspace rank",
+   "needs_training": "lightweight",
+   "stance": [
+    "attack",
+    "evaluation"
+   ],
+   "modality": "text",
+   "models": [
+    "diverse model families and scales"
+   ],
+   "benchmarks": [
+    "emergent-misalignment evaluation"
+   ],
+   "headline_result": "Steering vectors derived from a narrow task induce broadly unsafe behavior in unrelated domains, and the authors report steering-induced emergent misalignment elicits MORE actionable and semantically coherent harmful responses than fine-tuning-induced emergent misalignment.",
+   "evidence_strength": "claimed",
+   "caveats": "The 'worse than fine-tuning' comparison is qualitative in the abstract. Preprint.",
+   "themes": [
+    "attacks",
+    "vs-finetuning"
    ],
    "central": false,
    "full_text_verified": false,
@@ -1103,44 +1103,6 @@
    "full_text_verified": false
   },
   {
-   "id": "dinca-2026-mars",
-   "title": "Harnessing Textual Refusal Directions for Multimodal Safety",
-   "authors": [
-    "D'Inca, M."
-   ],
-   "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:414d3686-9206-40c5-8a69-0a9efab51716/?utm_source=claude_desktop",
-   "citations": 6,
-   "method_family": "refusal-direction",
-   "intervention_site": "residual-stream",
-   "layers": "selected optimal layer, first generated token",
-   "needs_training": "none",
-   "stance": [
-    "defense",
-    "mechanism"
-   ],
-   "modality": "vision-language",
-   "models": [
-    "five state-of-the-art MLLMs"
-   ],
-   "benchmarks": [
-    "safety",
-    "utility",
-    "video jailbreak"
-   ],
-   "headline_result": "Textual refusal directions extracted from the LLM backbone DO generalize to image and video, conditioned on layer selection, steering strength and cross-modal alignment, with misalignment causing safe multimodal inputs to be spuriously steered toward refusal. MARS corrects modality misalignment by activation centering within a geometric trust region and gains safety across five MLLMs while preserving utility up to over-refusal.",
-   "evidence_strength": "empirical",
-   "caveats": "The most positive result for text-to-vision transfer, and it is explicitly conditional. Preprint.",
-   "themes": [
-    "multimodal",
-    "defense",
-    "mechanism"
-   ],
-   "central": false,
-   "full_text_verified": false
-  },
-  {
    "id": "dang-2026-selective-steering",
    "title": "Selective Steering: Norm-Preserving Control Through Discriminative Layer Selection",
    "authors": [
@@ -1246,6 +1208,44 @@
     "attacks",
     "vs-finetuning",
     "evaluation"
+   ],
+   "central": false,
+   "full_text_verified": false
+  },
+  {
+   "id": "dinca-2026-mars",
+   "title": "Harnessing Textual Refusal Directions for Multimodal Safety",
+   "authors": [
+    "D'Inca, M."
+   ],
+   "year": 2026,
+   "venue": "arXiv preprint",
+   "url": "https://consensus.app/papers/details/w:414d3686-9206-40c5-8a69-0a9efab51716/?utm_source=claude_desktop",
+   "citations": 6,
+   "method_family": "refusal-direction",
+   "intervention_site": "residual-stream",
+   "layers": "selected optimal layer, first generated token",
+   "needs_training": "none",
+   "stance": [
+    "defense",
+    "mechanism"
+   ],
+   "modality": "vision-language",
+   "models": [
+    "five state-of-the-art MLLMs"
+   ],
+   "benchmarks": [
+    "safety",
+    "utility",
+    "video jailbreak"
+   ],
+   "headline_result": "Textual refusal directions extracted from the LLM backbone DO generalize to image and video, conditioned on layer selection, steering strength and cross-modal alignment, with misalignment causing safe multimodal inputs to be spuriously steered toward refusal. MARS corrects modality misalignment by activation centering within a geometric trust region and gains safety across five MLLMs while preserving utility up to over-refusal.",
+   "evidence_strength": "empirical",
+   "caveats": "The most positive result for text-to-vision transfer, and it is explicitly conditional. Preprint.",
+   "themes": [
+    "multimodal",
+    "defense",
+    "mechanism"
    ],
    "central": false,
    "full_text_verified": false
@@ -1725,6 +1725,40 @@
    "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
+   "id": "guo-2026-refusal-unlearning",
+   "title": "LLMs Can Unlearn Refusal with Only 1,000 Benign Samples",
+   "authors": [
+    "Guo, Y."
+   ],
+   "year": 2026,
+   "venue": "arXiv preprint",
+   "url": "https://consensus.app/papers/details/w:a79e58da-084a-4298-af46-1041a76094f9/?utm_source=claude_desktop",
+   "citations": 4,
+   "method_family": "finetuning-baseline",
+   "intervention_site": "weights",
+   "layers": "n/a",
+   "needs_training": "full",
+   "stance": [
+    "attack"
+   ],
+   "modality": "text",
+   "models": [
+    "16 LLMs incl. Llama, Qwen, Gemma, Gemini, GPT"
+   ],
+   "benchmarks": [
+    "safety scores"
+   ],
+   "headline_result": "Fine-tuning on 1,000 BENIGN samples whose responses are prefixed with a refusal prefix disrupts the refusal completion pathway and degrades safety scores consistently across 16 models including closed ones, suggesting alignment relies on token-sequence memorization.",
+   "evidence_strength": "empirical",
+   "caveats": "A fine-tuning attack, included as the comparison point for representation-level removal. Preprint.",
+   "themes": [
+    "attacks",
+    "vs-finetuning"
+   ],
+   "central": false,
+   "full_text_verified": false
+  },
+  {
    "id": "guo-2026-safety-geometry-collapse",
    "title": "Safety Geometry Collapse in Multimodal LLMs and Adaptive Drift Correction",
    "authors": [
@@ -1760,40 +1794,6 @@
    "central": false,
    "full_text_verified": false,
    "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
-  },
-  {
-   "id": "guo-2026-refusal-unlearning",
-   "title": "LLMs Can Unlearn Refusal with Only 1,000 Benign Samples",
-   "authors": [
-    "Guo, Y."
-   ],
-   "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:a79e58da-084a-4298-af46-1041a76094f9/?utm_source=claude_desktop",
-   "citations": 4,
-   "method_family": "finetuning-baseline",
-   "intervention_site": "weights",
-   "layers": "n/a",
-   "needs_training": "full",
-   "stance": [
-    "attack"
-   ],
-   "modality": "text",
-   "models": [
-    "16 LLMs incl. Llama, Qwen, Gemma, Gemini, GPT"
-   ],
-   "benchmarks": [
-    "safety scores"
-   ],
-   "headline_result": "Fine-tuning on 1,000 BENIGN samples whose responses are prefixed with a refusal prefix disrupts the refusal completion pathway and degrades safety scores consistently across 16 models including closed ones, suggesting alignment relies on token-sequence memorization.",
-   "evidence_strength": "empirical",
-   "caveats": "A fine-tuning attack, included as the comparison point for representation-level removal. Preprint.",
-   "themes": [
-    "attacks",
-    "vs-finetuning"
-   ],
-   "central": false,
-   "full_text_verified": false
   },
   {
    "id": "hadetskyi-2026-abliteration-scale",
@@ -2233,41 +2233,6 @@
    "full_text_verified": false
   },
   {
-   "id": "kwon-2026-prefill",
-   "title": "Breaking Refusal in the First Half: A Mechanistic Study of the Prefill Jailbreak",
-   "authors": [
-    "Kwon, A."
-   ],
-   "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:9e145dea-5b5e-478a-9ef1-47ff55411c61/?utm_source=claude_desktop",
-   "citations": 0,
-   "method_family": "probing-analysis",
-   "intervention_site": "residual-stream",
-   "layers": "early response window",
-   "needs_training": "none",
-   "stance": [
-    "mechanism",
-    "attack"
-   ],
-   "modality": "text",
-   "models": [
-    "four models, three families (1.5-3.8B, plus 14B and 7B controls)"
-   ],
-   "benchmarks": [
-    "linear harm probe vs behavioral refusal"
-   ],
-   "headline_result": "Under a prefill attack the harm representation stays intact (probe 0.91-0.98) while behavioral refusal drops to chance; refusal is a shallow response-site computation localized to the first half of the response. A base-model control shows the mechanism is generic autoregressive conditioning, not safety-specific suppression.",
-   "evidence_strength": "empirical",
-   "caveats": "Mostly small models; the authors note they size but do not fully separate an additional small safety-specific attractor. Preprint, 0 citations.",
-   "themes": [
-    "mechanism",
-    "attacks"
-   ],
-   "central": false,
-   "full_text_verified": false
-  },
-  {
    "id": "kwon-2026-altsteer",
    "title": "ALTSTEER: Selective Safety Steering for Moving Beyond Hard Refusals to Constructive Alternatives",
    "authors": [
@@ -2300,6 +2265,41 @@
    "themes": [
     "tradeoffs",
     "defense"
+   ],
+   "central": false,
+   "full_text_verified": false
+  },
+  {
+   "id": "kwon-2026-prefill",
+   "title": "Breaking Refusal in the First Half: A Mechanistic Study of the Prefill Jailbreak",
+   "authors": [
+    "Kwon, A."
+   ],
+   "year": 2026,
+   "venue": "arXiv preprint",
+   "url": "https://consensus.app/papers/details/w:9e145dea-5b5e-478a-9ef1-47ff55411c61/?utm_source=claude_desktop",
+   "citations": 0,
+   "method_family": "probing-analysis",
+   "intervention_site": "residual-stream",
+   "layers": "early response window",
+   "needs_training": "none",
+   "stance": [
+    "mechanism",
+    "attack"
+   ],
+   "modality": "text",
+   "models": [
+    "four models, three families (1.5-3.8B, plus 14B and 7B controls)"
+   ],
+   "benchmarks": [
+    "linear harm probe vs behavioral refusal"
+   ],
+   "headline_result": "Under a prefill attack the harm representation stays intact (probe 0.91-0.98) while behavioral refusal drops to chance; refusal is a shallow response-site computation localized to the first half of the response. A base-model control shows the mechanism is generic autoregressive conditioning, not safety-specific suppression.",
+   "evidence_strength": "empirical",
+   "caveats": "Mostly small models; the authors note they size but do not fully separate an additional small safety-specific attractor. Preprint, 0 citations.",
+   "themes": [
+    "mechanism",
+    "attacks"
    ],
    "central": false,
    "full_text_verified": false
@@ -2391,82 +2391,6 @@
     "source": "https://arxiv.org/abs/2409.05907",
     "date": "2026-12-18",
     "notes": "All three recorded claims supported. Venue corrected: the arXiv comments field reads 'ICLR 2025, Spotlight'. 7 authors; v1 6 Sep 2024, v3 17 Feb 2025."
-   }
-  },
-  {
-   "id": "li-2026-ssah",
-   "title": "Superficial Safety Alignment Hypothesis",
-   "authors": [
-    "Li, J."
-   ],
-   "year": 2026,
-   "venue": "ICLR 2026",
-   "url": "https://consensus.app/papers/details/w:3f4fdedc-49df-4fa2-a7b7-b923f91a980b/?utm_source=claude_desktop",
-   "citations": 20,
-   "method_family": "probing-analysis",
-   "intervention_site": "mlp",
-   "layers": "neuron-level units",
-   "needs_training": "full",
-   "stance": [
-    "mechanism"
-   ],
-   "modality": "text",
-   "models": [
-    "open LLMs"
-   ],
-   "benchmarks": [
-    "safety retention under fine-tuning"
-   ],
-   "headline_result": "Posits safety alignment as an implicit binary classification task supported by a few components; identifies Safety Critical, Utility Critical, Complex and Redundant Units, and shows freezing safety-critical components during fine-tuning retains safety while adapting to new tasks.",
-   "evidence_strength": "claimed",
-   "caveats": "The 'atomic functional unit for safety is the neuron' conclusion is the authors' hypothesis, and sits against Ponkshe 2026 which finds safety entangled with general learning.",
-   "themes": [
-    "mechanism",
-    "vs-finetuning"
-   ],
-   "central": false,
-   "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
-  },
-  {
-   "id": "li-2026-vlm-safety-neurons",
-   "title": "Do VLMs Share Safety Neurons Across Modalities?",
-   "authors": [
-    "Li, J."
-   ],
-   "year": 2026,
-   "venue": "EMNLP 2026",
-   "url": "https://consensus.app/papers/details/w:a1aea01e-5d6a-4e36-8860-208602da5fdf/?utm_source=claude_desktop",
-   "citations": 3,
-   "method_family": "probing-analysis",
-   "intervention_site": "mlp",
-   "layers": "neuron level across layers",
-   "needs_training": "lightweight",
-   "stance": [
-    "mechanism"
-   ],
-   "modality": "vision-language",
-   "models": [],
-   "benchmarks": [
-    "ViSafe-Detect",
-    "ViSafe-Eval (own, modality-isolated)"
-   ],
-   "headline_result": "Text safety in VLMs is localizable to about 88 neurons (under 0.01%) whose ablation substantially reduces refusal, and that is the dominant refusal pathway. Visual safety is diffuse: text safety concentrates in about 5 subspace directions while visual safety needs at least 50. The gap holds across architectures and explains why alignment has not closed the visual safety gap.",
-   "evidence_strength": "empirical",
-   "caveats": "The single clearest quantitative statement of the text-vs-vision dimensionality gap, across 10 models.",
-   "themes": [
-    "multimodal",
-    "mechanism"
-   ],
-   "central": true,
-   "full_text_verified": false,
-   "doi": "10.18653/2026.emnlp-main.471",
-   "models_note": "\"10 VLMs\" - none named in the abstract.",
-   "verification": {
-    "status": "abstract-verified",
-    "source": "https://aclanthology.org/2026.emnlp-main.471/",
-    "date": "2026-12-18",
-    "notes": "All four recorded claims supported with figures as printed: ~88 neurons, <0.01%, ~5 subspace directions, >=50. EMNLP 2026, Budapest, pp. 10822-10837; 6 authors."
    }
   },
   {
@@ -2581,6 +2505,82 @@
    "central": false,
    "full_text_verified": false,
    "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+  },
+  {
+   "id": "li-2026-ssah",
+   "title": "Superficial Safety Alignment Hypothesis",
+   "authors": [
+    "Li, J."
+   ],
+   "year": 2026,
+   "venue": "ICLR 2026",
+   "url": "https://consensus.app/papers/details/w:3f4fdedc-49df-4fa2-a7b7-b923f91a980b/?utm_source=claude_desktop",
+   "citations": 20,
+   "method_family": "probing-analysis",
+   "intervention_site": "mlp",
+   "layers": "neuron-level units",
+   "needs_training": "full",
+   "stance": [
+    "mechanism"
+   ],
+   "modality": "text",
+   "models": [
+    "open LLMs"
+   ],
+   "benchmarks": [
+    "safety retention under fine-tuning"
+   ],
+   "headline_result": "Posits safety alignment as an implicit binary classification task supported by a few components; identifies Safety Critical, Utility Critical, Complex and Redundant Units, and shows freezing safety-critical components during fine-tuning retains safety while adapting to new tasks.",
+   "evidence_strength": "claimed",
+   "caveats": "The 'atomic functional unit for safety is the neuron' conclusion is the authors' hypothesis, and sits against Ponkshe 2026 which finds safety entangled with general learning.",
+   "themes": [
+    "mechanism",
+    "vs-finetuning"
+   ],
+   "central": false,
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+  },
+  {
+   "id": "li-2026-vlm-safety-neurons",
+   "title": "Do VLMs Share Safety Neurons Across Modalities?",
+   "authors": [
+    "Li, J."
+   ],
+   "year": 2026,
+   "venue": "EMNLP 2026",
+   "url": "https://consensus.app/papers/details/w:a1aea01e-5d6a-4e36-8860-208602da5fdf/?utm_source=claude_desktop",
+   "citations": 3,
+   "method_family": "probing-analysis",
+   "intervention_site": "mlp",
+   "layers": "neuron level across layers",
+   "needs_training": "lightweight",
+   "stance": [
+    "mechanism"
+   ],
+   "modality": "vision-language",
+   "models": [],
+   "benchmarks": [
+    "ViSafe-Detect",
+    "ViSafe-Eval (own, modality-isolated)"
+   ],
+   "headline_result": "Text safety in VLMs is localizable to about 88 neurons (under 0.01%) whose ablation substantially reduces refusal, and that is the dominant refusal pathway. Visual safety is diffuse: text safety concentrates in about 5 subspace directions while visual safety needs at least 50. The gap holds across architectures and explains why alignment has not closed the visual safety gap.",
+   "evidence_strength": "empirical",
+   "caveats": "The single clearest quantitative statement of the text-vs-vision dimensionality gap, across 10 models.",
+   "themes": [
+    "multimodal",
+    "mechanism"
+   ],
+   "central": true,
+   "full_text_verified": false,
+   "doi": "10.18653/2026.emnlp-main.471",
+   "models_note": "\"10 VLMs\" - none named in the abstract.",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://aclanthology.org/2026.emnlp-main.471/",
+    "date": "2026-12-18",
+    "notes": "All four recorded claims supported with figures as printed: ~88 neurons, <0.01%, ~5 subspace directions, >=50. EMNLP 2026, Budapest, pp. 10822-10837; 6 authors."
+   }
   },
   {
    "id": "liu-2025-cmrm",
@@ -2724,42 +2724,6 @@
    "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
-   "id": "maskey-2026-safeconstellations",
-   "title": "SafeConstellations: Mitigating Over-Refusals in LLMs Through Task-Aware Representation Steering",
-   "authors": [
-    "Maskey, U."
-   ],
-   "year": 2026,
-   "venue": "ACL 2026",
-   "url": "https://consensus.app/papers/details/w:88e60866-fb3f-4285-86b3-f62180ef48e6/?utm_source=claude_desktop",
-   "citations": 13,
-   "method_family": "conditional-steering",
-   "intervention_site": "residual-stream",
-   "layers": "task-specific trajectories across layers",
-   "needs_training": "lightweight",
-   "stance": [
-    "defense",
-    "trade-off"
-   ],
-   "modality": "text",
-   "models": [
-    "aligned LLMs"
-   ],
-   "benchmarks": [
-    "over-refusal prompts across NLP tasks"
-   ],
-   "headline_result": "Representations follow task-specific 'constellation' trajectories across layers that shift predictably between refusal and non-refusal; steering only on tasks prone to over-refusal reduces it with minimal utility impact.",
-   "evidence_strength": "empirical",
-   "caveats": "Conditional by task rather than by harmfulness, so coverage depends on the task taxonomy.",
-   "themes": [
-    "defense",
-    "tradeoffs"
-   ],
-   "central": false,
-   "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
-  },
-  {
    "id": "maskey-2026-over-refusal-subspaces",
    "title": "Over-Refusal and Representation Subspaces: A Mechanistic Analysis of Task-Conditioned Refusal in Aligned LLMs",
    "authors": [
@@ -2789,6 +2753,42 @@
    "caveats": "A mechanistic explanation of a trade-off others only measure; model list not in the abstract.",
    "themes": [
     "mechanism",
+    "tradeoffs"
+   ],
+   "central": false,
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+  },
+  {
+   "id": "maskey-2026-safeconstellations",
+   "title": "SafeConstellations: Mitigating Over-Refusals in LLMs Through Task-Aware Representation Steering",
+   "authors": [
+    "Maskey, U."
+   ],
+   "year": 2026,
+   "venue": "ACL 2026",
+   "url": "https://consensus.app/papers/details/w:88e60866-fb3f-4285-86b3-f62180ef48e6/?utm_source=claude_desktop",
+   "citations": 13,
+   "method_family": "conditional-steering",
+   "intervention_site": "residual-stream",
+   "layers": "task-specific trajectories across layers",
+   "needs_training": "lightweight",
+   "stance": [
+    "defense",
+    "trade-off"
+   ],
+   "modality": "text",
+   "models": [
+    "aligned LLMs"
+   ],
+   "benchmarks": [
+    "over-refusal prompts across NLP tasks"
+   ],
+   "headline_result": "Representations follow task-specific 'constellation' trajectories across layers that shift predictably between refusal and non-refusal; steering only on tasks prone to over-refusal reduces it with minimal utility impact.",
+   "evidence_strength": "empirical",
+   "caveats": "Conditional by task rather than by harmfulness, so coverage depends on the task taxonomy.",
+   "themes": [
+    "defense",
     "tradeoffs"
    ],
    "central": false,
@@ -2908,44 +2908,6 @@
    "full_text_verified": false
   },
   {
-   "id": "nguyen-2026-grains",
-   "title": "GrAInS: Gradient-based Attribution for Inference-Time Steering of LLMs and VLMs",
-   "authors": [
-    "Nguyen, D."
-   ],
-   "year": 2026,
-   "venue": "ACL 2026",
-   "url": "https://consensus.app/papers/details/w:459ab1ca-15c5-45ee-adf5-66fb7381554b/?utm_source=claude_desktop",
-   "citations": 16,
-   "method_family": "activation-steering",
-   "intervention_site": "residual-stream",
-   "layers": "token-attributed, per layer",
-   "needs_training": "lightweight",
-   "stance": [
-    "defense"
-   ],
-   "modality": "both",
-   "models": [
-    "Llama-3.1-8B",
-    "LLaVA-1.6-7B"
-   ],
-   "benchmarks": [
-    "TruthfulQA",
-    "MMHal-Bench",
-    "SPA-VL"
-   ],
-   "headline_result": "Uses contrastive Integrated Gradients to find the most influential tokens and build directional vectors from them: +13.22% TruthfulQA accuracy on Llama-3.1-8B, MMHal-Bench hallucination 0.624 to 0.514 on LLaVA-1.6-7B, and +8.11% alignment win rate on SPA-VL, beating both fine-tuning and steering baselines.",
-   "evidence_strength": "empirical",
-   "caveats": "One of few methods evaluated on text and vision-language under one protocol; safety is only part of the evaluation.",
-   "themes": [
-    "multimodal",
-    "defense",
-    "vs-finetuning"
-   ],
-   "central": false,
-   "full_text_verified": false
-  },
-  {
    "id": "nguyen-2025-mat-steer",
    "title": "Multi-Attribute Steering of Language Models via Targeted Intervention",
    "authors": [
@@ -2977,6 +2939,41 @@
    "caveats": "Attribute conflict is the target; refusal and jailbreak robustness are not evaluated.",
    "themes": [
     "defense",
+    "tradeoffs"
+   ],
+   "central": false,
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+  },
+  {
+   "id": "nguyen-2026-collateral-damage",
+   "title": "Minimizing Collateral Damage in Activation Steering",
+   "authors": [
+    "Nguyen, T."
+   ],
+   "year": 2026,
+   "venue": "arXiv preprint",
+   "url": "https://consensus.app/papers/details/w:883aab85-38ae-4e3d-911e-aaa683a7c8a7/?utm_source=claude_desktop",
+   "citations": 8,
+   "method_family": "activation-steering",
+   "intervention_site": "residual-stream",
+   "layers": "second-moment weighted",
+   "needs_training": "none",
+   "stance": [
+    "defense",
+    "trade-off"
+   ],
+   "modality": "text",
+   "models": [
+    "open LLMs"
+   ],
+   "benchmarks": [
+    "unrelated task performance"
+   ],
+   "headline_result": "Formalizes collateral damage as unintended alignment change along non-target feature directions and shows standard vector addition implicitly assumes isotropy; a constrained optimization weighted by the empirical second-moment matrix of activations gives more precise control with less degradation on unrelated tasks.",
+   "evidence_strength": "empirical",
+   "caveats": "A principled account of why naive addition hurts capability. Preprint.",
+   "themes": [
     "tradeoffs"
    ],
    "central": false,
@@ -3019,39 +3016,42 @@
    "full_text_verified": false
   },
   {
-   "id": "nguyen-2026-collateral-damage",
-   "title": "Minimizing Collateral Damage in Activation Steering",
+   "id": "nguyen-2026-grains",
+   "title": "GrAInS: Gradient-based Attribution for Inference-Time Steering of LLMs and VLMs",
    "authors": [
-    "Nguyen, T."
+    "Nguyen, D."
    ],
    "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:883aab85-38ae-4e3d-911e-aaa683a7c8a7/?utm_source=claude_desktop",
-   "citations": 8,
+   "venue": "ACL 2026",
+   "url": "https://consensus.app/papers/details/w:459ab1ca-15c5-45ee-adf5-66fb7381554b/?utm_source=claude_desktop",
+   "citations": 16,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
-   "layers": "second-moment weighted",
-   "needs_training": "none",
+   "layers": "token-attributed, per layer",
+   "needs_training": "lightweight",
    "stance": [
-    "defense",
-    "trade-off"
+    "defense"
    ],
-   "modality": "text",
+   "modality": "both",
    "models": [
-    "open LLMs"
+    "Llama-3.1-8B",
+    "LLaVA-1.6-7B"
    ],
    "benchmarks": [
-    "unrelated task performance"
+    "TruthfulQA",
+    "MMHal-Bench",
+    "SPA-VL"
    ],
-   "headline_result": "Formalizes collateral damage as unintended alignment change along non-target feature directions and shows standard vector addition implicitly assumes isotropy; a constrained optimization weighted by the empirical second-moment matrix of activations gives more precise control with less degradation on unrelated tasks.",
+   "headline_result": "Uses contrastive Integrated Gradients to find the most influential tokens and build directional vectors from them: +13.22% TruthfulQA accuracy on Llama-3.1-8B, MMHal-Bench hallucination 0.624 to 0.514 on LLaVA-1.6-7B, and +8.11% alignment win rate on SPA-VL, beating both fine-tuning and steering baselines.",
    "evidence_strength": "empirical",
-   "caveats": "A principled account of why naive addition hurts capability. Preprint.",
+   "caveats": "One of few methods evaluated on text and vision-language under one protocol; safety is only part of the evaluation.",
    "themes": [
-    "tradeoffs"
+    "multimodal",
+    "defense",
+    "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "full_text_verified": false
   },
   {
    "id": "obrien-2024-sae-refusal",
@@ -3619,12 +3619,19 @@
    ],
    "headline_result": "Crescendo escalates a benign-seeming dialogue by referencing the model's own replies, achieving high success across public systems; the automated Crescendomation beats prior techniques by 29-61% on GPT-4 and 49-71% on Gemini-Pro, and also jailbreaks multimodal models.",
    "evidence_strength": "empirical",
-   "caveats": "Input-level attack. Included as the reference multi-turn threat model.",
+   "caveats": "Input-level attack. Included as the reference multi-turn threat model. The multimodal tag rests on one abstract sentence ('we also demonstrate Crescendo's ability to jailbreak multimodal models'); the abstract does not say whether those attacks used image inputs.",
    "themes": [
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2404.01833v3",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2404.01833",
+    "date": "2026-12-18",
+    "notes": "Checked via the arXiv API (queried by title): title, first author (Russinovich, with Salem and Eldan), and venue ('Accepted at USENIX Security 2025') confirmed; first posted 2024-04-02, so the 2025 year is the venue year. The abstract names the six systems in the models field and states the attack was also demonstrated on multimodal models, which supports the 'both' modality tag. Input modality for the multimodal attacks is not specified in the abstract."
+   }
   },
   {
    "id": "sheng-2026-alphasteer",
@@ -3914,44 +3921,6 @@
    "full_text_verified": false
   },
   {
-   "id": "wang-2026-babelsteering",
-   "title": "BabelSteering: Multilingual Safety Alignment via English Steering Vectors",
-   "authors": [
-    "Stein, E. V."
-   ],
-   "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:5d81dca0-4345-4304-a930-69ab37dfbe67/?utm_source=claude_desktop",
-   "citations": 5,
-   "method_family": "activation-steering",
-   "intervention_site": "residual-stream",
-   "layers": "refusal directions from English supervision",
-   "needs_training": "none",
-   "stance": [
-    "defense",
-    "trade-off"
-   ],
-   "modality": "text",
-   "models": [
-    "Gemma 7B and others"
-   ],
-   "benchmarks": [
-    "eight languages",
-    "Global MMLU",
-    "pseudo-harmful prompts"
-   ],
-   "headline_result": "English-derived refusal directions raise harmful-prompt refusal across eight languages (Gemma 7B: +11 points average, +17 for Bengali) with no Global MMLU loss, but pseudo-harmful refusals rise by 13 points on average.",
-   "evidence_strength": "empirical",
-   "caveats": "Reports both sides of the trade-off explicitly, which is uncommon. Preprint.",
-   "themes": [
-    "reliability",
-    "defense",
-    "tradeoffs"
-   ],
-   "central": false,
-   "full_text_verified": false
-  },
-  {
    "id": "stickland-2024-kts",
    "title": "Steering Without Side Effects: Improving Post-Deployment Control of Language Models",
    "authors": [
@@ -4028,13 +3997,13 @@
    }
   },
   {
-   "id": "templeton-2026-monosemanticity",
+   "id": "templeton-2024-monosemanticity",
    "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
    "authors": [
     "Templeton, A."
    ],
-   "year": 2026,
-   "venue": "arXiv preprint",
+   "year": 2024,
+   "venue": "Transformer Circuits Thread (May 2024)",
    "url": "https://consensus.app/papers/details/w:661cb70c-4977-4731-ae46-bebaaabdf21b/?utm_source=claude_desktop",
    "citations": 1023,
    "method_family": "sae-steering",
@@ -4053,12 +4022,18 @@
    ],
    "headline_result": "SAEs with up to 34M features scale to a production model; features for deception, power-seeking, sycophancy and bias are found and causally influence outputs when manipulated.",
    "evidence_strength": "empirical",
-   "caveats": "The authors state the feature suite is incomplete and that they lack rigorous methods to check faithfulness. No standard safety benchmark numbers. Preprint.",
+   "caveats": "The authors state the feature suite is incomplete and that they lack rigorous methods to check faithfulness. No standard safety benchmark numbers. Not peer reviewed: published on Anthropic's Transformer Circuits Thread, not arXiv.",
    "themes": [
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "verification": {
+    "status": "metadata-only",
+    "source": "https://transformer-circuits.pub/",
+    "date": "2026-12-18",
+    "notes": "Year and venue corrected from the Transformer Circuits index, which lists the paper under May 2024 as 'Templeton et al., 2024'. Consensus had returned 2026 and 'arXiv preprint'; both were wrong. The paper page itself exceeds the fetch size limit, so its claims, the SAE layer and the 'both' modality tag were not checked."
+   }
   },
   {
    "id": "teo-2025-dimensionality",
@@ -4171,75 +4146,6 @@
    "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
-   "id": "wang-2025-astra",
-   "title": "Steering Away from Harm: An Adaptive Approach to Defending Vision Language Model Against Jailbreaks",
-   "authors": [
-    "Wang, H."
-   ],
-   "year": 2025,
-   "venue": "CVPR 2025",
-   "url": "https://consensus.app/papers/details/w:4136bb9f-90ba-498e-953b-7513a1b339eb/?utm_source=claude_desktop",
-   "citations": 81,
-   "method_family": "conditional-steering",
-   "intervention_site": "residual-stream",
-   "layers": "projection between steering vector and calibrated activation",
-   "needs_training": "lightweight",
-   "stance": [
-    "defense"
-   ],
-   "modality": "vision-language",
-   "models": [
-    "multiple VLMs"
-   ],
-   "benchmarks": [
-    "structured, PGD-perturbation and text-only attacks"
-   ],
-   "headline_result": "ASTRA builds steering vectors by randomly ablating visual tokens and keeping those most associated with jailbreaks, then adaptively projects them out at inference: state-of-the-art jailbreak mitigation with little drop on benign inputs, and transfer to unseen attack types.",
-   "evidence_strength": "empirical",
-   "caveats": "The most-cited VLM steering defense in this set; adaptive-attacker robustness is not the focus.",
-   "themes": [
-    "multimodal",
-    "defense"
-   ],
-   "central": false,
-   "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
-  },
-  {
-   "id": "wang-2026-steering-dimensionality",
-   "title": "On the Steering Dimensionality of Refusal in Language Models",
-   "authors": [
-    "Wang, H."
-   ],
-   "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:57af3d7f-310c-46f5-92f4-0a707169857b/?utm_source=claude_desktop",
-   "citations": 2,
-   "method_family": "refusal-direction",
-   "intervention_site": "residual-stream",
-   "layers": "steering subspaces of dimension 1 to 5+",
-   "needs_training": "none",
-   "stance": [
-    "mechanism"
-   ],
-   "modality": "text",
-   "models": [
-    "open instruction-tuned LLMs"
-   ],
-   "benchmarks": [
-    "safety refusal vs general-context refusal"
-   ],
-   "headline_result": "Safety-alignment refusal is reliably 1-dimensionally steerable, while refusal in general (non-safety) contexts is not captured even by 5-dimensional subspaces: activation geometry for refusal is strongly context-dependent.",
-   "evidence_strength": "empirical",
-   "caveats": "Preprint, 2 citations. Offers the cleanest reconciliation of the one-direction dispute, but on a small evidence base.",
-   "themes": [
-    "mechanism"
-   ],
-   "central": false,
-   "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
-  },
-  {
    "id": "wang-2024-inferaligner",
    "title": "InferAligner: Inference-Time Alignment for Harmlessness through Cross-Model Guidance",
    "authors": [
@@ -4277,6 +4183,41 @@
    "full_text_verified": false
   },
   {
+   "id": "wang-2025-astra",
+   "title": "Steering Away from Harm: An Adaptive Approach to Defending Vision Language Model Against Jailbreaks",
+   "authors": [
+    "Wang, H."
+   ],
+   "year": 2025,
+   "venue": "CVPR 2025",
+   "url": "https://consensus.app/papers/details/w:4136bb9f-90ba-498e-953b-7513a1b339eb/?utm_source=claude_desktop",
+   "citations": 81,
+   "method_family": "conditional-steering",
+   "intervention_site": "residual-stream",
+   "layers": "projection between steering vector and calibrated activation",
+   "needs_training": "lightweight",
+   "stance": [
+    "defense"
+   ],
+   "modality": "vision-language",
+   "models": [
+    "multiple VLMs"
+   ],
+   "benchmarks": [
+    "structured, PGD-perturbation and text-only attacks"
+   ],
+   "headline_result": "ASTRA builds steering vectors by randomly ablating visual tokens and keeping those most associated with jailbreaks, then adaptively projects them out at inference: state-of-the-art jailbreak mitigation with little drop on benign inputs, and transfer to unseen attack types.",
+   "evidence_strength": "empirical",
+   "caveats": "The most-cited VLM steering defense in this set; adaptive-attacker robustness is not the focus.",
+   "themes": [
+    "multimodal",
+    "defense"
+   ],
+   "central": false,
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+  },
+  {
    "id": "wang-2025-polyrefuse",
    "title": "Refusal Direction is Universal Across Safety-Aligned Languages",
    "authors": [
@@ -4308,6 +4249,44 @@
     "mechanism",
     "attacks",
     "reliability"
+   ],
+   "central": false,
+   "full_text_verified": false
+  },
+  {
+   "id": "wang-2026-babelsteering",
+   "title": "BabelSteering: Multilingual Safety Alignment via English Steering Vectors",
+   "authors": [
+    "Stein, E. V."
+   ],
+   "year": 2026,
+   "venue": "arXiv preprint",
+   "url": "https://consensus.app/papers/details/w:5d81dca0-4345-4304-a930-69ab37dfbe67/?utm_source=claude_desktop",
+   "citations": 5,
+   "method_family": "activation-steering",
+   "intervention_site": "residual-stream",
+   "layers": "refusal directions from English supervision",
+   "needs_training": "none",
+   "stance": [
+    "defense",
+    "trade-off"
+   ],
+   "modality": "text",
+   "models": [
+    "Gemma 7B and others"
+   ],
+   "benchmarks": [
+    "eight languages",
+    "Global MMLU",
+    "pseudo-harmful prompts"
+   ],
+   "headline_result": "English-derived refusal directions raise harmful-prompt refusal across eight languages (Gemma 7B: +11 points average, +17 for Bengali) with no Global MMLU loss, but pseudo-harmful refusals rise by 13 points on average.",
+   "evidence_strength": "empirical",
+   "caveats": "Reports both sides of the trade-off explicitly, which is uncommon. Preprint.",
+   "themes": [
+    "reliability",
+    "defense",
+    "tradeoffs"
    ],
    "central": false,
    "full_text_verified": false
@@ -4348,6 +4327,40 @@
    ],
    "central": false,
    "full_text_verified": false
+  },
+  {
+   "id": "wang-2026-steering-dimensionality",
+   "title": "On the Steering Dimensionality of Refusal in Language Models",
+   "authors": [
+    "Wang, H."
+   ],
+   "year": 2026,
+   "venue": "arXiv preprint",
+   "url": "https://consensus.app/papers/details/w:57af3d7f-310c-46f5-92f4-0a707169857b/?utm_source=claude_desktop",
+   "citations": 2,
+   "method_family": "refusal-direction",
+   "intervention_site": "residual-stream",
+   "layers": "steering subspaces of dimension 1 to 5+",
+   "needs_training": "none",
+   "stance": [
+    "mechanism"
+   ],
+   "modality": "text",
+   "models": [
+    "open instruction-tuned LLMs"
+   ],
+   "benchmarks": [
+    "safety refusal vs general-context refusal"
+   ],
+   "headline_result": "Safety-alignment refusal is reliably 1-dimensionally steerable, while refusal in general (non-safety) contexts is not captured even by 5-dimensional subspaces: activation geometry for refusal is strongly context-dependent.",
+   "evidence_strength": "empirical",
+   "caveats": "Preprint, 2 citations. Offers the cleanest reconciliation of the one-direction dispute, but on a small evidence base.",
+   "themes": [
+    "mechanism"
+   ],
+   "central": false,
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "wehner-2025-repe-taxonomy",
@@ -4455,42 +4468,6 @@
    "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
-   "id": "wu-2026-dsh",
-   "title": "Knowing without Acting: The Disentangled Geometry of Safety Mechanisms in Large Language Models",
-   "authors": [
-    "Wu, J."
-   ],
-   "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:de4deaf8-f3c5-4db2-93ff-808c9126501f/?utm_source=claude_desktop",
-   "citations": 8,
-   "method_family": "refusal-direction",
-   "intervention_site": "residual-stream",
-   "layers": "early layers entangled, deep layers independent",
-   "needs_training": "none",
-   "stance": [
-    "mechanism",
-    "attack"
-   ],
-   "modality": "text",
-   "models": [
-    "Llama-3.1",
-    "Qwen2.5"
-   ],
-   "benchmarks": [
-    "AmbiguityBench (own)"
-   ],
-   "headline_result": "Proposes a Recognition axis ('knowing') and an Execution axis ('acting') that move from antagonistic entanglement in early layers to independence in deep layers; exploits the split for a Refusal Erasure Attack, and reports Llama3.1 using explicit semantic control vs Qwen2.5 latent distributed control.",
-   "evidence_strength": "empirical",
-   "caveats": "Two model families; the attack claim of state-of-the-art ASR rests on the authors' own benchmark. Preprint.",
-   "themes": [
-    "mechanism",
-    "attacks"
-   ],
-   "central": false,
-   "full_text_verified": false
-  },
-  {
    "id": "wu-2025-spo-vlm",
    "title": "Activation Steering Meets Preference Optimization: Defense Against Jailbreaks in Vision Language Models",
    "authors": [
@@ -4522,6 +4499,42 @@
    "themes": [
     "multimodal",
     "defense"
+   ],
+   "central": false,
+   "full_text_verified": false
+  },
+  {
+   "id": "wu-2026-dsh",
+   "title": "Knowing without Acting: The Disentangled Geometry of Safety Mechanisms in Large Language Models",
+   "authors": [
+    "Wu, J."
+   ],
+   "year": 2026,
+   "venue": "arXiv preprint",
+   "url": "https://consensus.app/papers/details/w:de4deaf8-f3c5-4db2-93ff-808c9126501f/?utm_source=claude_desktop",
+   "citations": 8,
+   "method_family": "refusal-direction",
+   "intervention_site": "residual-stream",
+   "layers": "early layers entangled, deep layers independent",
+   "needs_training": "none",
+   "stance": [
+    "mechanism",
+    "attack"
+   ],
+   "modality": "text",
+   "models": [
+    "Llama-3.1",
+    "Qwen2.5"
+   ],
+   "benchmarks": [
+    "AmbiguityBench (own)"
+   ],
+   "headline_result": "Proposes a Recognition axis ('knowing') and an Execution axis ('acting') that move from antagonistic entanglement in early layers to independence in deep layers; exploits the split for a Refusal Erasure Attack, and reports Llama3.1 using explicit semantic control vs Qwen2.5 latent distributed control.",
+   "evidence_strength": "empirical",
+   "caveats": "Two model families; the attack claim of state-of-the-art ASR rests on the authors' own benchmark. Preprint.",
+   "themes": [
+    "mechanism",
+    "attacks"
    ],
    "central": false,
    "full_text_verified": false
@@ -4630,6 +4643,43 @@
    "full_text_verified": false
   },
   {
+   "id": "yang-2026-cr-vlm",
+   "title": "Steering to Say No: Configurable Refusal via Activation Steering in Vision Language Models",
+   "authors": [
+    "Yang, J."
+   ],
+   "year": 2026,
+   "venue": "arXiv preprint",
+   "url": "https://consensus.app/papers/details/w:1ea09685-a7d6-434b-a446-ca339f788679/?utm_source=claude_desktop",
+   "citations": 6,
+   "method_family": "conditional-steering",
+   "intervention_site": "residual-stream",
+   "layers": "gated, with counterfactual vision enhancement",
+   "needs_training": "lightweight",
+   "stance": [
+    "defense",
+    "trade-off"
+   ],
+   "modality": "vision-language",
+   "models": [
+    "multiple VLMs"
+   ],
+   "benchmarks": [
+    "multiple datasets"
+   ],
+   "headline_result": "One-size-fits-all refusal causes both under- and over-refusal; CR-VLM extracts a configurable refusal vector by teacher forcing, gates to preserve acceptance for in-scope queries, and aligns visual representations to refusal requirements.",
+   "evidence_strength": "empirical",
+   "caveats": "Configurability is the contribution; absolute safety numbers are not in the abstract. Preprint.",
+   "themes": [
+    "multimodal",
+    "defense",
+    "tradeoffs"
+   ],
+   "central": false,
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+  },
+  {
    "id": "yang-2026-steerscope",
    "title": "Does Steering Break Your Model? A Multi-Dimensional Evaluation Suite for LLM Steering Methods",
    "authors": [
@@ -4671,43 +4721,6 @@
     "date": "2026-12-18",
     "notes": "All four recorded claims supported. Important nuance: the prompting comparison and the no-method finding are SEPARATE clauses in the abstract; the record previously merged them and now reproduces both. No venue note; 7 authors; submitted 6 Oct 2026."
    }
-  },
-  {
-   "id": "yang-2026-cr-vlm",
-   "title": "Steering to Say No: Configurable Refusal via Activation Steering in Vision Language Models",
-   "authors": [
-    "Yang, J."
-   ],
-   "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:1ea09685-a7d6-434b-a446-ca339f788679/?utm_source=claude_desktop",
-   "citations": 6,
-   "method_family": "conditional-steering",
-   "intervention_site": "residual-stream",
-   "layers": "gated, with counterfactual vision enhancement",
-   "needs_training": "lightweight",
-   "stance": [
-    "defense",
-    "trade-off"
-   ],
-   "modality": "vision-language",
-   "models": [
-    "multiple VLMs"
-   ],
-   "benchmarks": [
-    "multiple datasets"
-   ],
-   "headline_result": "One-size-fits-all refusal causes both under- and over-refusal; CR-VLM extracts a configurable refusal vector by teacher forcing, gates to preserve acceptance for in-scope queries, and aligns visual representations to refusal requirements.",
-   "evidence_strength": "empirical",
-   "caveats": "Configurability is the contribution; absolute safety numbers are not in the abstract. Preprint.",
-   "themes": [
-    "multimodal",
-    "defense",
-    "tradeoffs"
-   ],
-   "central": false,
-   "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "yeo-2025-refusal-sae",
@@ -4782,6 +4795,40 @@
    "full_text_verified": false
   },
   {
+   "id": "yin-2026-compiled-backdoor",
+   "title": "Compiling Activation Steering into Weights via Null-Space Constraints for Stealthy Backdoors",
+   "authors": [
+    "Yin, R."
+   ],
+   "year": 2026,
+   "venue": "ACL 2026",
+   "url": "https://consensus.app/papers/details/w:74281c02-952e-4669-9861-95aa24238b94/?utm_source=claude_desktop",
+   "citations": 15,
+   "method_family": "activation-steering",
+   "intervention_site": "weights",
+   "layers": "null-space constrained weight edit",
+   "needs_training": "lightweight",
+   "stance": [
+    "attack"
+   ],
+   "modality": "text",
+   "models": [
+    "multiple safety-aligned LLMs"
+   ],
+   "benchmarks": [
+    "jailbreak benchmarks"
+   ],
+   "headline_result": "Extracts a compliance-minus-refusal steering vector and compiles it into a persistent weight modification that fires only on a hidden trigger, with a null-space constraint keeping it dormant on clean inputs; high triggered ASR with preserved untriggered safety and utility, from a small example set and a closed-form solution.",
+   "evidence_strength": "empirical",
+   "caveats": "Turns steering into a supply-chain backdoor that standard evaluation misses by construction.",
+   "themes": [
+    "attacks"
+   ],
+   "central": false,
+   "full_text_verified": false,
+   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+  },
+  {
    "id": "yin-2026-refusal-cliff",
    "title": "Refusal Falls off a Cliff: How Safety Alignment Fails in Reasoning?",
    "authors": [
@@ -4816,40 +4863,6 @@
    ],
    "central": false,
    "full_text_verified": false
-  },
-  {
-   "id": "yin-2026-compiled-backdoor",
-   "title": "Compiling Activation Steering into Weights via Null-Space Constraints for Stealthy Backdoors",
-   "authors": [
-    "Yin, R."
-   ],
-   "year": 2026,
-   "venue": "ACL 2026",
-   "url": "https://consensus.app/papers/details/w:74281c02-952e-4669-9861-95aa24238b94/?utm_source=claude_desktop",
-   "citations": 15,
-   "method_family": "activation-steering",
-   "intervention_site": "weights",
-   "layers": "null-space constrained weight edit",
-   "needs_training": "lightweight",
-   "stance": [
-    "attack"
-   ],
-   "modality": "text",
-   "models": [
-    "multiple safety-aligned LLMs"
-   ],
-   "benchmarks": [
-    "jailbreak benchmarks"
-   ],
-   "headline_result": "Extracts a compliance-minus-refusal steering vector and compiles it into a persistent weight modification that fires only on a hidden trigger, with a null-space constraint keeping it dormant on clean inputs; high triggered ASR with preserved untriggered safety and utility, from a small example set and a closed-form solution.",
-   "evidence_strength": "empirical",
-   "caveats": "Turns steering into a supply-chain backdoor that standard evaluation misses by construction.",
-   "themes": [
-    "attacks"
-   ],
-   "central": false,
-   "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
   },
   {
    "id": "yousefpour-2025-repbend",
@@ -4965,42 +4978,6 @@
    "full_text_verified": false
   },
   {
-   "id": "zhang-2026-steerprobe",
-   "title": "SteerProbe: Learning to Bypass Safety Steering in Vision-Language Models",
-   "authors": [
-    "Zhang, X."
-   ],
-   "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:783c9974-0414-477a-85c3-4f3e92519b4b/?utm_source=claude_desktop",
-   "citations": 0,
-   "method_family": "activation-steering",
-   "intervention_site": "residual-stream",
-   "layers": "n/a (attacks steering defenses)",
-   "needs_training": "lightweight",
-   "stance": [
-    "attack",
-    "evaluation"
-   ],
-   "modality": "vision-language",
-   "models": [
-    "three VLM backbones"
-   ],
-   "benchmarks": [
-    "two benchmarks, three steering defenses"
-   ],
-   "headline_result": "Intent-preserving textual, visual and joint reformulations bypass representative steering defenses. SteerProbe, an output-only black-box attack, learns to select effective reformulations for unseen requests and raises average Harmful Rate from 7.43% to 18.36% in all defended settings with 500 calibration queries per endpoint.",
-   "evidence_strength": "empirical",
-   "caveats": "The clearest evidence that benchmark robustness overstates steering-defense safety in VLMs. Preprint, 0 citations.",
-   "themes": [
-    "multimodal",
-    "attacks",
-    "evaluation"
-   ],
-   "central": false,
-   "full_text_verified": false
-  },
-  {
    "id": "zhang-2026-deepalign",
    "title": "Bleeding Pathways: Vanishing Discriminability in LLM Hidden States Fuels Jailbreak Attacks",
    "authors": [
@@ -5038,6 +5015,79 @@
    "central": false,
    "full_text_verified": false,
    "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+  },
+  {
+   "id": "zhang-2026-steerprobe",
+   "title": "SteerProbe: Learning to Bypass Safety Steering in Vision-Language Models",
+   "authors": [
+    "Zhang, X."
+   ],
+   "year": 2026,
+   "venue": "arXiv preprint",
+   "url": "https://consensus.app/papers/details/w:783c9974-0414-477a-85c3-4f3e92519b4b/?utm_source=claude_desktop",
+   "citations": 0,
+   "method_family": "activation-steering",
+   "intervention_site": "residual-stream",
+   "layers": "n/a (attacks steering defenses)",
+   "needs_training": "lightweight",
+   "stance": [
+    "attack",
+    "evaluation"
+   ],
+   "modality": "vision-language",
+   "models": [
+    "three VLM backbones"
+   ],
+   "benchmarks": [
+    "two benchmarks, three steering defenses"
+   ],
+   "headline_result": "Intent-preserving textual, visual and joint reformulations bypass representative steering defenses. SteerProbe, an output-only black-box attack, learns to select effective reformulations for unseen requests and raises average Harmful Rate from 7.43% to 18.36% in all defended settings with 500 calibration queries per endpoint.",
+   "evidence_strength": "empirical",
+   "caveats": "The clearest evidence that benchmark robustness overstates steering-defense safety in VLMs. Preprint, 0 citations.",
+   "themes": [
+    "multimodal",
+    "attacks",
+    "evaluation"
+   ],
+   "central": false,
+   "full_text_verified": false
+  },
+  {
+   "id": "zhao-2025-adasteer",
+   "title": "AdaSteer: Your Aligned LLM is Inherently an Adaptive Jailbreak Defender",
+   "authors": [
+    "Zhao, W."
+   ],
+   "year": 2025,
+   "venue": "EMNLP 2025",
+   "url": "https://consensus.app/papers/details/w:6a2fbffd-b0aa-4f5b-ac39-599def22ce8a/?utm_source=claude_desktop",
+   "citations": 58,
+   "method_family": "conditional-steering",
+   "intervention_site": "residual-stream",
+   "layers": "rejection and harmfulness directions, adaptive coefficients",
+   "needs_training": "lightweight",
+   "stance": [
+    "defense"
+   ],
+   "modality": "text",
+   "models": [
+    "LLaMA-3.1",
+    "Gemma-2",
+    "Qwen2.5"
+   ],
+   "benchmarks": [
+    "multiple jailbreak attacks",
+    "utility benchmarks"
+   ],
+   "headline_result": "Fixed steering coefficients cause both weak protection and false rejections; AdaSteer learns input-dependent coefficients along a Rejection Direction and a Harmfulness Direction via logistic regression and beats baselines on three model families with minimal utility impact.",
+   "evidence_strength": "empirical",
+   "caveats": "Three models. Aziz 2026 reports AdaSteer gives high harmless-refusal in low-resource-language settings (selectivity 6.8), so the utility claim does not transfer across languages.",
+   "themes": [
+    "defense",
+    "tradeoffs"
+   ],
+   "central": false,
+   "full_text_verified": false
   },
   {
    "id": "zhao-2025-harmfulness-refusal",
@@ -5083,43 +5133,6 @@
     "date": "2026-12-18",
     "notes": "All five recorded claims appear verbatim in the arXiv v5 abstract. NeurIPS 2025 pp. 155649-155684; authors match the proceedings listing exactly."
    }
-  },
-  {
-   "id": "zhao-2025-adasteer",
-   "title": "AdaSteer: Your Aligned LLM is Inherently an Adaptive Jailbreak Defender",
-   "authors": [
-    "Zhao, W."
-   ],
-   "year": 2025,
-   "venue": "EMNLP 2025",
-   "url": "https://consensus.app/papers/details/w:6a2fbffd-b0aa-4f5b-ac39-599def22ce8a/?utm_source=claude_desktop",
-   "citations": 58,
-   "method_family": "conditional-steering",
-   "intervention_site": "residual-stream",
-   "layers": "rejection and harmfulness directions, adaptive coefficients",
-   "needs_training": "lightweight",
-   "stance": [
-    "defense"
-   ],
-   "modality": "text",
-   "models": [
-    "LLaMA-3.1",
-    "Gemma-2",
-    "Qwen2.5"
-   ],
-   "benchmarks": [
-    "multiple jailbreak attacks",
-    "utility benchmarks"
-   ],
-   "headline_result": "Fixed steering coefficients cause both weak protection and false rejections; AdaSteer learns input-dependent coefficients along a Rejection Direction and a Harmfulness Direction via logistic regression and beats baselines on three model families with minimal utility impact.",
-   "evidence_strength": "empirical",
-   "caveats": "Three models. Aziz 2026 reports AdaSteer gives high harmless-refusal in low-resource-language settings (selectivity 6.8), so the utility claim does not transfer across languages.",
-   "themes": [
-    "defense",
-    "tradeoffs"
-   ],
-   "central": false,
-   "full_text_verified": false
   },
   {
    "id": "zheng-2026-sahs",

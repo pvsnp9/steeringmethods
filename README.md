@@ -72,7 +72,7 @@ python3 -I tools/build_views.py
 
 ## Verification status
 
-Eleven records were checked on 2026-12-18 — the ten reading-list papers plus Labunets 2026, the keystone of gap 1. The ten reading-list papers were checked against their canonical pages (arXiv API by
+Twelve records were checked on 2026-12-18 — the ten reading-list papers, Labunets 2026 (the keystone of gap 1) and Russinovich 2025 (Crescendo). A thirteenth, Templeton 2024 (Scaling Monosemanticity), had only its metadata checked; Consensus had returned the wrong year (2026) and venue (arXiv), now corrected. The ten reading-list papers were checked against their canonical pages (arXiv API by
 title, ACL Anthology, publisher DOI). Titles, author counts, venues and every recorded claim held.
 Three corrections came out of it:
 
@@ -83,6 +83,6 @@ Three corrections came out of it:
   abstract; the record had merged them.
 
 The bigger finding is that **none of the ten abstracts names any model**. Model names previously in
-those records were inferences and have been removed. A corpus audit flags 64 of the 136 unverified
+those records were inferences and have been removed. A corpus audit flags 64 of the 134 unverified
 records as carrying only generic model placeholders. Filter the page by Verification → "Not checked"
 to see them, and treat their `models` field as unconfirmed.
