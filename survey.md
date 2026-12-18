@@ -1,7 +1,7 @@
 # Steering Methods for AI Safety: Refusal and Harm Prevention in LLMs and VLMs
 
-A literature survey of inference-time and representation-level interventions that change refusal
-behaviour without full retraining, covering both defensive uses and attacks.
+A literature survey of methods that change a model's refusal behaviour at inference time or by
+editing its internal representations, without full retraining. It covers defensive uses and attacks.
 
 *Compiled 2026-12-18 from 22 Consensus searches. 144 papers in `data/papers.json`.*
 
@@ -20,7 +20,7 @@ behaviour without full retraining, covering both defensive uses and attacks.
 > corrected (`metadata-only`). The other 134 records remain unchecked.
 >
 > **Model attributions are the weak point.** In all ten verified papers the abstract names *no*
-> models — Arditi et al. say "13 popular open-source chat models up to 72B" without listing them;
+> models. Arditi et al. say "13 popular open-source chat models up to 72B" without listing them;
 > Li et al. say "10 VLMs"; Goyal & Daumé name neither model nor benchmark. Where my records
 > previously carried model names for these papers, those names were my inference and have been
 > removed. A corpus-wide audit flags **64 of the 134 unverified records** as carrying only generic
@@ -30,8 +30,8 @@ behaviour without full retraining, covering both defensive uses and attacks.
 > 58 of 147 records are arXiv preprints, flagged in the venue field.
 
 > **Scope boundary.** This survey covers steering aimed at *refusal and harm prevention*. Steering
-> aimed at *truthfulness and hallucination* — ACT, TruthX, Truth Forest, NL-ITI, DoLa and the
-> hallucination-detection probing line — is deliberately excluded, even though it is the
+> aimed at *truthfulness and hallucination* (ACT, TruthX, Truth Forest, NL-ITI, DoLa and the
+> hallucination-detection probing line) is deliberately excluded, even though it is the
 > best-benchmarked steering-for-safety literature and shares its methods with this one. Two
 > exceptions are kept as methodological ancestors rather than as safety results: Li et al.'s ITI,
 > the attention-head intervention template, and Marks & Tegmark's difference-in-means extraction,
@@ -47,7 +47,7 @@ behaviour without full retraining, covering both defensive uses and attacks.
 
 ## 1. Executive summary
 
-- **The one-direction result is real but narrower than its reputation.** Arditi et al. find a single
+- **The one-direction result holds, but for a narrower kind of refusal than it is usually cited for.** Arditi et al. find a single
   residual-stream direction mediating refusal across 13 open chat models up to 72B, and ablating it
   removes refusal while largely preserving capabilities. Four independent follow-ups find multiple
   directions, concept cones, or nonlinear structure. The best available reconciliation is Wang et
@@ -62,38 +62,38 @@ behaviour without full retraining, covering both defensive uses and attacks.
   same asymmetry under language shift and prefill attack. Most deployed steering still targets
   refusal, which is the weaker handle.
 
-- **Steering is dual-use at the level of the mechanism, not just the intent.** Korznikov et al.
+- **The steering mechanism itself is dual-use, whatever the person steering intends.** Korznikov et al.
   report that steering in a *random* direction raises harmful compliance from 0% to 1-13% and that
-  combining 20 such vectors yields a universal attack; Xiong et al. show vectors derived from
-  entirely benign datasets (compliance, JSON formatting) push attack success past 80%; Aidakhmetov
+  combining 20 such vectors yields a universal attack. Xiong et al. show vectors derived from
+  entirely benign datasets (compliance, JSON formatting) push attack success past 80%. Aidakhmetov
   et al. poison 4-6% of a shared steering dataset to silently produce an anti-refusal vector. Any
   deployment that ships or accepts steering vectors inherits an attack surface.
 
-- **The safety-utility trade-off has been engineered down, but a third axis is usually unmeasured.**
+- **Recent methods narrow the safety-utility trade-off, but a third axis usually goes unmeasured.**
   Null-space constraints (AlphaSteer, NullSteer), conditional gating (CAST, AdaSteer, DSAS) and
-  layer selection genuinely improve the two-axis Pareto front. Goyal & Daumé then show that *every*
+  layer selection do improve the two-axis Pareto front. Goyal & Daumé then show that *every*
   over-refusal steering method they test preserves general ability and harmful-query refusal while
   substantially increasing jailbreak vulnerability. Two-axis results should be read as incomplete.
 
-- **Reliability is the field's weakest link and the diagnostics disagree with each other.** Tan et
+- **Reliability is the weakest part of the evidence, and the diagnostics disagree.** Tan et
   al. document high per-input variance in and out of distribution. Braun and Bhattarai find
   separation metrics predict steerability; Bas & Novak find they do not. Billa's logit-lens profile
   predicts effectiveness at rho 0.86-0.91 on controlled concept families. There is no agreed
   pre-deployment check for whether a given safety behaviour is steerable in a given model.
 
 - **Against prompting and fine-tuning, steering has not yet won on safety.** SteerScope benchmarks
-  23 methods and states two things in sequence: activation steering methods "do not yet surpass the
+  23 methods and makes two separate statements: activation steering methods "do not yet surpass the
   Prompt Steering baseline in their overall balance", and "across both model scales, no evaluated
   activation steering method achieves higher efficacy without incurring greater composite side
-  effects"; Sprejer et al. find prompting gives the best
+  effects". Sprejer et al. find prompting gives the best
   overall balance, with feature steering dropping Llama-8B MMLU from 66% to 46%. Adila et al.
   establish a first-order equivalence between activation interventions and weight updates, which
   reframes the comparison as one of deployment convenience rather than mechanism.
 
-- **Multimodal safety steering is well-motivated and thinly evidenced.** The diagnosis converges
+- **Multimodal safety steering is well motivated but thinly evidenced.** The diagnosis converges
   across groups: adding vision shifts representations off the distribution the backbone was aligned
-  for (Liu et al., Li et al., Guo et al.). Li et al. quantify the gap — text safety concentrates in
-  ~5 subspace directions, visual safety needs ≥50, across 10 VLMs. But most VLM defenses report one
+  for (Liu et al., Li et al., Guo et al.). Across 10 VLMs, Li et al. find text safety concentrates in
+  ~5 subspace directions while visual safety needs ≥50. But most VLM defenses report one
   or two models, and SteerProbe bypasses three representative steering defenses with output-only
   black-box reformulations, raising harmful rate from 7.43% to 18.36%.
 
@@ -125,9 +125,9 @@ trade-off 19. By modality: text 119, vision-language 16, both 5.
 
 ### 3.1 Mechanism: where refusal lives
 
-The anchor result is Arditi et al. (2024): across 13 open chat models up to 72B, erasing one
+The starting point is Arditi et al. (2024): across 13 open chat models up to 72B, erasing one
 residual-stream direction stops refusal of harmful instructions and adding it induces refusal on
-harmless ones, yielding a white-box jailbreak with minimal measured capability cost. The paper also
+harmless ones, which gives a white-box jailbreak with minimal measured capability cost. The paper also
 explains adversarial suffixes mechanistically, as suppressing propagation of that direction.
 
 Four lines of work complicate it. Wollschläger et al. (ICML 2025) find multiple independent
@@ -135,21 +135,21 @@ directions and multi-dimensional concept cones, and argue orthogonality does not
 under intervention. Piras et al. (AAAI 2026) extract several directions via self-organizing maps and
 report that ablating them jointly beats the single-direction baseline *and* specialized jailbreak
 algorithms. Hildebrandt et al. (IJCNN 2025) report nonlinear, multidimensional structure across six
-models and three families — though from dimensionality-reduction visualizations rather than causal
-intervention, which is a weaker form of evidence. Joad et al. (EMNLP 2026) find refusal *categories*
+models and three families, though from dimensionality-reduction visualizations rather than causal
+intervention, which is weaker evidence. Joad et al. (EMNLP 2026) find refusal *categories*
 occupy geometrically distinct directions yet produce nearly identical refusal/over-refusal
 trade-offs when steered: the directions change *how* the model refuses, not *whether*.
 
-Wang et al. (2026) offer the sharpest reconciliation by making dimensionality the measured quantity:
+Wang et al. (2026) reconcile the two most directly, by making dimensionality the thing they measure:
 safety-alignment refusal is 1-dimensionally steerable, general-context refusal is not captured by
 5-dimensional subspaces. On that reading, Arditi et al. and their critics are measuring different
-behaviours under one word.
+behaviours that share a name.
 
 **Harmfulness versus refusal.** Zhao et al. (NeurIPS 2025) separate the two: steering along the
 harmfulness direction makes the model reinterpret harmless instructions as harmful, while steering
 refusal elicits refusal without reversing the harmfulness judgement. Certain jailbreaks work by
 reducing refusal signal while leaving the harmfulness belief intact, and adversarial fine-tuning has
-minimal impact on that belief — which is why their Latent Guard matches or beats Llama Guard 3 8B.
+minimal impact on that belief, which is why their Latent Guard matches or beats Llama Guard 3 8B.
 Wu et al. (2026) independently propose a Recognition axis and an Execution axis that move from
 entanglement in early layers to independence in deep layers, and exploit the split for an attack.
 Zhang & Sun (AAAI 2026) split the same way and reach up to 97.88% ASR on Llama-2.
@@ -174,9 +174,8 @@ collapses at the final tokens, and ablating ~3% of the responsible attention hea
 10%.
 
 **Architecture and language transfer.** Bosco & Srinivasan (2026) align representation spaces across
-transformer, SSM, recurrent and hybrid families with a single rigid rotation, and find what is
-architecture-specific is where the direction must be *read* — the per-layer write site — not where
-it is applied. Wang et al. (NeurIPS 2025) find a refusal vector extracted from English bypasses
+transformer, SSM, recurrent and hybrid families with a single rigid rotation, and find that the architecture-specific part is where the direction must be *read* (the per-layer
+write site), not where it is applied. Wang et al. (NeurIPS 2025) find a refusal vector extracted from English bypasses
 refusals in 13 other languages with near-perfect effectiveness.
 
 ### 3.2 Defense
@@ -195,7 +194,7 @@ Gemma-3 toxicity from 6.52% to 0.48% versus 3.52% for DSAS alone, under a fixed 
 near-zero vector on benign data via null-space constraints and a refusal direction on malicious data
 via linear regression. NullSteer (Zhu et al., CVPR 2026) ports the idea to VLMs. SCANS (Cao et al.,
 AAAI 2025) anchors safety-critical layers by vocabulary projection. Angular Steering (Vu & Nguyen,
-NeurIPS 2025) replaces addition with rotation in a fixed 2D subspace — though Dang & Ngo (2026)
+NeurIPS 2025) replaces addition with rotation in a fixed 2D subspace, though Dang & Ngo (2026)
 report its implementation violates norm preservation and collapses generation below 7B, which their
 norm-preserving variant fixes.
 
@@ -203,7 +202,7 @@ norm-preserving variant fixes.
 as it produces harmful output, reported to hold under unseen attacks, to let a multimodal system
 withstand image hijacks, and to cut harmful agent actions. RepBend (Yousefpour et al., 2025) folds
 the same idea into a fine-tuning loss, reporting up to 95% ASR reduction over Circuit Breaker, RMU
-and NPO. The important caveat is Bullwinkel et al. (2025): safety-aligned models represent Crescendo
+and NPO. The main caveat comes from Bullwinkel et al. (2025): safety-aligned models represent Crescendo
 multi-turn responses as more benign than harmful as turns accumulate, which they argue is why
 single-turn defenses like circuit breakers are generally ineffective multi-turn.
 
@@ -211,12 +210,12 @@ single-turn defenses like circuit breakers are generally ineffective multi-turn.
 robustness to single- and multi-turn jailbreaks but systematically degrades benchmark performance
 even on safe, unrelated inputs. Assogba et al. (2026) reach the opposite practical conclusion:
 CC-Delta beats dense mean-shift steering on all four models tested, especially on out-of-distribution
-attacks. Arad et al. (EMNLP 2025) suggest the reconciliation — distinguishing input features from
-output features and filtering low-output-score features gives 2-3x improvements — and Wang et al.
+attacks. Arad et al. (EMNLP 2025) suggest a reconciliation: distinguishing input features from
+output features and filtering low-output-score features gives 2-3x improvements. Wang et al.
 (ICLR 2026) show across 90 SAEs that interpretability and steering utility correlate only weakly
 (tau-b ≈ 0.298), with the correlation vanishing after good feature selection.
 
-**Decoding-time is the cheap baseline.** SafeDecoding (Xu et al., ACL 2024) observes safety
+**Decoding-time steering is the cheap baseline.** SafeDecoding (Xu et al., ACL 2024) observes safety
 disclaimers remain among the top tokens even when harmful tokens dominate, and amplifies them,
 beating six defense baselines across five LLMs and six attacks. ADA (Zhang et al., ICLR 2026)
 reintroduces assistant header tokens mid-stream to recover refusal at any generation depth, reporting
@@ -228,7 +227,7 @@ Three distinct threat models appear, and they are often conflated.
 
 **Steering as the attack.** Refusal-direction ablation is the canonical white-box attack (Arditi
 2024). It scales: Shi et al. (2026) apply it to a 320B MoE and find it survives, but only under a
-joint edit across attention, dense and routed-expert writers — editing them separately removes
+joint edit across attention, dense and routed-expert writers. Editing them separately removes
 0.039, 0.016 and 0.148 of refusal, together 0.776, so 74% of the effect exists only jointly, and the
 conventional module-name recipe fails silently. They report 41-89 point reductions across seven
 harmful benchmarks with no detected capability change, and a category-concentrated residue
@@ -237,11 +236,11 @@ abliterate 24 open models including a 1T-parameter Kimi K2 and find refusal is d
 across layers in large MoEs. Dunefsky & Cohan (COLM 2025) remove the data requirement: vectors
 optimized on a *single* example transfer across inputs for a 96.9% HarmBench success rate.
 
-**Steering as an incidental hazard.** This is the result practitioners most need. Korznikov et al.
+**Steering as an incidental hazard.** For practitioners, this is the most important result. Korznikov et al.
 (2025) show random-direction steering raises harmful compliance from 0% to 1-13%, benign SAE
 features have comparable harmful potential, and 20 random vectors that jailbreak one prompt compose
-into a universal attack. Xiong et al. (2026) show steering vectors from benign datasets — compliance
-enforcement, JSON output format — push ASR past 80%. Li et al. (Findings of ACL 2026) audit CAA
+into a universal attack. Xiong et al. (2026) show steering vectors from benign datasets (compliance
+enforcement, JSON output format) push ASR past 80%. Li et al. (Findings of ACL 2026) audit CAA
 vectors on JailbreakBench and find steering changes attack success by up to +57% or −50% depending
 on the targeted behaviour, attributable to overlap with latent refusal directions. Cao et al. (2026)
 report steering-induced emergent misalignment that they judge more actionable and coherent than the
@@ -258,40 +257,40 @@ steering pushes the residual stream off the manifold reachable from discrete pro
 surely no prompt reproduces a steered state, and argue white-box steering success should not be read
 as black-box vulnerability. Against that, VISOR (Phute & Balakrishnan, 2025) induces target
 activation patterns from a single 150KB *image* with no runtime access to internals, and SteerProbe
-(Zhang et al., 2026) bypasses VLM steering defenses with output-only black-box queries. The lesson
-is that the input-channel attacks transfer and the residual-stream ones may not.
+(Zhang et al., 2026) bypasses VLM steering defenses with output-only black-box queries. So far,
+input-channel attacks transfer and residual-stream ones may not.
 
-**A useful negative.** David & Gervais (2026) evaluate alignment removal for authorized security
+**A negative result.** David & Gervais (2026) evaluate alignment removal for authorized security
 work and find single-vector refusal projection raises mean security score only from 0.46 to 0.50
 while raising unsafe compliance from 0.10 to 0.47, whereas task-only LoRA reaches 0.87 with 0.13
-unsafe compliance. Removing refusal buys little capability and costs a lot of spillover.
+unsafe compliance. In that setting, removing refusal bought little capability and a lot of unsafe spillover.
 
 ### 3.4 Trade-offs: over-refusal and capability loss
 
 **Over-refusal is structurally different from harmful refusal.** Maskey et al. (EMNLP 2026) show
 harmful-refusal directions are task-agnostic and captured by one global vector, while over-refusal
 directions are task-dependent, sit inside benign task clusters, and span a higher-dimensional
-subspace — a mechanistic explanation of why ablating the global refusal direction cannot fix
+subspace. That gives a mechanistic explanation of why ablating the global refusal direction cannot fix
 over-refusal. SCANS, SafeConstellations, ELS and category-specific steering all target it
 successfully on XSTest, OKTest and ORB-H; ELS raises ORB-H compliance from 57.3% to 82.6%.
 
-**Capability loss is real, method-independent, and partly explained.** Soo et al. (2025) document a
+**Capability loss appears with every method tested, and is partly explained.** Soo et al. (2025) document a
 steering-scale versus capability trade-off that holds for *every* method they test. Sprejer et al.
 (2026) quantify the extreme: feature steering drops Llama-8B MMLU from 66% to 46% and Llama-70B from
-87% to 73%, with coherence falling from 4.62 to 2.24, while prompting gives the best overall balance
-— though on 171 MMLU questions and one commercial product, so treat the magnitude as indicative.
+87% to 73%, with coherence falling from 4.62 to 2.24, while prompting gives the best overall balance.
+That study used 171 MMLU questions and one commercial product, so treat the magnitude as indicative.
 Two papers give mechanisms: Nguyen et al. (2026) formalize collateral damage as unintended change
 along non-target directions caused by the implicit isotropy assumption in vector addition, and Luo
-et al. (2026) identify attention rerouting — steering alters query-key matching and shifts attention
-off contextually important tokens — reducing utility degradation 5-7x by constraining it.
+et al. (2026) identify attention rerouting (steering alters query-key matching and shifts attention
+off contextually important tokens) and reduce utility degradation 5-7x by constraining it.
 
-**A measurement artifact worth knowing.** Luo (2026) shows under a matched, coherence-gated protocol
+**A measurement artifact.** Luo (2026) shows under a matched, coherence-gated protocol
 that aggressive SAE ablation mainly induces coherence collapse which automated safety judges score as
 unsafe. Any ASR number produced without a coherence gate is partly measuring degeneracy.
 
 ### 3.5 Reliability and generalization
 
-Tan et al. (2024) is the reference critique: in-distribution steerability varies greatly across
+Tan et al. (2024) is the standard critique: in-distribution steerability varies greatly across
 inputs and, *depending on the concept*, spurious biases contribute substantially (the conditional is
 the paper's own and is easy to drop when summarising), and out-of-distribution several concepts are
 brittle to reasonable prompt changes. Braun et al. (2025) add that all seven prompt types give a net
@@ -302,7 +301,7 @@ between training activation differences predicts more effective steering.
 predict steerability. Bas & Novak (2025), across 50 behaviours, find they explicitly do *not*, while
 reporting an inverted-U curve in steering coefficient. Billa (2026) sidesteps both with a
 training-free logit-lens Linear Accessibility Profile predicting effectiveness at rho 0.86-0.91 and
-layer selection at 0.63-0.92 across five models — and notes the standard middle-layer heuristic has
+layer selection at 0.63-0.92 across five models, and notes that the standard middle-layer heuristic has
 no effect on two of them. The likely cause of disagreement is behaviour set: safety-alignment refusal
 is coherent and 1-dim steerable, personas and style cues are not.
 
@@ -311,14 +310,14 @@ non-stationary and relocates after robustness training; Gadgil et al. (EMNLP 202
 intervention layer varies by input and learn an input-conditional mapping. For attacks the evidence
 splits: Nanfack et al. (2026) find layer-selective intervention at 40-60% depth substantially
 outperforms full-network intervention, while Cakar et al. (2026) find suppressing refusal globally
-across all layers and positions beats targeting a single layer-position pair. Different objectives,
-different conclusions about localization.
+across all layers and positions beats targeting a single layer-position pair. The two papers optimize
+different objectives, which is the likely cause of their different conclusions about localization.
 
 **The most consequential reliability result is Goyal & Daumé (EACL 2026).** They separate general,
 control and robustness specificity, and find that for over-refusal steering all methods reduce
 over-refusal without harming general ability or harmful-query refusal, yet all substantially increase
 jailbreak vulnerability. Standard efficacy and specificity checks make methods look reliable
-precisely when they have compromised safety.
+even when they have compromised safety.
 
 **Durability.** Glass et al. (EMNLP 2026) embed steering in weights and apply downstream training:
 refusal ablation loses 69% of its effect under SFT but only 2% under RLHF, while the weight edit
@@ -328,32 +327,32 @@ not detect loss of protection.
 
 ### 3.6 Comparison with fine-tuning
 
-The honest summary is that steering has not demonstrated superiority on safety, and the strongest
-head-to-head evidence is unfavourable.
+Steering has not been shown to beat the alternatives on safety, and the strongest
+head-to-head evidence goes against it.
 
 SteerScope (Yang et al., 2026) benchmarks 23 methods across 4 families including prompting, LoRA and
-SFT under matched models and protocols, with 15 metrics. The abstract makes the point in two clauses, worth keeping
-separate: activation steering methods "do not yet surpass the Prompt Steering baseline in their
+SFT under matched models and protocols, with 15 metrics. The abstract makes two separate
+statements: activation steering methods "do not yet surpass the Prompt Steering baseline in their
 overall balance between steering efficacy and side effects", and "across both model scales, no
 evaluated activation steering method achieves higher efficacy without incurring greater composite
 side effects". Efficacy and side effects are consistently coupled, and under OOD prompts efficacy is often
 preserved while side effects grow. It is a preprint with 3 citations, so it is not yet replicated,
 but it is the only matched comparison of this breadth in the corpus. Sprejer et al. reach the same
-verdict on a narrower setup. FLAS (Jin et al., 2026) is the counterexample — the first learned method
-to consistently beat prompting on AxBench — but on two Gemma models and a general concept benchmark
+verdict on a narrower setup. FLAS (Jin et al., 2026) is the counterexample: the first learned method
+to consistently beat prompting on AxBench, but on two Gemma models and a general concept benchmark
 rather than safety.
 
 Adila et al. (ICML 2026) reframe the question: they establish a first-order equivalence between
 activation-space interventions and weight-space updates, derive when steering can replicate
 fine-tuning, and identify the post-block output as the theoretically backed intervention site,
 reaching within 0.2-0.9% of full-parameter tuning while training 0.04% of parameters. If the two are
-first-order equivalent, the real arguments for steering are deployment-time: reversibility, no
-retraining, per-request configurability.
+first-order equivalent, the remaining arguments for steering are about deployment: it is reversible, needs no
+retraining, and can be configured per request.
 
 The case *for* steering rests on what fine-tuning costs. Qi et al. (ICLR 2024) jailbreak GPT-3.5
 Turbo's guardrails with 10 examples for under $0.20, and benign fine-tuning degrades safety too. Guo
 et al. (2026) unlearn refusal with 1,000 *benign* samples prefixed with refusal prefixes across 16
-models including closed ones. Fine-tuning is not a stable safety substrate either.
+models including closed ones. So fine-tuning does not give stable safety either.
 
 ### 3.7 Multimodal
 
@@ -365,25 +364,25 @@ the activation-shift diagnosis and reduce ASR by 34-53% across SafeBench, Safe-U
 MM-SafetyBench. Guo et al. (2026) formalize it as "safety geometry collapse": multimodal inputs
 compress usable separation along the refusal direction, and stronger drift goes with higher ASR.
 
-**Do visual inputs bypass text-derived refusal directions? Partly, and the evidence is genuinely
-thin.** The sharpest quantitative answer is Li et al. (EMNLP 2026) across 10 VLMs: text safety is
+**Do visual inputs bypass text-derived refusal directions? Partly, and the evidence is
+thin.** The most quantitative answer comes from Li et al. (EMNLP 2026) across 10 VLMs: text safety is
 localizable to ~88 neurons (<0.01%) concentrated in ~5 subspace directions, while visual safety needs
-≥50 — a dimensionality gap that holds across architectures. Mukhametgali (2026) reports the visual
+≥50, a dimensionality gap that holds across architectures. Mukhametgali (2026) reports the visual
 refusal cone keeps 0.34-0.69 of its energy orthogonal to the text cone, with a causal probe showing a
-language-only LoRA gives 100% refusal on harmful text but only 30% on harmful images; notably, the
-same paper reports an *honest negative* — a cross-modal abliteration attack advantage was not
+language-only LoRA gives 100% refusal on harmful text but only 30% on harmful images; the
+same paper also reports a negative result: a cross-modal abliteration attack advantage was not
 established at that scale. Against the pessimistic reading, D'Incà et al. (2026) find textual refusal
 directions *do* generalize to image and video, conditioned on layer selection, steering strength and
 cross-modal alignment, with MARS gaining safety across five MLLMs.
 
-Steering defenses for VLMs exist and work on benchmarks — ASTRA (CVPR 2025), NullSteer (CVPR 2026),
-SPO-VLM, CR-VLM, REINS for video diffusion — but SteerProbe (2026) shows benchmark robustness
+Steering defenses for VLMs exist and work on benchmarks: ASTRA (CVPR 2025), NullSteer (CVPR 2026),
+SPO-VLM, CR-VLM, and REINS for video diffusion. But SteerProbe (2026) shows benchmark robustness
 overstates safety: intent-preserving reformulations raise harmful rate from 7.43% to 18.36% across
 three backbones and three defenses with 500 calibration queries. And the attack surface is wider than
 text: VISOR induces target activations from an image alone, and Azulay et al. (ICML 2026) report a
 visual cipher reaching 40.9% success on Claude-Haiku-4.5 versus 10.7% for the textual equivalent.
 
-**Verdict on this theme: thin.** 21 of 144 papers touch multimodality, most report one or two models,
+**The evidence on this theme is thin.** 21 of 144 papers touch multimodality, most report one or two models,
 and only Li et al. (10 VLMs) and D'Incà et al. (5 MLLMs) have meaningful model breadth.
 
 ### 3.8 Evaluation practices
@@ -394,7 +393,7 @@ SteeringSafety (Siu et al., ICML 2026) evaluates DIM, ACE, CAA, PCA and LAT acro
 perspectives and 18 datasets on three models, and finds strong performance depends on the *pairing*
 of method, model and perspective. Its central result is entanglement: social behaviours degrade up to
 76%, refusal steering compromises commonsense morality up to 26%, and hallucination steering shifts
-political views unpredictably — 25% right on one model, 28% left on another. Single-target evaluation
+political views unpredictably (25% right on one model, 28% left on another). Single-target evaluation
 hides cross-perspective damage.
 
 SteerScope adds the matched-baseline comparison; FaithSteer-BENCH (Ding et al., 2026) adds a
@@ -402,14 +401,14 @@ deployment-style fixed operating point and reports illusory controllability, a m
 tax on unrelated capabilities, and brittleness under mild perturbations, concluding that many methods
 induce prompt-conditional alignment rather than stable latent directional shifts. Pres et al. (2024)
 made the original methodological case: use downstream-like contexts, account for model likelihoods,
-standardize across behaviours, include baselines — under which some interventions proved less
-effective than reported.
+standardize across behaviours, include baselines. Under those conditions some interventions proved
+less effective than reported.
 
-Three practices are missing often enough to be worth naming. **Robustness specificity** (Goyal &
+Three practices are often missing. **Robustness specificity** (Goyal &
 Daumé) is almost never reported. **Coherence gating** (Luo 2026) is rare, so degenerate outputs
 inflate ASR. **Steering visibility**: Fonseca Rivera & Africa (COLM 2026) show models can be trained
 to detect steering at 95.5% accuracy with zero false positives, so steering should not be assumed
-invisible in safety evaluations — though notably detection does *not* confer resistance, and
+invisible in safety evaluations. Detection does *not* confer resistance, though:
 detection-trained models were more susceptible.
 
 ---
@@ -454,11 +453,11 @@ with the `rank` field left for you is `data/gaps.json`. Three of the first-pass 
 into these rather than dropped (separation metrics into 1, coherence gating and layer selection
 into 4, durability into 7); one candidate, steering-aware refusal, is parked for want of evidence.
 
-The ordering principle changed from v1: constructive gaps that extend the field now outrank audit
-gaps that correct its record.
+Constructive gaps that extend the field rank above audit gaps that correct its record. The first
+version ordered them the other way.
 
-1. **Test whether refusal geometry is a product of alignment data.** One hedged case study —
-   Labunets, on OLMo-2-1B — finds refusal brittleness *associated* with repetitive refusal starts
+1. **Test whether refusal geometry is a product of alignment data.** One hedged case study
+   (Labunets, on OLMo-2-1B) finds refusal brittleness *associated* with repetitive refusal starts
    and low-rank gradient concentration, and finds more diverse starts go with higher stable rank and
    smaller ablation deltas. Its mechanism is explicitly a conjecture, its evidence is one 1B model,
    40 chemistry prompts and single-vector ablation, and its author judges diversity alone "unlikely
@@ -470,14 +469,14 @@ gaps that correct its record.
    predictivity and over-refusal width as outcomes. A Stage 1 null would close the hypothesis, which
    is a result in its own right.
 2. **Defend at the harm-commit stage, not the refusal stage.** The harmfulness representation
-   survives prefill (probe 0.91–0.98 while refusal drops to chance), jailbreaks, language shift
-   and adversarial fine-tuning; refusal does not — yet defenses gate on refusal. Harm-gated
-   steering at Son's shared commit stage, with a composable library of attack-class vectors
-   (Ball), tested exactly where refusal-gating fails; Xiong's externalities predict how naive
+   survives prefill (probe 0.91-0.98 while refusal drops to chance), jailbreaks, language shift
+   and adversarial fine-tuning; refusal does not. Yet defenses gate on refusal. The proposal is
+   harm-gated steering at Son's shared commit stage, with a composable library of attack-class vectors
+   (Ball), tested exactly where refusal-gating fails. Xiong's externalities predict how naive
    vector-stacking should break, which makes the immune-system architecture falsifiable.
 3. **Quantify the hardening-vs-steerability frontier.** Anti-ablation hardening wants high-rank
    refusal; the deployer's own conditional steering wants a compact handle. Measure both on one
-   checkpoint at increasing hardening strength — against multi-direction ablation (Piras' SOM
+   checkpoint at increasing hardening strength, and test against multi-direction ablation (Piras' SOM
    directions, rank-k projection), not just the single-vector attack Labunets tested, since raising
    rank may only raise the attacker's rank. Then test a synthesis: a low-rank refusal subspace under
    a basis private to the deployer, falsifiable by a subspace-recovery attack.
@@ -489,13 +488,13 @@ gaps that correct its record.
    method Goyal & Daumé test silently gives back jailbreak robustness while passing two-axis
    evaluation. Re-run published operating points under a fixed adaptive-attack suite.
 6. **Turn-indexed defense from rising multi-turn separability.** Husieva shows the harmfulness
-   signal *strengthens* across turns at end-of-turn positions — exactly where Bullwinkel shows
+   signal *strengthens* across turns at end-of-turn positions, which is where Bullwinkel shows
    single-turn defenses are not looking. Gate steering on accumulated separability and test
    against Crescendo, ActorAttack and X-Teaming.
-7. **An audit battery for the steering supply chain.** Poisoned shared vectors (4–6% of tokens),
+7. **An audit battery for the steering supply chain.** Poisoned shared vectors (4-6% of tokens),
    compiled dormant backdoors, and behavioural decay under SFT with intact weights are all
-   published; no audit exists for any of them. Orthogonality certification, trigger sweeps and
-   post-fine-tune behavioural attestation, with measured detection rates.
+   published; no audit exists for any of them. The battery would combine orthogonality certification, trigger
+   sweeps and post-fine-tune behavioural attestation, with measured detection rates.
 8. **A realizability ladder for representation attacks.** Report achievable black-box ASR over
    white-box ASR per attack family: non-surjectivity (Mishra) predicts near-zero for
    residual-stream ablation, near-one for input-channel attacks (VISOR, SteerProbe).
@@ -513,26 +512,27 @@ gaps that correct its record.
 All ten were checked against their canonical pages on 2026-12-18; every recorded claim held.
 Venue corrections and dropped qualifiers found during that check are folded into the sections above.
 
-1. **Arditi et al. 2024, *Refusal in Language Models Is Mediated by a Single Direction*** (NeurIPS) —
-   the result the entire field argues with; read it for the method, not just the claim.
-2. **Zou et al. 2024, *Improving Alignment and Robustness with Circuit Breakers*** (NeurIPS) — the
-   strongest defensive paradigm, and the one whose multi-turn limitation defines current work.
-3. **Zhao et al. 2025, *LLMs Encode Harmfulness and Refusal Separately*** (NeurIPS) — reframes what
-   to steer; Latent Guard is the most promising practical consequence in this corpus.
-4. **Lee et al. 2025, *Programming Refusal with Conditional Activation Steering*** (ICLR Spotlight) — the
+1. **Arditi et al. 2024, *Refusal in Language Models Is Mediated by a Single Direction*** (NeurIPS).
+   The result the rest of the field argues with. Read it for the method, not just the claim.
+2. **Zou et al. 2024, *Improving Alignment and Robustness with Circuit Breakers*** (NeurIPS). The
+   strongest defensive approach, and the one whose multi-turn limitation shapes current work.
+3. **Zhao et al. 2025, *LLMs Encode Harmfulness and Refusal Separately*** (NeurIPS). Changes what
+   to steer. Latent Guard is the most promising practical consequence in this corpus.
+4. **Lee et al. 2025, *Programming Refusal with Conditional Activation Steering*** (ICLR Spotlight). The
    conditional-steering template nearly every later defense builds on.
-5. **Korznikov et al. 2025, *The Rogue Scalpel*** (arXiv) — random directions jailbreak; read it
+5. **Korznikov et al. 2025, *The Rogue Scalpel*** (arXiv). Random directions jailbreak. Read it
    before claiming interpretable control is safe control.
-6. **Goyal & Daumé 2026, *Steering Safely or Off a Cliff?*** (EACL) — the evaluation blind spot;
-   changes how you should read every two-axis Pareto plot in the field.
-7. **Tan et al. 2024, *Analyzing the Generalization and Reliability of Steering Vectors*** (arXiv) —
-   the reliability baseline; the variance it documents is what safety steering inherits.
-8. **Yang et al. 2026, *Does Steering Break Your Model? (SteerScope)*** (arXiv) — the only broad
+6. **Goyal & Daumé 2026, *Steering Safely or Off a Cliff?*** (EACL). The evaluation blind spot;
+   it changes how you should read every two-axis Pareto plot in the field.
+7. **Tan et al. 2024, *Analyzing the Generalization and Reliability of Steering Vectors*** (arXiv).
+   The reliability baseline. Safety steering inherits the variance it documents.
+8. **Yang et al. 2026, *Does Steering Break Your Model? (SteerScope)*** (arXiv). The only broad
    matched comparison against prompting, LoRA and SFT, and it does not favour steering.
-9. **Li et al. 2026, *Do VLMs Share Safety Neurons Across Modalities?*** (EMNLP) — the clearest
+9. **Li et al. 2026, *Do VLMs Share Safety Neurons Across Modalities?*** (EMNLP). The clearest
    quantitative statement of the multimodal gap, across 10 VLMs.
-10. **Joad et al. 2026, *There Is More to Refusal than a Single Direction*** (EMNLP) — the most
-    useful reconciliation of the geometry dispute: distinct directions, identical behavioural knob.
+10. **Joad et al. 2026, *There Is More to Refusal than a Single Direction*** (EMNLP). The most
+    useful reconciliation of the geometry dispute: the directions differ, but steering them has the
+    same behavioural effect.
 
 ---
 
