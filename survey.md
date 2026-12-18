@@ -26,6 +26,20 @@ behaviour without full retraining, covering both defensive uses and attacks.
 >
 > 59 of 146 records are arXiv preprints, flagged in the venue field.
 
+> **Scope boundary.** This survey covers steering aimed at *refusal and harm prevention*. Steering
+> aimed at *truthfulness and hallucination* — ACT, TruthX, Truth Forest, NL-ITI, DoLa and the
+> hallucination-detection probing line — is deliberately excluded, even though it is the
+> best-benchmarked steering-for-safety literature and shares its methods with this one. Two
+> exceptions are kept as methodological ancestors rather than as safety results: Li et al.'s ITI,
+> the attention-head intervention template, and Marks & Tegmark's difference-in-means extraction,
+> which refusal-direction work inherits wholesale.
+>
+> The boundary is not airtight, and two central papers cross it. SteeringSafety treats hallucination
+> as one of nine safety perspectives, and the hallucination-steering result quoted in section 3.8 is
+> from that half of it. Goyal & Daumé's two use cases are over-refusal *and* faithfulness
+> hallucinations; section 3.5 cites the robustness-specificity finding without the hallucination
+> half of its evidence. Readers extending this work to truthfulness should start from those two.
+
 ---
 
 ## 1. Executive summary

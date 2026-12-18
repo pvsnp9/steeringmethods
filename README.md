@@ -39,6 +39,12 @@ Then open http://127.0.0.1:4173/ . It must be served over HTTP — `file://` blo
 Append a record to `data/papers.json` following `data/schema.json`. The page picks it up on reload;
 no build, no HTML edits. Keep `url` exactly as the search tool returned it.
 
+## Scope
+
+Refusal and harm prevention only. Truthfulness and hallucination steering (ACT, TruthX, DoLa,
+Truth Forest, hallucination-detection probing) is deliberately out of scope — see the scope boundary
+note in `survey.md`. ITI and Geometry of Truth are kept as methodological ancestors.
+
 ## Still to do
 
 Phase 2 of the page: taxonomy matrix (method × intervention site), timeline, an intervention-site
