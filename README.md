@@ -21,9 +21,9 @@ scope note at the top of `survey.md`.
 
 ## Evidence
 
-Paper summaries are taken from abstracts. Twelve records have been checked against the original
-paper and are marked ✓ on the page and in the reference list. Treat the rest, especially their model
-names, as unconfirmed.
+Paper summaries are taken from abstracts, and every record has been checked against the paper's
+published abstract (arXiv, ACL Anthology, OpenAlex or Crossref). Claims have not been checked against
+full texts. Where an abstract does not name the models tested, the record says so.
 
 ## Updating
 

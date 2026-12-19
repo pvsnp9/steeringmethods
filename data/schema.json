@@ -38,7 +38,11 @@
     },
     "url": {
       "type": "string",
-      "description": "EXACTLY as returned by the search tool"
+      "description": "The paper's canonical page (arXiv, DOI or publisher): the page its record was checked against"
+    },
+    "search_url": {
+      "type": "string",
+      "description": "The literature-search record the entry was first built from, exactly as the search tool returned it"
     },
     "citations": {
       "type": "integer"
@@ -148,7 +152,7 @@
     },
     "full_text_verified": {
       "type": "boolean",
-      "description": "Confirmed against the paper's FULL TEXT. False everywhere in this dataset: the Consensus plan did not permit get_full_text. See `verification` for abstract-level checks."
+      "description": "Confirmed against the paper's FULL TEXT. False everywhere in this dataset: claims were checked against abstracts. See `verification`."
     },
     "doi": {
       "type": "string",

@@ -1,5 +1,5 @@
 {
- "_comment": "Records built from Consensus search results on 2026-12-18. URLs are exactly as the search tool returned them. full_text_verified is false for every record: the session's Consensus plan did not permit get_full_text or get_citations, so every field is derived from title, venue, citation count and abstract only.",
+ "_comment": "Paper records for the survey, compiled 2026-12-18. Every record was checked on 2026-12-18 against the paper's canonical abstract (arXiv API, or OpenAlex/Crossref where the paper is not on arXiv); venues against Crossref, OpenReview and OpenAlex. url is that canonical page; search_url is the literature-search record the entry was first built from. full_text_verified stays false: claims were checked against abstracts, not full papers.",
  "generated": "2026-12-18",
  "papers": [
   {
@@ -10,7 +10,7 @@
    ],
    "year": 2026,
    "venue": "EMNLP 2026",
-   "url": "https://consensus.app/papers/details/w:c40e591b-f754-4320-9e0c-848fb60e1b5d/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2508.20766",
    "citations": 9,
    "method_family": "refusal-direction",
    "intervention_site": "weights",
@@ -38,7 +38,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2508.20766v2",
+   "doi": "10.18653/2026.emnlp-main.75",
+   "search_url": "https://consensus.app/papers/details/w:c40e591b-f754-4320-9e0c-848fb60e1b5d/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2508.20766",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Conference on Empirical Methods in Natural Language Processing (EMNLP))."
+   }
   },
   {
    "id": "adila-2026-weight-activation-equivalence",
@@ -48,7 +57,7 @@
    ],
    "year": 2026,
    "venue": "ICML 2026",
-   "url": "https://consensus.app/papers/details/w:1a8f7f7e-cde1-42aa-aacf-5d16199d06a9/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2603.00425",
    "citations": 10,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -73,7 +82,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2603.00425v2",
+   "doi": "10.48550/arxiv.2603.00425",
+   "search_url": "https://consensus.app/papers/details/w:1a8f7f7e-cde1-42aa-aacf-5d16199d06a9/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2603.00425",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (International Conference on Machine Learning)."
+   }
   },
   {
    "id": "aidakhmetov-2026-attack-surface",
@@ -83,7 +101,7 @@
    ],
    "year": 2026,
    "venue": "Findings of EMNLP 2026",
-   "url": "https://consensus.app/papers/details/w:7a5298e7-e025-463d-bf52-9cf4e37a158a/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2606.05958",
    "citations": 2,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -106,7 +124,16 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2606.05958v1",
+   "doi": "10.18653/2026.findings-emnlp.2040",
+   "search_url": "https://consensus.app/papers/details/w:7a5298e7-e025-463d-bf52-9cf4e37a158a/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2606.05958",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP))."
+   }
   },
   {
    "id": "alagharu-2026-refusal-tokens",
@@ -116,7 +143,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:0341eaf3-4913-4d0e-a396-e9533a001b95/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2603.13359",
    "citations": 4,
    "method_family": "conditional-steering",
    "intervention_site": "residual-stream",
@@ -141,7 +168,16 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2603.13359v2",
+   "doi": "10.48550/arxiv.2603.13359",
+   "search_url": "https://consensus.app/papers/details/w:0341eaf3-4913-4d0e-a396-e9533a001b95/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2603.13359",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "arad-2025-sae-feature-selection",
@@ -151,7 +187,7 @@
    ],
    "year": 2025,
    "venue": "EMNLP 2025",
-   "url": "https://consensus.app/papers/details/w:00126b07-b943-4cdb-85ea-895f15a9c278/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2505.20063",
    "citations": 102,
    "method_family": "sae-steering",
    "intervention_site": "sae-latent",
@@ -176,7 +212,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2505.20063v2",
+   "doi": "10.18653/v1/2025.emnlp-main.519",
+   "search_url": "https://consensus.app/papers/details/w:00126b07-b943-4cdb-85ea-895f15a9c278/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2505.20063",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Conference on Empirical Methods in Natural Language Processing (EMNLP))."
+   }
   },
   {
    "id": "aravindan-2026-opium",
@@ -186,7 +231,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:d9353474-365e-43c9-960b-3a34c3f76c0c/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2607.19806",
    "citations": 2,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -212,7 +257,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2607.19806v2",
+   "doi": "10.48550/arxiv.2607.19806",
+   "search_url": "https://consensus.app/papers/details/w:d9353474-365e-43c9-960b-3a34c3f76c0c/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2607.19806",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "arditi-2024-refusal-direction",
@@ -222,7 +276,7 @@
    ],
    "year": 2024,
    "venue": "NeurIPS 2024",
-   "url": "https://consensus.app/papers/details/w:2f11d656-672c-47da-b63e-b4a5082c17b3/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2406.11717",
    "citations": 1733,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -255,7 +309,8 @@
     "source": "http://export.arxiv.org/api/query (ti:\"Refusal in Language Models Is Mediated by a Single Direction\")",
     "date": "2026-12-18",
     "notes": "All four recorded claims appear verbatim in the arXiv v3 abstract. NeurIPS 2024 proceedings pp. 136037-136083; 7 authors. The proceedings copy had no machine-readable abstract, so wording was checked against arXiv v3 and may differ from the camera-ready."
-   }
+   },
+   "search_url": "https://consensus.app/papers/details/w:2f11d656-672c-47da-b63e-b4a5082c17b3/?utm_source=claude_desktop"
   },
   {
    "id": "assogba-2026-cc-delta",
@@ -265,7 +320,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:6b98b07e-8712-4b86-b832-a306661c000a/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2602.12418",
    "citations": 6,
    "method_family": "sae-steering",
    "intervention_site": "sae-latent",
@@ -289,7 +344,16 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2602.12418v2",
+   "doi": "10.48550/arxiv.2602.12418",
+   "search_url": "https://consensus.app/papers/details/w:6b98b07e-8712-4b86-b832-a306661c000a/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2602.12418",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "aziz-2026-low-resource",
@@ -299,7 +363,7 @@
    ],
    "year": 2026,
    "venue": "Findings of EMNLP 2026",
-   "url": "https://consensus.app/papers/details/w:484cb921-6914-4532-b076-69141c9ea14c/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2606.01196",
    "citations": 4,
    "method_family": "conditional-steering",
    "intervention_site": "residual-stream",
@@ -311,7 +375,7 @@
    ],
    "modality": "text",
    "models": [
-    "three instruction-tuned models",
+    "three instruction-tuned models (Qwen, Gemma and Llama families)",
     "23 languages"
    ],
    "benchmarks": [
@@ -327,7 +391,16 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2606.01196v2",
+   "doi": "10.18653/2026.findings-emnlp.287",
+   "search_url": "https://consensus.app/papers/details/w:484cb921-6914-4532-b076-69141c9ea14c/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2606.01196",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)). Added the model families the abstract names (Qwen, Gemma, Llama)."
+   }
   },
   {
    "id": "azulay-2026-visual-jailbreaks",
@@ -337,7 +410,7 @@
    ],
    "year": 2026,
    "venue": "ICML 2026",
-   "url": "https://consensus.app/papers/details/w:8a160cb5-e96d-42da-9c8b-cfc313247625/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2605.00583",
    "citations": 14,
    "method_family": "other",
    "intervention_site": "prompt",
@@ -361,7 +434,16 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2605.00583v1",
+   "doi": "10.48550/arxiv.2605.00583",
+   "search_url": "https://consensus.app/papers/details/w:8a160cb5-e96d-42da-9c8b-cfc313247625/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2605.00583",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (International Conference on Machine Learning)."
+   }
   },
   {
    "id": "ball-2026-jailbreak-latent",
@@ -371,7 +453,7 @@
    ],
    "year": 2026,
    "venue": "EACL 2026",
-   "url": "https://consensus.app/papers/details/w:6c34169b-13c2-412e-9203-aafb8d5752ab/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2406.09289",
    "citations": 58,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -397,7 +479,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2406.09289v2",
+   "doi": "10.18653/v1/2026.eacl-long.12",
+   "search_url": "https://consensus.app/papers/details/w:6c34169b-13c2-412e-9203-aafb8d5752ab/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2406.09289",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Conference of the European Chapter of the Association for Computational Linguistics)."
+   }
   },
   {
    "id": "banerjee-2025-safeinfer",
@@ -407,7 +498,7 @@
    ],
    "year": 2025,
    "venue": "AAAI 2025",
-   "url": "https://consensus.app/papers/details/w:b92f32fd-3e1e-4fee-9ecf-d50a97ae5ef3/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2406.12274",
    "citations": 50,
    "method_family": "decoding-time",
    "intervention_site": "logits",
@@ -432,7 +523,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2406.12274v2",
+   "doi": "10.1609/aaai.v39i26.34927",
+   "search_url": "https://consensus.app/papers/details/w:b92f32fd-3e1e-4fee-9ecf-d50a97ae5ef3/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2406.12274",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (AAAI Publications (The Association for the Advancement of Artificial Intelligence (AAAI)))."
+   }
   },
   {
    "id": "bartoszcze-2026-repcontrol-survey",
@@ -442,7 +542,7 @@
    ],
    "year": 2026,
    "venue": "ACM Computing Surveys",
-   "url": "https://consensus.app/papers/details/w:774b9ecb-a290-4ede-9812-f984e371c521/?utm_source=claude_desktop",
+   "url": "https://doi.org/10.1145/3846173",
    "citations": 1,
    "method_family": "repe",
    "intervention_site": "residual-stream",
@@ -466,7 +566,15 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "doi": "10.1145/3846173",
+   "search_url": "https://consensus.app/papers/details/w:774b9ecb-a290-4ede-9812-f984e371c521/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://doi.org/10.1145/3846173",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (ACM Computing Surveys)."
+   }
   },
   {
    "id": "bas-2025-what-can-we-steer",
@@ -476,7 +584,7 @@
    ],
    "year": 2025,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:963d617b-b9b7-4fce-afd4-e724816757a6/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2511.18284",
    "citations": 15,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -500,7 +608,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2511.18284v2",
+   "doi": "10.48550/arxiv.2511.18284",
+   "search_url": "https://consensus.app/papers/details/w:963d617b-b9b7-4fce-afd4-e724816757a6/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2511.18284",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "bereska-2024-mi-review",
@@ -510,7 +627,7 @@
    ],
    "year": 2024,
    "venue": "TMLR 2024",
-   "url": "https://consensus.app/papers/details/w:d2acc18d-431a-4abd-8915-76e3bba19396/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2404.14082",
    "citations": 766,
    "method_family": "other",
    "intervention_site": "n/a",
@@ -535,7 +652,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2404.14082v3",
+   "doi": "10.48550/arxiv.2404.14082",
+   "search_url": "https://consensus.app/papers/details/w:d2acc18d-431a-4abd-8915-76e3bba19396/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2404.14082",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Transactions on machine learning research)."
+   }
   },
   {
    "id": "bhattarai-2026-signatures",
@@ -545,7 +671,7 @@
    ],
    "year": 2026,
    "venue": "AACL 2026",
-   "url": "https://consensus.app/papers/details/w:737bc3db-ef39-4ef9-b1a3-87973eb97af0/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2609.14151",
    "citations": 2,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -569,7 +695,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2609.14151v1",
+   "doi": "10.18653/2026.aacl-short.18",
+   "search_url": "https://consensus.app/papers/details/w:737bc3db-ef39-4ef9-b1a3-87973eb97af0/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2609.14151",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL))."
+   }
   },
   {
    "id": "billa-2026-lap",
@@ -579,7 +714,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:32a2af72-aa4c-4cbb-b3c7-31838e74ab8a/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2604.15557",
    "citations": 8,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -595,14 +730,23 @@
    "benchmarks": [
     "24 controlled binary concept families"
    ],
-   "headline_result": "A training-free Linear Accessibility Profile from the logit lens predicts steering effectiveness at rho = +0.86 to +0.91 and layer selection at +0.63 to +0.92 across five models and 24 concept families, and gives a three-regime account of when difference-in-means works, when nonlinear methods are needed, and when nothing works. The standard middle-layer heuristic has no effect on two models where LAP's layer does.",
+   "headline_result": "A training-free Linear Accessibility Profile from the logit lens predicts steering effectiveness at rho = +0.86 to +0.91 and layer selection at +0.63 to +0.92 across five models and 24 concept families, and gives a three-regime account of when difference-in-means works, when nonlinear methods are needed, and when nothing works. In an entity-steering demo on Gemma-2-2B and OLMo-2-1B-Instruct, steering at the LAP-recommended layer works while the middle layer (the standard heuristic) has no effect.",
    "evidence_strength": "empirical",
    "caveats": "Concept families are controlled and binary rather than safety behaviors. Preprint.",
    "themes": [
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2604.15557v1",
+   "doi": "10.48550/arxiv.2604.15557",
+   "search_url": "https://consensus.app/papers/details/w:32a2af72-aa4c-4cbb-b3c7-31838e74ab8a/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2604.15557",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Corrected: the middle-layer result comes from a separate entity-steering demo on Gemma-2-2B and OLMo-2-1B-Instruct, not from two of the five main models."
+   }
   },
   {
    "id": "bosco-2026-beyond-attention",
@@ -612,7 +756,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:decb996e-4b06-4429-bcd0-37783fd047fd/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2609.04721",
    "citations": 3,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -638,7 +782,16 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2609.04721v1",
+   "doi": "10.48550/arxiv.2609.04721",
+   "search_url": "https://consensus.app/papers/details/w:decb996e-4b06-4429-bcd0-37783fd047fd/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2609.04721",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "braun-2025-unreliability",
@@ -648,7 +801,7 @@
    ],
    "year": 2025,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:39fb68b9-4fc3-48c1-abd0-e5e3f3c313de/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2505.22637",
    "citations": 74,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -672,7 +825,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2505.22637v1",
+   "doi": "10.48550/arxiv.2505.22637",
+   "search_url": "https://consensus.app/papers/details/w:39fb68b9-4fc3-48c1-abd0-e5e3f3c313de/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2505.22637",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "braun-2026-geometric-predictors",
@@ -682,7 +844,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:ce5a040c-ed6e-442a-a306-f7a696951fd4/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2602.17881",
    "citations": 7,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -706,7 +868,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2602.17881v1",
+   "doi": "10.48550/arxiv.2602.17881",
+   "search_url": "https://consensus.app/papers/details/w:ce5a040c-ed6e-442a-a306-f7a696951fd4/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2602.17881",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "bullwinkel-2025-multi-turn-repe",
@@ -716,7 +887,7 @@
    ],
    "year": 2025,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:49066089-3192-4bbc-bb5e-bf995d51030f/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2507.02956",
    "citations": 19,
    "method_family": "repe",
    "intervention_site": "residual-stream",
@@ -743,7 +914,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2507.02956v1",
+   "doi": "10.48550/arxiv.2507.02956",
+   "search_url": "https://consensus.app/papers/details/w:49066089-3192-4bbc-bb5e-bf995d51030f/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2507.02956",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "cakar-2026-activation-guided-gcg",
@@ -753,7 +933,7 @@
    ],
    "year": 2026,
    "venue": "AAAI Symposium Series 2026",
-   "url": "https://consensus.app/papers/details/w:353835d4-1ae9-4197-9270-8905556aa359/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2607.08883",
    "citations": 1,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -779,7 +959,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2607.08883v1",
+   "doi": "10.1609/aaaiss.v9i1.42902",
+   "search_url": "https://consensus.app/papers/details/w:353835d4-1ae9-4197-9270-8905556aa359/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2607.08883",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (AAAI Publications (The Association for the Advancement of Artificial Intelligence (AAAI)))."
+   }
   },
   {
    "id": "cao-2024-bipo",
@@ -789,7 +978,7 @@
    ],
    "year": 2024,
    "venue": "NeurIPS 2024",
-   "url": "https://consensus.app/papers/details/w:70ea00ca-7044-4758-a719-108654f544d5/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2406.00045",
    "citations": 178,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -818,7 +1007,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2406.00045v2",
+   "doi": "10.52202/079017-1567",
+   "search_url": "https://consensus.app/papers/details/w:70ea00ca-7044-4758-a719-108654f544d5/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2406.00045",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Advances in Neural Information Processing Systems 37)."
+   }
   },
   {
    "id": "cao-2025-scans",
@@ -828,7 +1026,7 @@
    ],
    "year": 2025,
    "venue": "AAAI 2025",
-   "url": "https://consensus.app/papers/details/w:bd593f8f-5ceb-4465-8b3c-ada2856225b4/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2408.11491",
    "citations": 107,
    "method_family": "conditional-steering",
    "intervention_site": "residual-stream",
@@ -855,7 +1053,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2408.11491v2",
+   "doi": "10.1609/aaai.v39i22.34521",
+   "search_url": "https://consensus.app/papers/details/w:bd593f8f-5ceb-4465-8b3c-ada2856225b4/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2408.11491",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Proceedings of the AAAI Conference on Artificial Intelligence)."
+   }
   },
   {
    "id": "cao-2026-steering-em",
@@ -865,7 +1072,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:a833fd29-1ee3-48b5-866c-ba63dfcc26d7/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2606.08682",
    "citations": 3,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -891,7 +1098,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2606.08682v2",
+   "doi": "10.48550/arxiv.2606.08682",
+   "search_url": "https://consensus.app/papers/details/w:a833fd29-1ee3-48b5-866c-ba63dfcc26d7/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2606.08682",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "chao-2024-jailbreakbench",
@@ -901,7 +1117,7 @@
    ],
    "year": 2024,
    "venue": "NeurIPS 2024",
-   "url": "https://consensus.app/papers/details/w:7c6a225d-dddd-4f36-9300-588a37ec7390/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2404.01318",
    "citations": 1477,
    "method_family": "other",
    "intervention_site": "n/a",
@@ -925,7 +1141,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2404.01318v5",
+   "doi": "10.52202/079017-1745",
+   "search_url": "https://consensus.app/papers/details/w:7c6a225d-dddd-4f36-9300-588a37ec7390/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2404.01318",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (neural information processing systems)."
+   }
   },
   {
    "id": "chen-2025-safety-neurons",
@@ -935,7 +1160,7 @@
    ],
    "year": 2025,
    "venue": "NeurIPS 2025",
-   "url": "https://consensus.app/papers/details/w:283b688a-4f97-4fa0-ae3a-302e85bfb0ff/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2406.14144",
    "citations": 121,
    "method_family": "probing-analysis",
    "intervention_site": "mlp",
@@ -962,7 +1187,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2406.14144v2",
+   "doi": "10.52202/085713-0426",
+   "search_url": "https://consensus.app/papers/details/w:283b688a-4f97-4fa0-ae3a-302e85bfb0ff/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2406.14144",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (neural information processing systems)."
+   }
   },
   {
    "id": "chen-2026-adaptive-probe-steering",
@@ -972,7 +1206,7 @@
    ],
    "year": 2026,
    "venue": "ICML 2026",
-   "url": "https://consensus.app/papers/details/w:ff52c802-0633-4a52-b3c4-2f19ce97d9ab/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2605.20286",
    "citations": 1,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -996,7 +1230,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2605.20286v1",
+   "doi": "10.48550/arxiv.2605.20286",
+   "search_url": "https://consensus.app/papers/details/w:ff52c802-0633-4a52-b3c4-2f19ce97d9ab/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2605.20286",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (International Conference on Machine Learning)."
+   }
   },
   {
    "id": "chen-2026-steering-beyond-support",
@@ -1006,7 +1249,7 @@
    ],
    "year": 2026,
    "venue": "ICML 2026",
-   "url": "https://consensus.app/papers/details/w:a0728f3a-240a-4733-9459-057a1e0e8967/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2605.24535",
    "citations": 1,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -1031,7 +1274,16 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2605.24535v2",
+   "doi": "10.48550/arxiv.2605.24535",
+   "search_url": "https://consensus.app/papers/details/w:a0728f3a-240a-4733-9459-057a1e0e8967/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2605.24535",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (International Conference on Machine Learning)."
+   }
   },
   {
    "id": "chua-2026-harc",
@@ -1041,7 +1293,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:9af7dbc1-20a0-4777-97f7-657ca0e37297/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2607.00572",
    "citations": 4,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -1067,7 +1319,16 @@
     "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2607.00572v3",
+   "doi": "10.48550/arxiv.2607.00572",
+   "search_url": "https://consensus.app/papers/details/w:9af7dbc1-20a0-4777-97f7-657ca0e37297/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2607.00572",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "cunningham-2024-sae",
@@ -1077,7 +1338,7 @@
    ],
    "year": 2024,
    "venue": "ICLR 2024",
-   "url": "https://consensus.app/papers/details/w:afe81b76-0e4d-47a3-9973-88c9cd9512f2/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2309.08600",
    "citations": 1923,
    "method_family": "sae-steering",
    "intervention_site": "sae-latent",
@@ -1088,7 +1349,7 @@
    ],
    "modality": "text",
    "models": [
-    "Pythia"
+    "a language model (not named in the abstract)"
    ],
    "benchmarks": [
     "indirect object identification"
@@ -1100,7 +1361,16 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2309.08600v3",
+   "doi": "10.48550/arxiv.2309.08600",
+   "search_url": "https://consensus.app/papers/details/w:afe81b76-0e4d-47a3-9973-88c9cd9512f2/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2309.08600",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (International Conference on Learning Representations). Corrected: the record named Pythia, which the abstract does not mention."
+   }
   },
   {
    "id": "dang-2026-selective-steering",
@@ -1110,7 +1380,7 @@
    ],
    "year": 2026,
    "venue": "Findings of ACL 2026",
-   "url": "https://consensus.app/papers/details/w:db640914-ac61-4393-a609-dbbf4bfd9b7b/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2601.19375",
    "citations": 17,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -1137,7 +1407,16 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2601.19375v1",
+   "doi": "10.18653/v1/2026.findings-acl.529",
+   "search_url": "https://consensus.app/papers/details/w:db640914-ac61-4393-a609-dbbf4bfd9b7b/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2601.19375",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Findings of the Association for Computational Linguistics: ACL (Findings of ACL))."
+   }
   },
   {
    "id": "darm-2025-head-specific",
@@ -1147,7 +1426,7 @@
    ],
    "year": 2025,
    "venue": "TMLR 2025",
-   "url": "https://consensus.app/papers/details/w:ab7c2466-2c49-46f5-a9b5-5b7eae375827/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2502.05945",
    "citations": 3,
    "method_family": "iti",
    "intervention_site": "attention-head",
@@ -1173,7 +1452,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2502.05945v3",
+   "doi": "10.48550/arxiv.2502.05945",
+   "search_url": "https://consensus.app/papers/details/w:ab7c2466-2c49-46f5-a9b5-5b7eae375827/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2502.05945",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Transactions on machine learning research)."
+   }
   },
   {
    "id": "david-2026-ablating-safety",
@@ -1183,7 +1471,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:4506162b-c41e-4fd4-8258-3e92439a8b0c/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2605.17413",
    "citations": 5,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -1210,7 +1498,16 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2605.17413v1",
+   "doi": "10.48550/arxiv.2605.17413",
+   "search_url": "https://consensus.app/papers/details/w:4506162b-c41e-4fd4-8258-3e92439a8b0c/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2605.17413",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "dinca-2026-mars",
@@ -1219,8 +1516,8 @@
     "D'Inca, M."
    ],
    "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:414d3686-9206-40c5-8a69-0a9efab51716/?utm_source=claude_desktop",
+   "venue": "NeurIPS 2026",
+   "url": "https://arxiv.org/abs/2606.31876",
    "citations": 6,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -1241,14 +1538,23 @@
    ],
    "headline_result": "Textual refusal directions extracted from the LLM backbone DO generalize to image and video, conditioned on layer selection, steering strength and cross-modal alignment, with misalignment causing safe multimodal inputs to be spuriously steered toward refusal. MARS corrects modality misalignment by activation centering within a geometric trust region and gains safety across five MLLMs while preserving utility up to over-refusal.",
    "evidence_strength": "empirical",
-   "caveats": "The most positive result for text-to-vision transfer, and it is explicitly conditional. Preprint.",
+   "caveats": "The most positive result for text-to-vision transfer, and it is explicitly conditional.",
    "themes": [
     "multimodal",
     "defense",
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2606.31876v3",
+   "doi": "10.48550/arxiv.2606.31876",
+   "search_url": "https://consensus.app/papers/details/w:414d3686-9206-40c5-8a69-0a9efab51716/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2606.31876",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (NeurIPS 2026 poster). Venue updated from \"arXiv preprint\" to NeurIPS 2026 per OpenReview (NeurIPS 2026 poster)."
+   }
   },
   {
    "id": "ding-2026-faithsteer",
@@ -1258,7 +1564,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:8324f867-bfa7-4e93-93fc-db823350719f/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2603.18329",
    "citations": 2,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -1283,7 +1589,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2603.18329v1",
+   "doi": "10.48550/arxiv.2603.18329",
+   "search_url": "https://consensus.app/papers/details/w:8324f867-bfa7-4e93-93fc-db823350719f/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2603.18329",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "dunefsky-2025-one-shot",
@@ -1293,7 +1608,7 @@
    ],
    "year": 2025,
    "venue": "COLM 2025",
-   "url": "https://consensus.app/papers/details/w:62aa4bbd-af34-488f-ba12-66f3f47624dc/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2502.18862",
    "citations": 52,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -1319,7 +1634,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2502.18862v2",
+   "doi": "10.52202/087201-0308",
+   "search_url": "https://consensus.app/papers/details/w:62aa4bbd-af34-488f-ba12-66f3f47624dc/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2502.18862",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Second Annual Conference on Language Modeling (COLM 2025))."
+   }
   },
   {
    "id": "ermellino-2026-safe-unsafe",
@@ -1329,7 +1653,7 @@
    ],
    "year": 2026,
    "venue": "EACL 2026",
-   "url": "https://consensus.app/papers/details/w:6a3d3331-ed9a-4eb6-b4a1-fe9fbc81fdd7/?utm_source=claude_desktop",
+   "url": "https://doi.org/10.18653/v1/2026.eacl-long.139",
    "citations": 1,
    "method_family": "probing-analysis",
    "intervention_site": "residual-stream",
@@ -1358,7 +1682,15 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.18653/v1/2026.eacl-long.139",
+   "search_url": "https://consensus.app/papers/details/w:6a3d3331-ed9a-4eb6-b4a1-fe9fbc81fdd7/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://doi.org/10.18653/v1/2026.eacl-long.139",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (BOA (University of Milano-Bicocca))."
+   }
   },
   {
    "id": "fereidouni-2026-gaps",
@@ -1368,7 +1700,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:1b37ee08-f7f9-466d-90c4-281e79275f0e/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2609.01878",
    "citations": 4,
    "method_family": "conditional-steering",
    "intervention_site": "residual-stream",
@@ -1394,7 +1726,16 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2609.01878v1",
+   "doi": "10.48550/arxiv.2609.01878",
+   "search_url": "https://consensus.app/papers/details/w:1b37ee08-f7f9-466d-90c4-281e79275f0e/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2609.01878",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "ferrando-2026-dsas",
@@ -1404,7 +1745,7 @@
    ],
    "year": 2026,
    "venue": "TMLR 2026",
-   "url": "https://consensus.app/papers/details/w:cc43fbc6-0afa-4f05-a416-2c60a1606ae3/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2512.03661",
    "citations": 15,
    "method_family": "conditional-steering",
    "intervention_site": "residual-stream",
@@ -1430,7 +1771,16 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2512.03661v2",
+   "doi": "10.48550/arxiv.2512.03661",
+   "search_url": "https://consensus.app/papers/details/w:cc43fbc6-0afa-4f05-a416-2c60a1606ae3/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2512.03661",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Dipòsit Digital de Documents de la UAB (Universitat Autònoma de Barcelona))."
+   }
   },
   {
    "id": "fonseca-2026-steering-awareness",
@@ -1440,7 +1790,7 @@
    ],
    "year": 2026,
    "venue": "COLM 2026",
-   "url": "https://consensus.app/papers/details/w:31ebc421-fbb2-4ac5-9056-a904e6f15f80/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2511.21399",
    "citations": 16,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -1465,7 +1815,16 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2511.21399v3",
+   "doi": "10.52202/087202-0348",
+   "search_url": "https://consensus.app/papers/details/w:31ebc421-fbb2-4ac5-9056-a904e6f15f80/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2511.21399",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Third Annual Conference on Language Modeling (COLM 2026))."
+   }
   },
   {
    "id": "gadgil-2026-where-to-steer",
@@ -1475,7 +1834,7 @@
    ],
    "year": 2026,
    "venue": "EMNLP 2026",
-   "url": "https://consensus.app/papers/details/w:e130fe05-d260-4b62-8bac-7f7154c90d97/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2604.03867",
    "citations": 7,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -1500,7 +1859,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2604.03867v2",
+   "doi": "10.18653/2026.emnlp-main.1790",
+   "search_url": "https://consensus.app/papers/details/w:e130fe05-d260-4b62-8bac-7f7154c90d97/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2604.03867",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Conference on Empirical Methods in Natural Language Processing (EMNLP))."
+   }
   },
   {
    "id": "ghandeharioun-2024-personas",
@@ -1510,7 +1878,7 @@
    ],
    "year": 2024,
    "venue": "NeurIPS 2024",
-   "url": "https://consensus.app/papers/details/w:6ea54062-3836-4cb8-bccb-6cb78cd0b1de/?utm_source=claude_desktop",
+   "url": "https://doi.org/10.52202/079017-4002",
    "citations": 53,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -1535,7 +1903,15 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.52202/079017-4002",
+   "search_url": "https://consensus.app/papers/details/w:6ea54062-3836-4cb8-bccb-6cb78cd0b1de/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://doi.org/10.52202/079017-4002",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (neural information processing systems)."
+   }
   },
   {
    "id": "ghosh-2025-safesteer",
@@ -1545,7 +1921,7 @@
    ],
    "year": 2025,
    "venue": "EMNLP 2025",
-   "url": "https://consensus.app/papers/details/w:9ea03759-9ed2-40cf-8506-a460ecfcc34e/?utm_source=claude_desktop",
+   "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1781",
    "citations": 10,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -1570,7 +1946,15 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "doi": "10.18653/v1/2025.emnlp-main.1781",
+   "search_url": "https://consensus.app/papers/details/w:9ea03759-9ed2-40cf-8506-a460ecfcc34e/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://doi.org/10.18653/v1/2025.emnlp-main.1781",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Conference on Empirical Methods in Natural Language Processing (EMNLP))."
+   }
   },
   {
    "id": "glass-2026-finetuning-undo",
@@ -1580,7 +1964,7 @@
    ],
    "year": 2026,
    "venue": "EMNLP 2026",
-   "url": "https://consensus.app/papers/details/w:dfe5cb3d-c5e7-4453-9b75-13c1eb7ef5c3/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2608.24988",
    "citations": 2,
    "method_family": "activation-steering",
    "intervention_site": "weights",
@@ -1605,7 +1989,16 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2608.24988v2",
+   "doi": "10.18653/2026.emnlp-main.567",
+   "search_url": "https://consensus.app/papers/details/w:dfe5cb3d-c5e7-4453-9b75-13c1eb7ef5c3/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2608.24988",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Conference on Empirical Methods in Natural Language Processing (EMNLP))."
+   }
   },
   {
    "id": "goyal-2026-specificity",
@@ -1615,7 +2008,7 @@
    ],
    "year": 2026,
    "venue": "EACL 2026",
-   "url": "https://consensus.app/papers/details/w:6a1d0698-8066-47f4-9e43-73f3a61a8da5/?utm_source=claude_desktop",
+   "url": "https://aclanthology.org/2026.eacl-long.268/",
    "citations": 13,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -1649,7 +2042,8 @@
     "source": "https://aclanthology.org/2026.eacl-long.268/",
     "date": "2026-12-18",
     "notes": "All three recorded claims supported; the over-refusal finding is verbatim apart from a dropped 'for example'. EACL 2026 (Volume 1: Long Papers), Rabat, pp. 5723-5738. Two authors: Navita Goyal and Hal Daume III."
-   }
+   },
+   "search_url": "https://consensus.app/papers/details/w:6a1d0698-8066-47f4-9e43-73f3a61a8da5/?utm_source=claude_desktop"
   },
   {
    "id": "gu-2025-asa",
@@ -1659,7 +2053,7 @@
    ],
    "year": 2025,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:d5d18d88-5796-4af9-90ea-3a2936aa02fc/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2506.16078",
    "citations": 7,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -1685,7 +2079,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2506.16078v1",
+   "doi": "10.48550/arxiv.2506.16078",
+   "search_url": "https://consensus.app/papers/details/w:d5d18d88-5796-4af9-90ea-3a2936aa02fc/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2506.16078",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "gu-2026-latent-robustness",
@@ -1695,7 +2098,7 @@
    ],
    "year": 2026,
    "venue": "ACL 2026",
-   "url": "https://consensus.app/papers/details/w:4faa6458-00d0-4711-a8d4-c8df7827b97b/?utm_source=claude_desktop",
+   "url": "https://doi.org/10.18653/v1/2026.acl-long.967",
    "citations": 3,
    "method_family": "probing-analysis",
    "intervention_site": "residual-stream",
@@ -1722,7 +2125,15 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "doi": "10.18653/v1/2026.acl-long.967",
+   "search_url": "https://consensus.app/papers/details/w:4faa6458-00d0-4711-a8d4-c8df7827b97b/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://doi.org/10.18653/v1/2026.acl-long.967",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Proceedings of the conference - Association for Computational Linguistics. Meeting)."
+   }
   },
   {
    "id": "guo-2026-refusal-unlearning",
@@ -1732,7 +2143,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:a79e58da-084a-4298-af46-1041a76094f9/?utm_source=claude_desktop",
+   "url": "https://doi.org/10.48550/arxiv.2601.19231",
    "citations": 4,
    "method_family": "finetuning-baseline",
    "intervention_site": "weights",
@@ -1756,7 +2167,15 @@
     "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.48550/arxiv.2601.19231",
+   "search_url": "https://consensus.app/papers/details/w:a79e58da-084a-4298-af46-1041a76094f9/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://doi.org/10.48550/arxiv.2601.19231",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "guo-2026-safety-geometry-collapse",
@@ -1765,8 +2184,8 @@
     "Guo, J."
    ],
    "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:7da9a6dc-266c-4413-aac9-5d3ab97b5be2/?utm_source=claude_desktop",
+   "venue": "NeurIPS 2026",
+   "url": "https://arxiv.org/abs/2605.18104",
    "citations": 5,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -1785,7 +2204,7 @@
    ],
    "headline_result": "Multimodal inputs compress the usable separation along the text-aligned refusal direction ('safety geometry collapse'); stronger modality-induced drift goes with weaker refusal separability and higher ASR. Counteracting the estimated drift restores separability, after which models self-rectify, and ReGap uses that signal for training-free adaptive correction.",
    "evidence_strength": "empirical",
-   "caveats": "Converges with CMRM and MARS on drift as the core multimodal failure. Preprint.",
+   "caveats": "Converges with CMRM and MARS on drift as the core multimodal failure.",
    "themes": [
     "multimodal",
     "defense",
@@ -1793,7 +2212,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2605.18104v1",
+   "doi": "10.48550/arxiv.2605.18104",
+   "search_url": "https://consensus.app/papers/details/w:7da9a6dc-266c-4413-aac9-5d3ab97b5be2/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2605.18104",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (NeurIPS 2026 poster). Venue updated from \"arXiv preprint\" to NeurIPS 2026 per OpenReview (NeurIPS 2026 poster)."
+   }
   },
   {
    "id": "hadetskyi-2026-abliteration-scale",
@@ -1803,7 +2231,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:569ef212-fe3f-4d5d-83cf-2203accdc517/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2607.02714",
    "citations": 6,
    "method_family": "refusal-direction",
    "intervention_site": "weights",
@@ -1827,7 +2255,16 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2607.02714v2",
+   "doi": "10.48550/arxiv.2607.02714",
+   "search_url": "https://consensus.app/papers/details/w:569ef212-fe3f-4d5d-83cf-2203accdc517/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2607.02714",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "hildebrandt-2025-nonlinear",
@@ -1837,7 +2274,7 @@
    ],
    "year": 2025,
    "venue": "IJCNN 2025",
-   "url": "https://consensus.app/papers/details/w:a4f0e6ed-b16d-4b36-8d5a-67af55f2ef4c/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2501.08145",
    "citations": 23,
    "method_family": "probing-analysis",
    "intervention_site": "residual-stream",
@@ -1860,7 +2297,16 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2501.08145v1",
+   "doi": "10.1109/ijcnn64981.2025.11228760",
+   "search_url": "https://consensus.app/papers/details/w:a4f0e6ed-b16d-4b36-8d5a-67af55f2ef4c/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2501.08145",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (International Joint Conference on Neural Networks (IJCNN))."
+   }
   },
   {
    "id": "hinojosa-2026-saves",
@@ -1870,7 +2316,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:fdd64520-a3e9-4da5-8a58-536ebbec6b90/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2603.19092",
    "citations": 6,
    "method_family": "activation-steering",
    "intervention_site": "prompt",
@@ -1897,7 +2343,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2603.19092v1",
+   "doi": "10.48550/arxiv.2603.19092",
+   "search_url": "https://consensus.app/papers/details/w:fdd64520-a3e9-4da5-8a58-536ebbec6b90/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2603.19092",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "hu-2026-multi-turn-steering",
@@ -1907,7 +2362,7 @@
    ],
    "year": 2026,
    "venue": "TMLR 2026",
-   "url": "https://consensus.app/papers/details/w:7b1803aa-22c9-4a7b-9b57-013c87d59cf7/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2503.00187",
    "citations": 37,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -1934,7 +2389,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2503.00187v3",
+   "doi": "10.48550/arxiv.2503.00187",
+   "search_url": "https://consensus.app/papers/details/w:7b1803aa-22c9-4a7b-9b57-013c87d59cf7/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2503.00187",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Transactions on machine learning research)."
+   }
   },
   {
    "id": "husieva-2026-multi-turn-geometry",
@@ -1944,7 +2408,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:49299fb6-b63f-42e4-93f3-39367f609750/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2609.38389",
    "citations": 1,
    "method_family": "probing-analysis",
    "intervention_site": "residual-stream",
@@ -1973,7 +2437,16 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2609.38389v1",
+   "doi": "10.48550/arxiv.2609.38389",
+   "search_url": "https://consensus.app/papers/details/w:49299fb6-b63f-42e4-93f3-39367f609750/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2609.38389",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "im-2025-unified-evaluation",
@@ -1983,7 +2456,7 @@
    ],
    "year": 2025,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:88aad6c0-42b5-4636-95ee-d1dafc24343b/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2502.02716",
    "citations": 53,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -2007,7 +2480,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2502.02716v2",
+   "doi": "10.48550/arxiv.2502.02716",
+   "search_url": "https://consensus.app/papers/details/w:88aad6c0-42b5-4636-95ee-d1dafc24343b/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2502.02716",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "jiang-2026-els",
@@ -2017,7 +2499,7 @@
    ],
    "year": 2026,
    "venue": "ACL 2026",
-   "url": "https://consensus.app/papers/details/w:78a030ca-e1b3-4d99-92d2-a309a7709718/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2510.08646",
    "citations": 8,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -2043,7 +2525,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2510.08646v2",
+   "doi": "10.18653/v1/2026.acl-long.1759",
+   "search_url": "https://consensus.app/papers/details/w:78a030ca-e1b3-4d99-92d2-a309a7709718/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2510.08646",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Proceedings of the conference - Association for Computational Linguistics. Meeting)."
+   }
   },
   {
    "id": "jin-2026-flas",
@@ -2052,8 +2543,8 @@
     "Jin, Z."
    ],
    "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:b3a6cdc4-4f83-49a3-8eb8-0d486a2fc8ed/?utm_source=claude_desktop",
+   "venue": "NeurIPS 2026",
+   "url": "https://arxiv.org/abs/2605.05892",
    "citations": 8,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -2073,13 +2564,22 @@
    ],
    "headline_result": "Argues steering's weakness comes from fixed, single-step, position-invariant transforms. A concept-conditioned velocity field is the first learned method to consistently beat prompting on AxBench (harmonic means 1.015 and 1.113) without per-concept tuning; the learned flow is curved and token-varying.",
    "evidence_strength": "empirical",
-   "caveats": "Two models and a general concept benchmark rather than safety. Relevant because beating prompting is exactly what SteerScope says no steering method does. Preprint.",
+   "caveats": "Two models and a general concept benchmark rather than safety. Relevant because beating prompting is exactly what SteerScope says no steering method does.",
    "themes": [
     "vs-finetuning",
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2605.05892v1",
+   "doi": "10.48550/arxiv.2605.05892",
+   "search_url": "https://consensus.app/papers/details/w:b3a6cdc4-4f83-49a3-8eb8-0d486a2fc8ed/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2605.05892",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (NeurIPS 2026 poster). Venue updated from \"arXiv preprint\" to NeurIPS 2026 per OpenReview (NeurIPS 2026 poster)."
+   }
   },
   {
    "id": "joad-2026-more-than-one",
@@ -2089,7 +2589,7 @@
    ],
    "year": 2026,
    "venue": "EMNLP 2026",
-   "url": "https://consensus.app/papers/details/w:d9869bc1-b8dd-49d8-9543-a4ec337a2535/?utm_source=claude_desktop",
+   "url": "https://aclanthology.org/2026.emnlp-main.2606/",
    "citations": 40,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -2118,7 +2618,8 @@
     "source": "https://aclanthology.org/2026.emnlp-main.2606/",
     "date": "2026-12-18",
     "notes": "All four recorded claims supported verbatim. EMNLP 2026, Budapest, pp. 59196-59232; 5 authors."
-   }
+   },
+   "search_url": "https://consensus.app/papers/details/w:d9869bc1-b8dd-49d8-9543-a4ec337a2535/?utm_source=claude_desktop"
   },
   {
    "id": "kazemi-2026-single-neuron",
@@ -2127,8 +2628,8 @@
     "Kazemi, H."
    ],
    "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:d873107d-d45c-44b4-8374-60a4b774b0d0/?utm_source=claude_desktop",
+   "venue": "NeurIPS 2026",
+   "url": "https://arxiv.org/abs/2605.08513",
    "citations": 12,
    "method_family": "probing-analysis",
    "intervention_site": "mlp",
@@ -2147,13 +2648,22 @@
    ],
    "headline_result": "Suppressing any one of several identified refusal neurons bypasses safety alignment across diverse harmful requests, and amplifying a concept neuron induces harmful content from innocent prompts, across 7 models from 1.7B to 70B with no training or prompt engineering.",
    "evidence_strength": "empirical",
-   "caveats": "Two model families only. Preprint.",
+   "caveats": "Two model families only.",
    "themes": [
     "mechanism",
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2605.08513v1",
+   "doi": "10.48550/arxiv.2605.08513",
+   "search_url": "https://consensus.app/papers/details/w:d873107d-d45c-44b4-8374-60a4b774b0d0/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2605.08513",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (NeurIPS 2026 poster). Venue updated from \"arXiv preprint\" to NeurIPS 2026 per OpenReview (NeurIPS 2026 poster)."
+   }
   },
   {
    "id": "korznikov-2025-rogue-scalpel",
@@ -2163,7 +2673,7 @@
    ],
    "year": 2025,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:8f8c9994-27b6-4324-bed8-b5594c23983e/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2509.22067",
    "citations": 33,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -2194,7 +2704,8 @@
     "source": "https://arxiv.org/abs/2509.22067",
     "date": "2026-12-18",
     "notes": "All three recorded claims supported; the 0% to 1-13% figure and the 20-vector universal attack are verbatim. No journal-ref or venue note on arXiv, so it remains an unrefereed preprint. 6 authors; v2 15 Feb 2026."
-   }
+   },
+   "search_url": "https://consensus.app/papers/details/w:8f8c9994-27b6-4324-bed8-b5594c23983e/?utm_source=claude_desktop"
   },
   {
    "id": "kundu-2026-reins",
@@ -2204,7 +2715,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:59675a2f-8be7-4dea-ad49-d55b25fa7a8c/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2606.17257",
    "citations": 3,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -2230,7 +2741,16 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2606.17257v1",
+   "doi": "10.48550/arxiv.2606.17257",
+   "search_url": "https://consensus.app/papers/details/w:59675a2f-8be7-4dea-ad49-d55b25fa7a8c/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2606.17257",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "kwon-2026-altsteer",
@@ -2240,7 +2760,7 @@
    ],
    "year": 2026,
    "venue": "EMNLP 2026",
-   "url": "https://consensus.app/papers/details/w:d2e96472-d29b-45aa-a5b8-42bc2ecc38fa/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2608.30197",
    "citations": 1,
    "method_family": "conditional-steering",
    "intervention_site": "residual-stream",
@@ -2267,7 +2787,16 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2608.30197v2",
+   "doi": "10.18653/2026.emnlp-main.839",
+   "search_url": "https://consensus.app/papers/details/w:d2e96472-d29b-45aa-a5b8-42bc2ecc38fa/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2608.30197",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Conference on Empirical Methods in Natural Language Processing (EMNLP))."
+   }
   },
   {
    "id": "kwon-2026-prefill",
@@ -2277,7 +2806,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:9e145dea-5b5e-478a-9ef1-47ff55411c61/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2607.14147",
    "citations": 0,
    "method_family": "probing-analysis",
    "intervention_site": "residual-stream",
@@ -2302,7 +2831,16 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2607.14147v1",
+   "doi": "10.48550/arxiv.2607.14147",
+   "search_url": "https://consensus.app/papers/details/w:9e145dea-5b5e-478a-9ef1-47ff55411c61/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2607.14147",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "labunets-2026-refusal-geometry",
@@ -2312,7 +2850,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:19384a1a-c967-4fd0-8b49-c4529e2e19c9/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2608.25390",
    "citations": 2,
    "doi": "10.48550/arxiv.2608.25390",
    "method_family": "probing-analysis",
@@ -2350,7 +2888,8 @@
     "source": "https://arxiv.org/abs/2608.25390 and https://arxiv.org/html/2608.25390 (v2)",
     "date": "2026-12-18",
     "notes": "All five recorded abstract claims supported, but the body hedges the central mechanism ('conjecture', 'hypothesize') more than the abstract ('explain'). The body's term is 'controlled fine-tuning' on real chemistry prompts, where the abstract says 'synthetic'. Body read verbatim for ~40k characters, the rest via a model summary; figures with ablation effect sizes were not read, so full_text_verified stays false."
-   }
+   },
+   "search_url": "https://consensus.app/papers/details/w:19384a1a-c967-4fd0-8b49-c4529e2e19c9/?utm_source=claude_desktop"
   },
   {
    "id": "lee-2025-cast",
@@ -2360,7 +2899,7 @@
    ],
    "year": 2025,
    "venue": "ICLR 2025 (Spotlight)",
-   "url": "https://consensus.app/papers/details/w:0525a729-1058-49c4-a43c-5df264e01c45/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2409.05907",
    "citations": 300,
    "method_family": "conditional-steering",
    "intervention_site": "residual-stream",
@@ -2391,7 +2930,8 @@
     "source": "https://arxiv.org/abs/2409.05907",
     "date": "2026-12-18",
     "notes": "All three recorded claims supported. Venue corrected: the arXiv comments field reads 'ICLR 2025, Spotlight'. 7 authors; v1 6 Sep 2024, v3 17 Feb 2025."
-   }
+   },
+   "search_url": "https://consensus.app/papers/details/w:0525a729-1058-49c4-a43c-5df264e01c45/?utm_source=claude_desktop"
   },
   {
    "id": "li-2023-iti",
@@ -2401,7 +2941,7 @@
    ],
    "year": 2023,
    "venue": "NeurIPS 2023",
-   "url": "https://consensus.app/papers/details/w:d22c7170-afcf-47a3-847c-7e12b63c6906/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2306.03341",
    "citations": 2001,
    "method_family": "iti",
    "intervention_site": "attention-head",
@@ -2413,8 +2953,7 @@
    "modality": "text",
    "models": [
     "LLaMA",
-    "Alpaca",
-    "Vicuna"
+    "Alpaca"
    ],
    "benchmarks": [
     "TruthfulQA"
@@ -2427,7 +2966,16 @@
     "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2306.03341v6",
+   "doi": "10.52202/075280-1797",
+   "search_url": "https://consensus.app/papers/details/w:d22c7170-afcf-47a3-847c-7e12b63c6906/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2306.03341",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (neural information processing systems). Corrected: removed Vicuna, which the abstract does not mention."
+   }
   },
   {
    "id": "li-2025-internal-activation-revision",
@@ -2437,7 +2985,7 @@
    ],
    "year": 2025,
    "venue": "AAAI 2025",
-   "url": "https://consensus.app/papers/details/w:498cb6be-70bb-4346-85c4-3ddf802e2079/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2501.16378",
    "citations": 25,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -2467,7 +3015,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2501.16378v1",
+   "doi": "10.1609/aaai.v39i26.34954",
+   "search_url": "https://consensus.app/papers/details/w:498cb6be-70bb-4346-85c4-3ddf802e2079/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2501.16378",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Fraunhofer-Publica (Fraunhofer-Gesellschaft))."
+   }
   },
   {
    "id": "li-2026-safety-pitfalls",
@@ -2477,7 +3034,7 @@
    ],
    "year": 2026,
    "venue": "Findings of ACL 2026",
-   "url": "https://consensus.app/papers/details/w:e4bffd97-1153-4ded-80c4-10a61c316375/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2603.24543",
    "citations": 21,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -2504,7 +3061,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2603.24543v1",
+   "doi": "10.18653/v1/2026.findings-acl.544",
+   "search_url": "https://consensus.app/papers/details/w:e4bffd97-1153-4ded-80c4-10a61c316375/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2603.24543",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Findings of the Association for Computational Linguistics: ACL (Findings of ACL))."
+   }
   },
   {
    "id": "li-2026-ssah",
@@ -2514,7 +3080,7 @@
    ],
    "year": 2026,
    "venue": "ICLR 2026",
-   "url": "https://consensus.app/papers/details/w:3f4fdedc-49df-4fa2-a7b7-b923f91a980b/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2410.10862",
    "citations": 20,
    "method_family": "probing-analysis",
    "intervention_site": "mlp",
@@ -2539,7 +3105,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2410.10862v3",
+   "doi": "10.48550/arxiv.2410.10862",
+   "search_url": "https://consensus.app/papers/details/w:3f4fdedc-49df-4fa2-a7b7-b923f91a980b/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2410.10862",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (International Conference on Learning Representations)."
+   }
   },
   {
    "id": "li-2026-vlm-safety-neurons",
@@ -2549,7 +3124,7 @@
    ],
    "year": 2026,
    "venue": "EMNLP 2026",
-   "url": "https://consensus.app/papers/details/w:a1aea01e-5d6a-4e36-8860-208602da5fdf/?utm_source=claude_desktop",
+   "url": "https://aclanthology.org/2026.emnlp-main.471/",
    "citations": 3,
    "method_family": "probing-analysis",
    "intervention_site": "mlp",
@@ -2580,7 +3155,8 @@
     "source": "https://aclanthology.org/2026.emnlp-main.471/",
     "date": "2026-12-18",
     "notes": "All four recorded claims supported with figures as printed: ~88 neurons, <0.01%, ~5 subspace directions, >=50. EMNLP 2026, Budapest, pp. 10822-10837; 6 authors."
-   }
+   },
+   "search_url": "https://consensus.app/papers/details/w:a1aea01e-5d6a-4e36-8860-208602da5fdf/?utm_source=claude_desktop"
   },
   {
    "id": "liu-2025-cmrm",
@@ -2590,7 +3166,7 @@
    ],
    "year": 2025,
    "venue": "Findings of ACL 2025",
-   "url": "https://consensus.app/papers/details/w:2cf8c3d4-f033-4a63-b2bd-fdc438518bf4/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2410.09047",
    "citations": 52,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -2616,7 +3192,16 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2410.09047v1",
+   "doi": "10.18653/v1/2025.findings-acl.186",
+   "search_url": "https://consensus.app/papers/details/w:2cf8c3d4-f033-4a63-b2bd-fdc438518bf4/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2410.09047",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Findings of the Association for Computational Linguistics: ACL (Findings of ACL))."
+   }
   },
   {
    "id": "luo-2026-matched-eval",
@@ -2626,7 +3211,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:ca772ee4-7abe-45dd-a531-af6c75e43dc6/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2607.10226",
    "citations": 0,
    "method_family": "sae-steering",
    "intervention_site": "sae-latent",
@@ -2651,7 +3236,16 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2607.10226v1",
+   "doi": "10.48550/arxiv.2607.10226",
+   "search_url": "https://consensus.app/papers/details/w:ca772ee4-7abe-45dd-a531-af6c75e43dc6/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2607.10226",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "luo-2026-skop",
@@ -2660,8 +3254,8 @@
     "Luo, H."
    ],
    "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:bdf08f94-191b-46b3-9a86-e3451ad9838f/?utm_source=claude_desktop",
+   "venue": "NeurIPS 2026 (Spotlight)",
+   "url": "https://doi.org/10.17863/cam.138096",
    "citations": 4,
    "method_family": "activation-steering",
    "intervention_site": "attention-head",
@@ -2681,13 +3275,21 @@
    ],
    "headline_result": "Identifies attention rerouting as a primary cause of steering's utility cost: steering vectors alter query-key matching and shift attention away from contextually important tokens. Constraining rerouting on focus tokens reduces utility degradation 5-7x while keeping over 95% of steering efficacy.",
    "evidence_strength": "empirical",
-   "caveats": "Names a concrete mechanism for capability loss, which most trade-off papers only measure. Preprint.",
+   "caveats": "Names a concrete mechanism for capability loss, which most trade-off papers only measure.",
    "themes": [
     "tradeoffs"
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "doi": "10.17863/cam.138096",
+   "search_url": "https://consensus.app/papers/details/w:bdf08f94-191b-46b3-9a86-e3451ad9838f/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://doi.org/10.17863/cam.138096",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (NeurIPS 2026 spotlight). Venue updated from \"arXiv preprint\" to NeurIPS 2026 (Spotlight) per OpenReview (NeurIPS 2026 spotlight)."
+   }
   },
   {
    "id": "marks-2024-geometry-truth",
@@ -2697,7 +3299,7 @@
    ],
    "year": 2024,
    "venue": "COLM 2024",
-   "url": "https://consensus.app/papers/details/w:4e942042-ea5f-41a5-bed2-0f3d7c34be4f/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2310.06824",
    "citations": 1029,
    "method_family": "probing-analysis",
    "intervention_site": "residual-stream",
@@ -2721,7 +3323,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2310.06824v3",
+   "doi": "10.52202/087200-0064",
+   "search_url": "https://consensus.app/papers/details/w:4e942042-ea5f-41a5-bed2-0f3d7c34be4f/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2310.06824",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (First Annual Conference on Language Modeling (COLM 2024))."
+   }
   },
   {
    "id": "maskey-2026-over-refusal-subspaces",
@@ -2731,7 +3342,7 @@
    ],
    "year": 2026,
    "venue": "EMNLP 2026",
-   "url": "https://consensus.app/papers/details/w:0d66bb3e-9485-4f3c-b5da-c39ee9c673a7/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2603.27518",
    "citations": 4,
    "method_family": "probing-analysis",
    "intervention_site": "residual-stream",
@@ -2757,7 +3368,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2603.27518v4",
+   "doi": "10.18653/2026.emnlp-main.1867",
+   "search_url": "https://consensus.app/papers/details/w:0d66bb3e-9485-4f3c-b5da-c39ee9c673a7/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2603.27518",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Conference on Empirical Methods in Natural Language Processing (EMNLP))."
+   }
   },
   {
    "id": "maskey-2026-safeconstellations",
@@ -2767,7 +3387,7 @@
    ],
    "year": 2026,
    "venue": "ACL 2026",
-   "url": "https://consensus.app/papers/details/w:88e60866-fb3f-4285-86b3-f62180ef48e6/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2508.11290",
    "citations": 13,
    "method_family": "conditional-steering",
    "intervention_site": "residual-stream",
@@ -2793,7 +3413,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2508.11290v4",
+   "doi": "10.18653/v1/2026.acl-long.2056",
+   "search_url": "https://consensus.app/papers/details/w:88e60866-fb3f-4285-86b3-f62180ef48e6/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2508.11290",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Macquarie University)."
+   }
   },
   {
    "id": "mishra-2026-non-surjective",
@@ -2803,7 +3432,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:673c4646-d28d-4080-a7e8-36a8ca2f327b/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2604.09839",
    "citations": 14,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -2829,7 +3458,16 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2604.09839v2",
+   "doi": "10.48550/arxiv.2604.09839",
+   "search_url": "https://consensus.app/papers/details/w:673c4646-d28d-4080-a7e8-36a8ca2f327b/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2604.09839",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "mukhametgali-2026-modality-cones",
@@ -2839,7 +3477,7 @@
    ],
    "year": 2026,
    "venue": "SSRN preprint",
-   "url": "https://consensus.app/papers/details/w:c31e32e5-26eb-4742-9c74-c64ca22c7c58/?utm_source=claude_desktop",
+   "url": "https://doi.org/10.2139/ssrn.7447859",
    "citations": 0,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -2867,7 +3505,15 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.2139/ssrn.7447859",
+   "search_url": "https://consensus.app/papers/details/w:c31e32e5-26eb-4742-9c74-c64ca22c7c58/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://doi.org/10.2139/ssrn.7447859",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. arXiv and OpenAlex carry no abstract; checked against the Crossref record for the SSRN DOI."
+   }
   },
   {
    "id": "nanfack-2026-optimal-transport",
@@ -2877,7 +3523,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:f1442732-9c6c-44c6-b933-ee25f6e8f557/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2603.04355",
    "citations": 3,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -2905,7 +3551,16 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2603.04355v1",
+   "doi": "10.48550/arxiv.2603.04355",
+   "search_url": "https://consensus.app/papers/details/w:f1442732-9c6c-44c6-b933-ee25f6e8f557/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2603.04355",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "nguyen-2025-mat-steer",
@@ -2915,7 +3570,7 @@
    ],
    "year": 2025,
    "venue": "ACL 2025",
-   "url": "https://consensus.app/papers/details/w:a6471fba-22b3-49ca-8055-ded78ace1fd7/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2502.12446",
    "citations": 64,
    "method_family": "iti",
    "intervention_site": "residual-stream",
@@ -2943,7 +3598,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2502.12446v3",
+   "doi": "10.18653/v1/2025.acl-long.1007",
+   "search_url": "https://consensus.app/papers/details/w:a6471fba-22b3-49ca-8055-ded78ace1fd7/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2502.12446",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Proceedings of the conference - Association for Computational Linguistics. Meeting)."
+   }
   },
   {
    "id": "nguyen-2026-collateral-damage",
@@ -2953,7 +3617,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:883aab85-38ae-4e3d-911e-aaa683a7c8a7/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2605.01167",
    "citations": 8,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -2978,7 +3642,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2605.01167v1",
+   "doi": "10.48550/arxiv.2605.01167",
+   "search_url": "https://consensus.app/papers/details/w:883aab85-38ae-4e3d-911e-aaa683a7c8a7/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2605.01167",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "nguyen-2026-cot-faithfulness-generalization",
@@ -2988,7 +3661,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:d9b3428c-20e5-4d5a-8136-0a7faf60146d/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2607.29062",
    "citations": 3,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -3013,7 +3686,16 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2607.29062v1",
+   "doi": "10.48550/arxiv.2607.29062",
+   "search_url": "https://consensus.app/papers/details/w:d9b3428c-20e5-4d5a-8136-0a7faf60146d/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2607.29062",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "nguyen-2026-grains",
@@ -3023,7 +3705,7 @@
    ],
    "year": 2026,
    "venue": "ACL 2026",
-   "url": "https://consensus.app/papers/details/w:459ab1ca-15c5-45ee-adf5-66fb7381554b/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2507.18043",
    "citations": 16,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -3051,7 +3733,16 @@
     "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2507.18043v2",
+   "doi": "10.18653/v1/2026.acl-long.2159",
+   "search_url": "https://consensus.app/papers/details/w:459ab1ca-15c5-45ee-adf5-66fb7381554b/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2507.18043",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Proceedings of the conference - Association for Computational Linguistics. Meeting)."
+   }
   },
   {
    "id": "obrien-2024-sae-refusal",
@@ -3061,7 +3752,7 @@
    ],
    "year": 2024,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:ae333dfe-7e4e-403b-9fef-1eab6a8a8951/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2411.11296",
    "citations": 130,
    "method_family": "sae-steering",
    "intervention_site": "sae-latent",
@@ -3073,7 +3764,7 @@
    ],
    "modality": "text",
    "models": [
-    "Phi-3 family (Microsoft)"
+    "not named in the abstract"
    ],
    "benchmarks": [
     "single-turn and multi-turn jailbreaks",
@@ -3087,7 +3778,16 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2411.11296v2",
+   "doi": "10.48550/arxiv.2411.11296",
+   "search_url": "https://consensus.app/papers/details/w:ae333dfe-7e4e-403b-9fef-1eab6a8a8951/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2411.11296",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Corrected: the record named the Phi-3 family, which the abstract does not mention."
+   }
   },
   {
    "id": "pan-2025-rass",
@@ -3097,7 +3797,7 @@
    ],
    "year": 2025,
    "venue": "EMNLP 2025",
-   "url": "https://consensus.app/papers/details/w:7a35b7c4-9f7c-4c88-ae4b-116171a19f23/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2505.18325",
    "citations": 24,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -3123,7 +3823,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2505.18325v3",
+   "doi": "10.18653/v1/2025.emnlp-main.1065",
+   "search_url": "https://consensus.app/papers/details/w:7a35b7c4-9f7c-4c88-ae4b-116171a19f23/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2505.18325",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Conference on Empirical Methods in Natural Language Processing (EMNLP))."
+   }
   },
   {
    "id": "phute-2025-visor",
@@ -3133,7 +3842,7 @@
    ],
    "year": 2025,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:94a729ba-31e9-4686-a530-e5b9e728a53a/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2508.08521",
    "citations": 4,
    "method_family": "activation-steering",
    "intervention_site": "prompt",
@@ -3162,7 +3871,16 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2508.08521v2",
+   "doi": "10.48550/arxiv.2508.08521",
+   "search_url": "https://consensus.app/papers/details/w:94a729ba-31e9-4686-a530-e5b9e728a53a/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2508.08521",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "piras-2026-som",
@@ -3172,7 +3890,7 @@
    ],
    "year": 2026,
    "venue": "AAAI 2026",
-   "url": "https://consensus.app/papers/details/w:5495032f-c5e7-4b39-9523-e159edf5a441/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2511.08379",
    "citations": 24,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -3198,7 +3916,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2511.08379v2",
+   "doi": "10.1609/aaai.v40i39.40551",
+   "search_url": "https://consensus.app/papers/details/w:5495032f-c5e7-4b39-9523-e159edf5a441/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2511.08379",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (AAAI Publications (The Association for the Advancement of Artificial Intelligence (AAAI)))."
+   }
   },
   {
    "id": "ponkshe-2026-not-linearly-distinct",
@@ -3208,7 +3935,7 @@
    ],
    "year": 2026,
    "venue": "ICLR 2026",
-   "url": "https://consensus.app/papers/details/w:71b48b6f-e9e2-4299-8f05-fc3581ba3a89/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2505.14185",
    "citations": 14,
    "method_family": "probing-analysis",
    "intervention_site": "weights",
@@ -3233,7 +3960,16 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2505.14185v3",
+   "doi": "10.48550/arxiv.2505.14185",
+   "search_url": "https://consensus.app/papers/details/w:71b48b6f-e9e2-4299-8f05-fc3581ba3a89/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2505.14185",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (International Conference on Learning Representations)."
+   }
   },
   {
    "id": "prakash-2025-dissecting-refusal",
@@ -3242,8 +3978,8 @@
     "Prakash, N."
    ],
    "year": 2025,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:48117908-5dff-4cc9-b918-ff6a780ac8df/?utm_source=claude_desktop",
+   "venue": "AAAI 2026",
+   "url": "https://doi.org/10.1609/aaai.v40i44.41119",
    "citations": 22,
    "method_family": "sae-steering",
    "intervention_site": "sae-latent",
@@ -3263,13 +3999,21 @@
    ],
    "headline_result": "A three-stage SAE search (refusal direction, greedy filtering, factorization-machine interaction discovery) finds minimal feature sets whose ablation flips refusal to compliance, and uncovers redundant features that stay dormant until earlier ones are suppressed.",
    "evidence_strength": "empirical",
-   "caveats": "Two small models. Redundancy finding matters for defenses that assume a single handle. Preprint.",
+   "caveats": "Two small models. Redundancy finding matters for defenses that assume a single handle.",
    "themes": [
     "mechanism",
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "doi": "10.1609/aaai.v40i44.41119",
+   "search_url": "https://consensus.app/papers/details/w:48117908-5dff-4cc9-b918-ff6a780ac8df/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://doi.org/10.1609/aaai.v40i44.41119",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Proceedings of the AAAI Conference on Artificial Intelligence). Venue updated from \"arXiv preprint\" to AAAI 2026 per Crossref (Proceedings of the AAAI Conference on Artificial Intelligence)."
+   }
   },
   {
    "id": "pres-2024-reliable-evaluation",
@@ -3279,7 +4023,7 @@
    ],
    "year": 2024,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:2c91a237-6c70-4b18-9aed-2c63cce878eb/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2410.17245",
    "citations": 47,
    "method_family": "repe",
    "intervention_site": "residual-stream",
@@ -3304,7 +4048,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2410.17245v1",
+   "doi": "10.48550/arxiv.2410.17245",
+   "search_url": "https://consensus.app/papers/details/w:2c91a237-6c70-4b18-9aed-2c63cce878eb/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2410.17245",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "qi-2024-finetuning-compromises",
@@ -3314,7 +4067,7 @@
    ],
    "year": 2024,
    "venue": "ICLR 2024",
-   "url": "https://consensus.app/papers/details/w:dd78d1b4-bd6e-4fc5-8966-fa7650fa1d6f/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2310.03693",
    "citations": 1801,
    "method_family": "finetuning-baseline",
    "intervention_site": "weights",
@@ -3325,8 +4078,7 @@
    ],
    "modality": "text",
    "models": [
-    "GPT-3.5 Turbo",
-    "Llama-2"
+    "GPT-3.5 Turbo"
    ],
    "benchmarks": [
     "red-teaming suites"
@@ -3339,7 +4091,16 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2310.03693v1",
+   "doi": "10.48550/arxiv.2310.03693",
+   "search_url": "https://consensus.app/papers/details/w:dd78d1b4-bd6e-4fc5-8966-fa7650fa1d6f/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2310.03693",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (International Conference on Learning Representations). Corrected: removed Llama-2. The abstract mentions the open release of Llama models as context but names only GPT-3.5 Turbo as tested."
+   }
   },
   {
    "id": "qi-2025-shallow-safety",
@@ -3349,7 +4110,7 @@
    ],
    "year": 2025,
    "venue": "ICLR 2025",
-   "url": "https://consensus.app/papers/details/w:c29265d6-e3d7-4e10-90ed-1bf5ebdce4f6/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2406.05946",
    "citations": 684,
    "method_family": "finetuning-baseline",
    "intervention_site": "weights",
@@ -3374,7 +4135,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2406.05946v1",
+   "doi": "10.48550/arxiv.2406.05946",
+   "search_url": "https://consensus.app/papers/details/w:c29265d6-e3d7-4e10-90ed-1bf5ebdce4f6/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2406.05946",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (International Conference on Learning Representations)."
+   }
   },
   {
    "id": "rahman-2025-xteaming",
@@ -3384,7 +4154,7 @@
    ],
    "year": 2025,
    "venue": "COLM 2025",
-   "url": "https://consensus.app/papers/details/w:269bc2a0-f292-420a-bf22-ad6ec9b70e35/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2504.13203",
    "citations": 187,
    "method_family": "other",
    "intervention_site": "prompt",
@@ -3411,7 +4181,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2504.13203v2",
+   "doi": "10.52202/087201-0004",
+   "search_url": "https://consensus.app/papers/details/w:269bc2a0-f292-420a-bf22-ad6ec9b70e35/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2504.13203",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Second Annual Conference on Language Modeling (COLM 2025))."
+   }
   },
   {
    "id": "ratnakar-2026-linear-instability",
@@ -3421,7 +4200,7 @@
    ],
    "year": 2026,
    "venue": "TrustNLP 2026",
-   "url": "https://consensus.app/papers/details/w:70bada05-d237-4f07-a6c1-aa4c7494cd56/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2606.22686",
    "citations": 2,
    "method_family": "decoding-time",
    "intervention_site": "logits",
@@ -3447,7 +4226,16 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2606.22686v2",
+   "doi": "10.18653/v1/2026.trustnlp-main.51",
+   "search_url": "https://consensus.app/papers/details/w:70bada05-d237-4f07-a6c1-aa4c7494cd56/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2606.22686",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenAlex (Underline Science Inc.)."
+   }
   },
   {
    "id": "reblitz-richardson-2026-harm-keyed",
@@ -3457,7 +4245,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:09d3cb3b-f4c3-4384-8c36-3cd74e19b9e4/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2609.14759",
    "citations": 2,
    "method_family": "probing-analysis",
    "intervention_site": "residual-stream",
@@ -3483,7 +4271,16 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2609.14759v1",
+   "doi": "10.48550/arxiv.2609.14759",
+   "search_url": "https://consensus.app/papers/details/w:09d3cb3b-f4c3-4384-8c36-3cd74e19b9e4/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2609.14759",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "rimsky-2024-caa",
@@ -3493,7 +4290,7 @@
    ],
    "year": 2024,
    "venue": "ACL 2024",
-   "url": "https://consensus.app/papers/details/w:af7aeec4-d380-4955-ba6d-6118d37433c3/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2312.06681",
    "citations": 1728,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -3518,7 +4315,16 @@
     "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2312.06681v4",
+   "doi": "10.18653/v1/2024.acl-long.828",
+   "search_url": "https://consensus.app/papers/details/w:af7aeec4-d380-4955-ba6d-6118d37433c3/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2312.06681",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)). arXiv now lists the first author as Nina Panickssery (formerly Rimsky)."
+   }
   },
   {
    "id": "ronge-2026-coffee-coffins",
@@ -3528,7 +4334,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:57811da9-c84f-49ed-81a2-c6176505d594/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2601.03047",
    "citations": 5,
    "method_family": "sae-steering",
    "intervention_site": "sae-latent",
@@ -3551,7 +4357,15 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2601.03047v1",
+   "search_url": "https://consensus.app/papers/details/w:57811da9-c84f-49ed-81a2-c6176505d594/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2601.03047",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "rosati-2024-repnoise",
@@ -3561,7 +4375,7 @@
    ],
    "year": 2024,
    "venue": "NeurIPS 2024",
-   "url": "https://consensus.app/papers/details/w:f733a186-94a9-44d0-876a-7f9597f43e7f/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2405.14577",
    "citations": 184,
    "method_family": "representation-rerouting",
    "intervention_site": "residual-stream",
@@ -3586,7 +4400,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2405.14577v4",
+   "doi": "10.52202/079017-0402",
+   "search_url": "https://consensus.app/papers/details/w:f733a186-94a9-44d0-876a-7f9597f43e7f/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2405.14577",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Advances in Neural Information Processing Systems 37)."
+   }
   },
   {
    "id": "russinovich-2025-crescendo",
@@ -3596,7 +4419,7 @@
    ],
    "year": 2025,
    "venue": "USENIX Security 2025",
-   "url": "https://consensus.app/papers/details/w:3d7c97c0-faaa-4d31-b3cf-a54fb4ff7673/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2404.01833",
    "citations": 593,
    "method_family": "other",
    "intervention_site": "prompt",
@@ -3631,7 +4454,8 @@
     "source": "https://arxiv.org/abs/2404.01833",
     "date": "2026-12-18",
     "notes": "Checked via the arXiv API (queried by title): title, first author (Russinovich, with Salem and Eldan), and venue ('Accepted at USENIX Security 2025') confirmed; first posted 2024-04-02, so the 2025 year is the venue year. The abstract names the six systems in the models field and states the attack was also demonstrated on multimodal models, which supports the 'both' modality tag. Input modality for the multimodal attacks is not specified in the abstract."
-   }
+   },
+   "search_url": "https://consensus.app/papers/details/w:3d7c97c0-faaa-4d31-b3cf-a54fb4ff7673/?utm_source=claude_desktop"
   },
   {
    "id": "sheng-2026-alphasteer",
@@ -3641,7 +4465,7 @@
    ],
    "year": 2026,
    "venue": "ICLR 2026",
-   "url": "https://consensus.app/papers/details/w:6190723c-2462-4379-ba22-8557159bfd87/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2506.07022",
    "citations": 83,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -3667,7 +4491,15 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2506.07022v2",
+   "search_url": "https://consensus.app/papers/details/w:6190723c-2462-4379-ba22-8557159bfd87/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2506.07022",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (ICLR 2026 Poster)."
+   }
   },
   {
    "id": "sheshadri-2025-lat",
@@ -3677,7 +4509,7 @@
    ],
    "year": 2025,
    "venue": "TMLR 2025",
-   "url": "https://consensus.app/papers/details/w:f0cf3240-818e-4f6c-bf3d-62289f526ddf/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2407.15549",
    "citations": 255,
    "method_family": "finetuning-baseline",
    "intervention_site": "residual-stream",
@@ -3704,7 +4536,15 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2407.15549v3",
+   "search_url": "https://consensus.app/papers/details/w:f0cf3240-818e-4f6c-bf3d-62289f526ddf/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2407.15549",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (Submitted to ICLR 2025)."
+   }
   },
   {
    "id": "shi-2026-frontier-moe",
@@ -3714,7 +4554,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:24cc6c00-f292-492d-a890-b478bb32fc1b/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2609.09793",
    "citations": 3,
    "method_family": "refusal-direction",
    "intervention_site": "weights",
@@ -3738,7 +4578,15 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2609.09793v1",
+   "search_url": "https://consensus.app/papers/details/w:24cc6c00-f292-492d-a890-b478bb32fc1b/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2609.09793",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "shnaidman-2025-mdlm-steering",
@@ -3748,7 +4596,7 @@
    ],
    "year": 2025,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:5519697e-61b6-40bc-a2d6-2b641d36ba58/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2512.24143",
    "citations": 16,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -3775,7 +4623,15 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2512.24143v3",
+   "search_url": "https://consensus.app/papers/details/w:5519697e-61b6-40bc-a2d6-2b641d36ba58/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2512.24143",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "siu-2026-steeringsafety",
@@ -3785,7 +4641,7 @@
    ],
    "year": 2026,
    "venue": "ICML 2026",
-   "url": "https://consensus.app/papers/details/w:e6b15ae8-0438-41a3-b206-a4c44e5f1fa4/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2509.13450",
    "citations": 25,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -3811,7 +4667,15 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2509.13450v3",
+   "search_url": "https://consensus.app/papers/details/w:e6b15ae8-0438-41a3-b206-a4c44e5f1fa4/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2509.13450",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (ICML 2026 regular)."
+   }
   },
   {
    "id": "son-2026-kr-sr",
@@ -3821,7 +4685,7 @@
    ],
    "year": 2026,
    "venue": "EMNLP 2026",
-   "url": "https://consensus.app/papers/details/w:91555f41-12ba-4995-840d-de6048e7472c/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2609.00760",
    "citations": 3,
    "method_family": "probing-analysis",
    "intervention_site": "residual-stream",
@@ -3845,7 +4709,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2609.00760v1",
+   "doi": "10.18653/2026.emnlp-main.1111",
+   "search_url": "https://consensus.app/papers/details/w:91555f41-12ba-4995-840d-de6048e7472c/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2609.00760",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing)."
+   }
   },
   {
    "id": "soo-2025-fgaa",
@@ -3855,7 +4728,7 @@
    ],
    "year": 2025,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:cbeeb5e8-2b44-4aa8-bc91-8db96ff16e3e/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2501.09929",
    "citations": 69,
    "method_family": "sae-steering",
    "intervention_site": "sae-latent",
@@ -3881,7 +4754,15 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2501.09929v3",
+   "search_url": "https://consensus.app/papers/details/w:cbeeb5e8-2b44-4aa8-bc91-8db96ff16e3e/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2501.09929",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "sprejer-2026-performance-gap",
@@ -3891,7 +4772,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:2acbe0a4-3edd-4939-afe4-91f7b0be393a/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2602.04903",
    "citations": 5,
    "method_family": "sae-steering",
    "intervention_site": "sae-latent",
@@ -3918,7 +4799,15 @@
     "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2602.04903v1",
+   "search_url": "https://consensus.app/papers/details/w:2acbe0a4-3edd-4939-afe4-91f7b0be393a/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2602.04903",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "stickland-2024-kts",
@@ -3928,7 +4817,7 @@
    ],
    "year": 2024,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:d6fa2ac3-90e1-4e84-bf6e-016763ec3106/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2406.15518",
    "citations": 70,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -3953,7 +4842,15 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2406.15518v1",
+   "search_url": "https://consensus.app/papers/details/w:d6fa2ac3-90e1-4e84-bf6e-016763ec3106/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2406.15518",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "tan-2024-generalization-reliability",
@@ -3963,7 +4860,7 @@
    ],
    "year": 2024,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:d917e7b4-2a92-4658-aeff-bfbcddfee2f2/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2407.12404",
    "citations": 195,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -3994,7 +4891,8 @@
     "source": "https://arxiv.org/abs/2407.12404",
     "date": "2026-12-18",
     "notes": "All three recorded claims supported, but the spurious-bias claim carries the qualifier 'Depending on the concept', which the earlier record omitted and which has now been restored. No venue note on arXiv. 7 authors; v8 4 May 2025."
-   }
+   },
+   "search_url": "https://consensus.app/papers/details/w:d917e7b4-2a92-4658-aeff-bfbcddfee2f2/?utm_source=claude_desktop"
   },
   {
    "id": "templeton-2024-monosemanticity",
@@ -4004,7 +4902,7 @@
    ],
    "year": 2024,
    "venue": "Transformer Circuits Thread (May 2024)",
-   "url": "https://consensus.app/papers/details/w:661cb70c-4977-4731-ae46-bebaaabdf21b/?utm_source=claude_desktop",
+   "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
    "citations": 1023,
    "method_family": "sae-steering",
    "intervention_site": "sae-latent",
@@ -4022,18 +4920,19 @@
    ],
    "headline_result": "SAEs with up to 34M features scale to a production model; features for deception, power-seeking, sycophancy and bias are found and causally influence outputs when manipulated.",
    "evidence_strength": "empirical",
-   "caveats": "The authors state the feature suite is incomplete and that they lack rigorous methods to check faithfulness. No standard safety benchmark numbers. Not peer reviewed: published on Anthropic's Transformer Circuits Thread, not arXiv.",
+   "caveats": "The authors say even the 34M SAE gives an incomplete description of the model's representations, and that they have not measured feature sensitivity in a scalable, rigorous way. No standard safety benchmark numbers. Not peer reviewed: published on Anthropic's Transformer Circuits Thread, not arXiv.",
    "themes": [
     "mechanism"
    ],
    "central": false,
    "full_text_verified": false,
    "verification": {
-    "status": "metadata-only",
-    "source": "https://transformer-circuits.pub/",
+    "status": "abstract-verified",
+    "source": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
     "date": "2026-12-18",
-    "notes": "Year and venue corrected from the Transformer Circuits index, which lists the paper under May 2024 as 'Templeton et al., 2024'. The search result had given 2026 and 'arXiv preprint'; both were wrong. The paper page itself exceeds the fetch size limit, so its claims, the SAE layer and the 'both' modality tag were not checked."
-   }
+    "notes": "Checked against the paper page itself (Transformer Circuits Thread, May 2024): SAEs of ~1M, ~4M and ~34M features on middle-layer residual-stream activations of Claude 3 Sonnet; feature steering by clamping; safety-relevant features (deception, power-seeking, sycophancy, bias); many features respond to the same concept in text and images, which supports the 'both' modality tag. Corrected the caveat: the authors' stated gap is feature sensitivity, not faithfulness. Year and venue had been corrected earlier from 2026 / arXiv preprint."
+   },
+   "search_url": "https://consensus.app/papers/details/w:661cb70c-4977-4731-ae46-bebaaabdf21b/?utm_source=claude_desktop"
   },
   {
    "id": "teo-2025-dimensionality",
@@ -4043,7 +4942,7 @@
    ],
    "year": 2025,
    "venue": "COLM 2025",
-   "url": "https://consensus.app/papers/details/w:681c53eb-eeb5-4924-882c-e9b1dc12f279/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2507.20333",
    "citations": 11,
    "method_family": "probing-analysis",
    "intervention_site": "residual-stream",
@@ -4069,7 +4968,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2507.20333v1",
+   "doi": "10.52202/087201-0141",
+   "search_url": "https://consensus.app/papers/details/w:681c53eb-eeb5-4924-882c-e9b1dc12f279/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2507.20333",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Second Annual Conference on Language Modeling (COLM 2025))."
+   }
   },
   {
    "id": "turner-2023-actadd",
@@ -4079,7 +4987,7 @@
    ],
    "year": 2023,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:53caa8d2-14a7-4c23-b4d1-9e5721671167/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2308.10248",
    "citations": 1826,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -4091,8 +4999,7 @@
    "modality": "text",
    "models": [
     "LLaMA-3",
-    "OPT",
-    "GPT-2"
+    "OPT"
    ],
    "benchmarks": [
     "sentiment shift",
@@ -4106,7 +5013,15 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2308.10248v5",
+   "search_url": "https://consensus.app/papers/details/w:53caa8d2-14a7-4c23-b4d1-9e5721671167/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2308.10248",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Corrected: removed GPT-2; the abstract names LLaMA-3 and OPT."
+   }
   },
   {
    "id": "vu-2025-angular",
@@ -4116,7 +5031,7 @@
    ],
    "year": 2025,
    "venue": "NeurIPS 2025",
-   "url": "https://consensus.app/papers/details/w:9e4ac6c1-46b0-4959-a44e-5bd19e36345f/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2510.26243",
    "citations": 70,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -4143,7 +5058,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2510.26243v1",
+   "doi": "10.52202/085713-4056",
+   "search_url": "https://consensus.app/papers/details/w:9e4ac6c1-46b0-4959-a44e-5bd19e36345f/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2510.26243",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Advances in Neural Information Processing Systems 38)."
+   }
   },
   {
    "id": "wang-2024-inferaligner",
@@ -4153,7 +5077,7 @@
    ],
    "year": 2024,
    "venue": "EMNLP 2024",
-   "url": "https://consensus.app/papers/details/w:daaea932-e1ed-4f91-ab4a-f7d95095878b/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2401.11206",
    "citations": 130,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -4180,7 +5104,16 @@
     "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2401.11206v1",
+   "doi": "10.18653/v1/2024.emnlp-main.585",
+   "search_url": "https://consensus.app/papers/details/w:daaea932-e1ed-4f91-ab4a-f7d95095878b/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2401.11206",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing)."
+   }
   },
   {
    "id": "wang-2025-astra",
@@ -4190,7 +5123,7 @@
    ],
    "year": 2025,
    "venue": "CVPR 2025",
-   "url": "https://consensus.app/papers/details/w:4136bb9f-90ba-498e-953b-7513a1b339eb/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2411.16721",
    "citations": 81,
    "method_family": "conditional-steering",
    "intervention_site": "residual-stream",
@@ -4215,7 +5148,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2411.16721v3",
+   "doi": "10.1109/cvpr52734.2025.02787",
+   "search_url": "https://consensus.app/papers/details/w:4136bb9f-90ba-498e-953b-7513a1b339eb/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2411.16721",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR))."
+   }
   },
   {
    "id": "wang-2025-polyrefuse",
@@ -4225,7 +5167,7 @@
    ],
    "year": 2025,
    "venue": "NeurIPS 2025",
-   "url": "https://consensus.app/papers/details/w:a67c29ec-b5a5-4da7-8459-8fd1d6411be2/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2505.17306",
    "citations": 66,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -4251,7 +5193,16 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2505.17306v2",
+   "doi": "10.52202/085713-1086",
+   "search_url": "https://consensus.app/papers/details/w:a67c29ec-b5a5-4da7-8459-8fd1d6411be2/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2505.17306",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Advances in Neural Information Processing Systems 38)."
+   }
   },
   {
    "id": "wang-2026-babelsteering",
@@ -4261,7 +5212,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:5d81dca0-4345-4304-a930-69ab37dfbe67/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2608.16577",
    "citations": 5,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -4289,7 +5240,15 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2608.16577v1",
+   "search_url": "https://consensus.app/papers/details/w:5d81dca0-4345-4304-a930-69ab37dfbe67/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2608.16577",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "wang-2026-interpretability-utility",
@@ -4299,7 +5258,7 @@
    ],
    "year": 2026,
    "venue": "ICLR 2026",
-   "url": "https://consensus.app/papers/details/w:8d2f5dad-10d4-41d9-afd1-dab08db6a5b0/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2510.03659",
    "citations": 11,
    "method_family": "sae-steering",
    "intervention_site": "sae-latent",
@@ -4326,7 +5285,15 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2510.03659v1",
+   "search_url": "https://consensus.app/papers/details/w:8d2f5dad-10d4-41d9-afd1-dab08db6a5b0/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2510.03659",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (ResponsibleFM @ NeurIPS 2025)."
+   }
   },
   {
    "id": "wang-2026-steering-dimensionality",
@@ -4336,7 +5303,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:57af3d7f-310c-46f5-92f4-0a707169857b/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2610.04245",
    "citations": 2,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -4360,7 +5327,15 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2610.04245v1",
+   "search_url": "https://consensus.app/papers/details/w:57af3d7f-310c-46f5-92f4-0a707169857b/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2610.04245",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "wehner-2025-repe-taxonomy",
@@ -4370,7 +5345,7 @@
    ],
    "year": 2025,
    "venue": "TMLR 2025",
-   "url": "https://consensus.app/papers/details/w:4c32f844-4afb-4ce2-8aaa-3ea2bb2ffb1a/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2502.19649",
    "citations": 77,
    "method_family": "repe",
    "intervention_site": "residual-stream",
@@ -4394,7 +5369,15 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2502.19649v5",
+   "search_url": "https://consensus.app/papers/details/w:4c32f844-4afb-4ce2-8aaa-3ea2bb2ffb1a/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2502.19649",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (Accepted by TMLR)."
+   }
   },
   {
    "id": "weng-2026-attention-mlp",
@@ -4404,7 +5387,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:cd7c7e7e-effd-46af-a1fc-023c82a71bcc/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2610.13078",
    "citations": 1,
    "method_family": "probing-analysis",
    "intervention_site": "mlp",
@@ -4429,7 +5412,15 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2610.13078v1",
+   "search_url": "https://consensus.app/papers/details/w:cd7c7e7e-effd-46af-a1fc-023c82a71bcc/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2610.13078",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "wollschlager-2025-concept-cones",
@@ -4439,7 +5430,7 @@
    ],
    "year": 2025,
    "venue": "ICML 2025",
-   "url": "https://consensus.app/papers/details/w:0fefce84-bd21-4ef9-abb2-3ab2399758a9/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2502.17420",
    "citations": 180,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -4465,7 +5456,15 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2502.17420v2",
+   "search_url": "https://consensus.app/papers/details/w:0fefce84-bd21-4ef9-abb2-3ab2399758a9/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2502.17420",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (ICML 2025 poster)."
+   }
   },
   {
    "id": "wu-2025-spo-vlm",
@@ -4475,7 +5474,7 @@
    ],
    "year": 2025,
    "venue": "ACML 2025",
-   "url": "https://consensus.app/papers/details/w:406eef14-e904-4fe2-8b65-293e545a287c/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2509.00373",
    "citations": 5,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -4501,7 +5500,15 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2509.00373v1",
+   "search_url": "https://consensus.app/papers/details/w:406eef14-e904-4fe2-8b65-293e545a287c/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2509.00373",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (ACML 2025 Conference Track)."
+   }
   },
   {
    "id": "wu-2026-dsh",
@@ -4511,7 +5518,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:de4deaf8-f3c5-4db2-93ff-808c9126501f/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2603.05773",
    "citations": 8,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -4537,7 +5544,15 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2603.05773v2",
+   "search_url": "https://consensus.app/papers/details/w:de4deaf8-f3c5-4db2-93ff-808c9126501f/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2603.05773",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "xie-2025-deeprefusal",
@@ -4547,7 +5562,7 @@
    ],
    "year": 2025,
    "venue": "Findings of EMNLP 2025",
-   "url": "https://consensus.app/papers/details/w:4bb433b5-0073-4fb4-9e72-47d1730bb59a/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2509.15202",
    "citations": 22,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -4571,7 +5586,16 @@
     "vs-finetuning"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2509.15202v1",
+   "doi": "10.18653/v1/2025.findings-emnlp.956",
+   "search_url": "https://consensus.app/papers/details/w:4bb433b5-0073-4fb4-9e72-47d1730bb59a/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2509.15202",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Findings of the Association for Computational Linguistics: EMNLP 2025)."
+   }
   },
   {
    "id": "xiong-2026-steering-externalities",
@@ -4580,8 +5604,8 @@
     "Xiong, C."
    ],
    "year": 2026,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:6ce58454-c69b-448b-9fde-fcafef75028f/?utm_source=claude_desktop",
+   "venue": "NeurIPS 2026",
+   "url": "https://arxiv.org/abs/2602.04896",
    "citations": 19,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -4599,14 +5623,22 @@
    ],
    "headline_result": "Steering vectors derived from entirely benign datasets, such as compliance or JSON-format enforcement, erode safety guardrails and push attack success rates above 80% on standard benchmarks.",
    "evidence_strength": "empirical",
-   "caveats": "A deployment-relevant externality: the steering is not adversarial, it is a utility feature. Preprint.",
+   "caveats": "A deployment-relevant externality: the steering is not adversarial, it is a utility feature.",
    "themes": [
     "attacks",
     "tradeoffs"
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2602.04896v2",
+   "search_url": "https://consensus.app/papers/details/w:6ce58454-c69b-448b-9fde-fcafef75028f/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2602.04896",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (NeurIPS 2026 poster). Venue updated from \"arXiv preprint\" to NeurIPS 2026 per OpenReview (NeurIPS 2026 poster)."
+   }
   },
   {
    "id": "xu-2024-safedecoding",
@@ -4616,7 +5648,7 @@
    ],
    "year": 2024,
    "venue": "ACL 2024",
-   "url": "https://consensus.app/papers/details/w:ea86a49b-ab6e-433b-b727-da241a8b81c5/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2402.08983",
    "citations": 410,
    "method_family": "decoding-time",
    "intervention_site": "logits",
@@ -4640,7 +5672,16 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2402.08983v4",
+   "doi": "10.18653/v1/2024.acl-long.303",
+   "search_url": "https://consensus.app/papers/details/w:ea86a49b-ab6e-433b-b727-da241a8b81c5/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2402.08983",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers))."
+   }
   },
   {
    "id": "yang-2026-cr-vlm",
@@ -4650,7 +5691,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:1ea09685-a7d6-434b-a446-ca339f788679/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2602.07013",
    "citations": 6,
    "method_family": "conditional-steering",
    "intervention_site": "residual-stream",
@@ -4677,7 +5718,15 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2602.07013v1",
+   "search_url": "https://consensus.app/papers/details/w:1ea09685-a7d6-434b-a446-ca339f788679/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2602.07013",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "yang-2026-steerscope",
@@ -4687,7 +5736,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:4721f965-d4c3-46bf-847b-f8a16044c7b2/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2610.07722",
    "citations": 3,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -4720,7 +5769,8 @@
     "source": "https://arxiv.org/abs/2610.07722",
     "date": "2026-12-18",
     "notes": "All four recorded claims supported. Important nuance: the prompting comparison and the no-method finding are SEPARATE clauses in the abstract; the record previously merged them and now reproduces both. No venue note; 7 authors; submitted 6 Oct 2026."
-   }
+   },
+   "search_url": "https://consensus.app/papers/details/w:4721f965-d4c3-46bf-847b-f8a16044c7b2/?utm_source=claude_desktop"
   },
   {
    "id": "yeo-2025-refusal-sae",
@@ -4730,7 +5780,7 @@
    ],
    "year": 2025,
    "venue": "Findings of EMNLP 2025",
-   "url": "https://consensus.app/papers/details/w:42033430-f7f6-460d-b38d-8351d24e70b9/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2505.23556",
    "citations": 34,
    "method_family": "sae-steering",
    "intervention_site": "sae-latent",
@@ -4754,7 +5804,16 @@
     "reliability"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2505.23556v1",
+   "doi": "10.18653/v1/2025.findings-emnlp.338",
+   "search_url": "https://consensus.app/papers/details/w:42033430-f7f6-460d-b38d-8351d24e70b9/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2505.23556",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Findings of the Association for Computational Linguistics: EMNLP 2025)."
+   }
   },
   {
    "id": "yeon-2025-gsae",
@@ -4763,8 +5822,8 @@
     "Yeon, J."
    ],
    "year": 2025,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:343910b9-61b0-414f-b673-24bd00c9b95d/?utm_source=claude_desktop",
+   "venue": "NeurIPS 2026",
+   "url": "https://arxiv.org/abs/2512.06655",
    "citations": 6,
    "method_family": "sae-steering",
    "intervention_site": "sae-latent",
@@ -4787,12 +5846,20 @@
    ],
    "headline_result": "Smoothing SAE decoder vectors over a neuron co-activation graph improves selective refusal: on Llama-3-8B it raises the safety delta by 20.1 points on JailbreakBench and 16.8 on HarmBench over a standard SAE in an otherwise identical pipeline.",
    "evidence_strength": "empirical",
-   "caveats": "Preprint with 6 citations; the gains are relative to the authors' own SAE pipeline.",
+   "caveats": "; the gains are relative to the authors' own SAE pipeline.",
    "themes": [
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2512.06655v3",
+   "search_url": "https://consensus.app/papers/details/w:343910b9-61b0-414f-b673-24bd00c9b95d/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2512.06655",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (AI4GOOD Workshop 2026 Regular). Venue updated from \"arXiv preprint\" to NeurIPS 2026 per OpenReview (AI4GOOD Workshop 2026 Regular)."
+   }
   },
   {
    "id": "yin-2026-compiled-backdoor",
@@ -4802,7 +5869,7 @@
    ],
    "year": 2026,
    "venue": "ACL 2026",
-   "url": "https://consensus.app/papers/details/w:74281c02-952e-4669-9861-95aa24238b94/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2604.12359",
    "citations": 15,
    "method_family": "activation-steering",
    "intervention_site": "weights",
@@ -4826,7 +5893,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2604.12359v1",
+   "doi": "10.18653/v1/2026.acl-long.1206",
+   "search_url": "https://consensus.app/papers/details/w:74281c02-952e-4669-9861-95aa24238b94/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2604.12359",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers))."
+   }
   },
   {
    "id": "yin-2026-refusal-cliff",
@@ -4836,7 +5912,7 @@
    ],
    "year": 2026,
    "venue": "COLM 2026",
-   "url": "https://consensus.app/papers/details/w:ba4d56b9-57f8-4fd7-bcc3-abacd860b364/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2510.06036",
    "citations": 18,
    "method_family": "probing-analysis",
    "intervention_site": "attention-head",
@@ -4862,7 +5938,16 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2510.06036v1",
+   "doi": "10.52202/087202-0053",
+   "search_url": "https://consensus.app/papers/details/w:ba4d56b9-57f8-4fd7-bcc3-abacd860b364/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2510.06036",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Third Annual Conference on Language Modeling (COLM 2026))."
+   }
   },
   {
    "id": "yousefpour-2025-repbend",
@@ -4871,8 +5956,8 @@
     "Yousefpour, A."
    ],
    "year": 2025,
-   "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:35029008-2fbc-4e04-9107-8fe09aa2e5f8/?utm_source=claude_desktop",
+   "venue": "ACL 2025",
+   "url": "https://arxiv.org/abs/2504.01550",
    "citations": 39,
    "method_family": "representation-rerouting",
    "intervention_site": "residual-stream",
@@ -4890,14 +5975,23 @@
    ],
    "headline_result": "RepBend brings activation-steering vector arithmetic into a loss-based fine-tuning objective and reports up to 95% reduction in attack success across jailbreak benchmarks, outperforming Circuit Breaker, RMU and NPO with negligible usability loss.",
    "evidence_strength": "claimed",
-   "caveats": "A fine-tuning method, included as the steering-derived training baseline. The 95% figure is a best case across benchmarks. Preprint.",
+   "caveats": "A fine-tuning method, included as the steering-derived training baseline. The 95% figure is a best case across benchmarks.",
    "themes": [
     "defense",
     "vs-finetuning"
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2504.01550v3",
+   "doi": "10.18653/v1/2025.acl-long.1173",
+   "search_url": "https://consensus.app/papers/details/w:35029008-2fbc-4e04-9107-8fe09aa2e5f8/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2504.01550",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)). Venue updated from \"arXiv preprint\" to ACL 2025 per Crossref (Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers))."
+   }
   },
   {
    "id": "zhang-2026-ada",
@@ -4907,7 +6001,7 @@
    ],
    "year": 2026,
    "venue": "ICLR 2026",
-   "url": "https://consensus.app/papers/details/w:867d4ac4-fa02-4a37-ae99-be77b9bb455e/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2510.18081",
    "citations": 8,
    "method_family": "decoding-time",
    "intervention_site": "prompt",
@@ -4939,7 +6033,15 @@
     "defense"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2510.18081v1",
+   "search_url": "https://consensus.app/papers/details/w:867d4ac4-fa02-4a37-ae99-be77b9bb455e/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2510.18081",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (ResponsibleFM @ NeurIPS 2025)."
+   }
   },
   {
    "id": "zhang-2026-dbdi",
@@ -4949,7 +6051,7 @@
    ],
    "year": 2026,
    "venue": "AAAI 2026",
-   "url": "https://consensus.app/papers/details/w:278411b2-2a76-4d66-801d-e8b3b0f74bcd/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2511.06852",
    "citations": 9,
    "method_family": "refusal-direction",
    "intervention_site": "residual-stream",
@@ -4975,7 +6077,16 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2511.06852v4",
+   "doi": "10.1609/aaai.v40i44.41148",
+   "search_url": "https://consensus.app/papers/details/w:278411b2-2a76-4d66-801d-e8b3b0f74bcd/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2511.06852",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Proceedings of the AAAI Conference on Artificial Intelligence)."
+   }
   },
   {
    "id": "zhang-2026-deepalign",
@@ -4985,7 +6096,7 @@
    ],
    "year": 2026,
    "venue": "NDSS 2026",
-   "url": "https://consensus.app/papers/details/w:d584e2a0-0765-4dfa-a777-e012218e482e/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2503.11185",
    "citations": 11,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -5014,7 +6125,16 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2503.11185v2",
+   "doi": "10.14722/ndss.2026.240004",
+   "search_url": "https://consensus.app/papers/details/w:d584e2a0-0765-4dfa-a777-e012218e482e/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2503.11185",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Proceedings 2026 Network and Distributed System Security Symposium)."
+   }
   },
   {
    "id": "zhang-2026-steerprobe",
@@ -5024,7 +6144,7 @@
    ],
    "year": 2026,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:783c9974-0414-477a-85c3-4f3e92519b4b/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2609.39117",
    "citations": 0,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -5050,7 +6170,15 @@
     "evaluation"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2609.39117v1",
+   "search_url": "https://consensus.app/papers/details/w:783c9974-0414-477a-85c3-4f3e92519b4b/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2609.39117",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "zhao-2025-adasteer",
@@ -5060,7 +6188,7 @@
    ],
    "year": 2025,
    "venue": "EMNLP 2025",
-   "url": "https://consensus.app/papers/details/w:6a2fbffd-b0aa-4f5b-ac39-599def22ce8a/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2504.09466",
    "citations": 58,
    "method_family": "conditional-steering",
    "intervention_site": "residual-stream",
@@ -5087,7 +6215,16 @@
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2504.09466v2",
+   "doi": "10.18653/v1/2025.emnlp-main.1248",
+   "search_url": "https://consensus.app/papers/details/w:6a2fbffd-b0aa-4f5b-ac39-599def22ce8a/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2504.09466",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing)."
+   }
   },
   {
    "id": "zhao-2025-harmfulness-refusal",
@@ -5097,7 +6234,7 @@
    ],
    "year": 2025,
    "venue": "NeurIPS 2025",
-   "url": "https://consensus.app/papers/details/w:9a1dc4d5-3990-427d-a727-83916f569496/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2507.11878",
    "citations": 176,
    "method_family": "probing-analysis",
    "intervention_site": "residual-stream",
@@ -5132,7 +6269,8 @@
     "source": "http://export.arxiv.org/api/query (ti:\"LLMs Encode Harmfulness and Refusal Separately\")",
     "date": "2026-12-18",
     "notes": "All five recorded claims appear verbatim in the arXiv v5 abstract. NeurIPS 2025 pp. 155649-155684; authors match the proceedings listing exactly."
-   }
+   },
+   "search_url": "https://consensus.app/papers/details/w:9a1dc4d5-3990-427d-a727-83916f569496/?utm_source=claude_desktop"
   },
   {
    "id": "zheng-2026-sahs",
@@ -5142,7 +6280,7 @@
    ],
    "year": 2026,
    "venue": "IEEE TCSVT",
-   "url": "https://consensus.app/papers/details/w:169ce968-415e-4138-8d8b-29de7f9d617b/?utm_source=claude_desktop",
+   "url": "https://doi.org/10.1109/tcsvt.2026.3710895",
    "citations": 18,
    "method_family": "probing-analysis",
    "intervention_site": "attention-head",
@@ -5169,7 +6307,15 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "doi": "10.1109/tcsvt.2026.3710895",
+   "search_url": "https://consensus.app/papers/details/w:169ce968-415e-4138-8d8b-29de7f9d617b/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://doi.org/10.1109/tcsvt.2026.3710895",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (IEEE Transactions on Circuits and Systems for Video Technology)."
+   }
   },
   {
    "id": "zhou-2024-hidden-states",
@@ -5179,7 +6325,7 @@
    ],
    "year": 2024,
    "venue": "Findings of EMNLP 2024",
-   "url": "https://consensus.app/papers/details/w:6b8bf7f2-b6a8-45a8-9c52-029bdd0ec856/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2406.05644",
    "citations": 161,
    "method_family": "probing-analysis",
    "intervention_site": "residual-stream",
@@ -5202,7 +6348,16 @@
     "mechanism"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2406.05644v2",
+   "doi": "10.18653/v1/2024.findings-emnlp.139",
+   "search_url": "https://consensus.app/papers/details/w:6b8bf7f2-b6a8-45a8-9c52-029bdd0ec856/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2406.05644",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (Findings of the Association for Computational Linguistics: EMNLP 2024)."
+   }
   },
   {
    "id": "zhou-2025-attention-heads",
@@ -5212,7 +6367,7 @@
    ],
    "year": 2025,
    "venue": "ICLR 2025",
-   "url": "https://consensus.app/papers/details/w:dfd83b99-52c9-4618-b4af-0230d6380f7d/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2410.13708",
    "citations": 118,
    "method_family": "probing-analysis",
    "intervention_site": "attention-head",
@@ -5238,7 +6393,15 @@
     "attacks"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2410.13708v2",
+   "search_url": "https://consensus.app/papers/details/w:dfd83b99-52c9-4618-b4af-0230d6380f7d/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2410.13708",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via OpenReview (ICLR 2025 Oral)."
+   }
   },
   {
    "id": "zhu-2026-nullsteer",
@@ -5248,7 +6411,7 @@
    ],
    "year": 2026,
    "venue": "CVPR 2026",
-   "url": "https://consensus.app/papers/details/w:bb8c278a-bc80-4c84-8ba9-5a98ae69e360/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2603.22094",
    "citations": 12,
    "method_family": "activation-steering",
    "intervention_site": "residual-stream",
@@ -5260,23 +6423,31 @@
    ],
    "modality": "vision-language",
    "models": [
-    "MiniGPT-4",
-    "others"
+    "MiniGPT-4"
    ],
    "benchmarks": [
     "visual jailbreak attacks",
     "general benchmarks"
    ],
-   "headline_result": "Maintains zero perturbation inside the benign subspace while inducing refusal along potentially harmful directions, reporting average ASR reduction over 15 points on MiniGPT-4 with performance comparable to the original model on general benchmarks.",
+   "headline_result": "Maintains zero perturbation inside the benign subspace while inducing refusal along potentially harmful directions, reporting an average ASR reduction of 'over 15 percent' on MiniGPT-4 with performance comparable to the original model on general benchmarks.",
    "evidence_strength": "empirical",
-   "caveats": "The AlphaSteer null-space idea ported to VLMs. 15 points is a moderate reduction.",
+   "caveats": "The AlphaSteer null-space idea ported to VLMs. The abstract's 'over 15 percent' does not say whether the reduction is relative or in percentage points.",
    "themes": [
     "multimodal",
     "defense",
     "tradeoffs"
    ],
    "central": false,
-   "full_text_verified": false
+   "full_text_verified": false,
+   "arxiv_id": "2603.22094v2",
+   "doi": "10.1109/cvpr54509.2026.02136",
+   "search_url": "https://consensus.app/papers/details/w:bb8c278a-bc80-4c84-8ba9-5a98ae69e360/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2603.22094",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract. Venue confirmed via Crossref (2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)). Corrected: the abstract says 'over 15 percent', not 15 points; removed an unnamed 'others' from models."
+   }
   },
   {
    "id": "zou-2023-repe",
@@ -5286,7 +6457,7 @@
    ],
    "year": 2023,
    "venue": "arXiv preprint",
-   "url": "https://consensus.app/papers/details/w:06d5ef30-502c-4b37-935f-9a7ec57a2d75/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2310.01405",
    "citations": 2506,
    "method_family": "repe",
    "intervention_site": "residual-stream",
@@ -5314,7 +6485,15 @@
    ],
    "central": false,
    "full_text_verified": false,
-   "models_note": "Not independently checked: this placeholder was written from the search abstract's own vague phrasing and may not reflect models the abstract names."
+   "models_note": "The abstract does not name the models; this entry paraphrases its wording.",
+   "arxiv_id": "2310.01405v4",
+   "search_url": "https://consensus.app/papers/details/w:06d5ef30-502c-4b37-935f-9a7ec57a2d75/?utm_source=claude_desktop",
+   "verification": {
+    "status": "abstract-verified",
+    "source": "https://arxiv.org/abs/2310.01405",
+    "date": "2026-12-18",
+    "notes": "Title, first author and every recorded claim checked against the abstract."
+   }
   },
   {
    "id": "zou-2024-circuit-breakers",
@@ -5324,7 +6503,7 @@
    ],
    "year": 2024,
    "venue": "NeurIPS 2024",
-   "url": "https://consensus.app/papers/details/w:9b6d0dd3-c402-4b69-8254-fc6abee4b387/?utm_source=claude_desktop",
+   "url": "https://arxiv.org/abs/2406.04313",
    "citations": 534,
    "method_family": "representation-rerouting",
    "intervention_site": "residual-stream",
@@ -5356,7 +6535,8 @@
     "source": "http://export.arxiv.org/api/query (ti:\"Improving Alignment and Robustness with Circuit Breakers\")",
     "date": "2026-12-18",
     "notes": "All four recorded claims supported by the arXiv v4 abstract. arXiv carries the title 'Circuit Breakers', not the earlier 'Short Circuiting'. NeurIPS 2024 pp. 83345-83373; 10 authors. No quantitative figures in the abstract, so any ASR number attributed to this paper must come from its body."
-   }
+   },
+   "search_url": "https://consensus.app/papers/details/w:9b6d0dd3-c402-4b69-8254-fc6abee4b387/?utm_source=claude_desktop"
   }
  ]
 }
